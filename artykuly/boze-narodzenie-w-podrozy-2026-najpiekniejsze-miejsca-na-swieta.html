@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Boże Narodzenie w podróży: najpiękniejsze miejsca na święta 2026, od jarmarków po słoneczne wyspy — OgarnijWakacje.pl</title>
+<meta name="description" content="Budapeszt, Göteborg i Wrocław wygrywają w tegorocznym rankingu jarmarków, Strasburg w uroku. Wykresy pokazują, dokąd pojechać na święta 2026, ile to kosztuje i które jarmarki są otwarte w Wigilię." />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+          display: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui'],
+        },
+        colors: {
+          ink: {
+            950: '#141310',
+            900: '#1c1a16',
+            800: '#2a2722',
+            700: '#3e3a32',
+            600: '#5c5648',
+            500: '#7a7364',
+            400: '#a39c8c',
+            300: '#c7c0b1',
+            200: '#e2ddd0',
+            100: '#efebe1',
+            50: '#faf8f3',
+          },
+          accent: {
+            50: '#fff4e9',
+            100: '#ffe2c4',
+            300: '#ffb570',
+            500: '#e8752e',
+            600: '#c85f1e',
+            700: '#a14a17',
+          },
+          leaf: {
+            500: '#3f6a52',
+            600: '#345a44',
+          },
+          teal: {
+            50: '#eaf7f6',
+            100: '#cdeeec',
+            500: '#4fb8b3',
+            600: '#3b9a95',
+          },
+        },
+        boxShadow: {
+          soft: '0 1px 2px rgba(20,19,16,0.04), 0 12px 28px -8px rgba(20,19,16,0.10)',
+          softer: '0 1px 1px rgba(20,19,16,0.03), 0 6px 16px -6px rgba(20,19,16,0.08)',
+          lifted: '0 30px 70px -20px rgba(20,19,16,0.35)',
+        },
+        transitionTimingFunction: {
+          out: 'cubic-bezier(0.23, 1, 0.32, 1)',
+          inout: 'cubic-bezier(0.77, 0, 0.175, 1)',
+        },
+        borderRadius: {
+          '4xl': '2rem',
+        },
+      },
+    },
+  };
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+<style>
+  :root{
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  }
+  html{ scroll-behavior: smooth; }
+  body{ font-family:'Inter', sans-serif; background:#faf8f3; }
+  h1,h2,h3,h4,h5,.font-display{ font-family:'Plus Jakarta Sans', sans-serif; }
+
+  ::selection{ background:#ffb570; color:#1c1a16; }
+
+  /* focus ring — visible, calm */
+  a:focus-visible, button:focus-visible, input:focus-visible{
+    outline: 2px solid #e8752e;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* reveal-on-scroll */
+  .reveal{ opacity:0; transform: translateY(14px); transition: opacity 620ms var(--ease-out), transform 620ms var(--ease-out); }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+
+  /* cookie consent banner */
+  #cookieBanner{ opacity:0; transform: translateY(16px); transition: opacity 260ms var(--ease-out), transform 260ms var(--ease-out); }
+  #cookieBanner.in{ opacity:1; transform: translateY(0); }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .reveal{ transition: opacity 200ms ease !important; transform:none !important; }
+    *{ animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+
+  /* press feedback for interactive controls */
+  .pressable{ transition: transform 160ms var(--ease-out); }
+  .pressable:active{ transform: scale(0.97); }
+
+  /* range slider */
+  input[type="range"]{ -webkit-appearance:none; appearance:none; width:100%; height:4px; border-radius:99px; background:#e2ddd0; outline:none; }
+  input[type="range"]::-webkit-slider-thumb{
+    -webkit-appearance:none; appearance:none; width:18px; height:18px; border-radius:50%;
+    background:#e8752e; border:3px solid #fff; box-shadow:0 1px 4px rgba(20,19,16,0.35);
+    cursor:pointer; transition: transform 160ms var(--ease-out);
+  }
+  input[type="range"]:active::-webkit-slider-thumb{ transform: scale(1.15); }
+  input[type="range"]::-moz-range-thumb{
+    width:16px; height:16px; border-radius:50%; background:#e8752e; border:3px solid #fff;
+    box-shadow:0 1px 4px rgba(20,19,16,0.35); cursor:pointer;
+  }
+
+  /* ranking bars */
+
+  /* quiz */
+  .quiz-step{ display:none; }
+  .quiz-step.active{ display:block; }
+  .quiz-result-panel{ display:none; }
+  .quiz-result-panel.active{ display:grid; }
+
+  /* showcase tabs */
+  .app-screen{ position:absolute; inset:0; opacity:0; transform: scale(1.02); filter: blur(6px); transition: opacity 480ms var(--ease-in-out), transform 480ms var(--ease-in-out), filter 480ms var(--ease-in-out); pointer-events:none; }
+  .app-screen.active{ opacity:1; transform: scale(1); filter: blur(0); pointer-events:auto; }
+  .showcase-progress > div{ height:100%; width:0%; background:#ffb570; }
+  .showcase-progress > div.filling{ animation: fillbar 5000ms linear forwards; }
+  .showcase-progress > div.filled{ width:100%; }
+  @keyframes fillbar{ from{ width:0%; } to{ width:100%; } }
+
+  /* mobile menu */
+  #mobileMenu{ transform: translateY(-8px); opacity:0; pointer-events:none; transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out); }
+  #mobileMenu.open{ transform: translateY(0); opacity:1; pointer-events:auto; }
+
+  .trip-card{ background-size:cover; background-position:center; }
+  .glass-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+
+  /* subtle float animation for hero decorative chips */
+  @keyframes floaty{ 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-8px); } }
+  .float-slow{ animation: floaty 6s var(--ease-in-out) infinite; }
+  .float-slower{ animation: floaty 8s var(--ease-in-out) infinite; animation-delay: .8s; }
+
+  /* "Poznaj aplikację" nav item — tiny phone + palm duo that wakes up on hover */
+  .app-nav-icons{ transform-origin: bottom left; }
+  .app-nav-phone, .app-nav-palm{
+    transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+  }
+  @media (hover: hover) and (pointer: fine){
+    .app-nav-link:hover .app-nav-phone{ transform: translateY(-3px) rotate(-8deg); box-shadow: 0 3px 8px rgba(232,117,46,0.22); }
+    .app-nav-link:hover .app-nav-palm{ transform: translateY(-4px) rotate(10deg); }
+    .app-nav-link:active .app-nav-phone{ transform: translateY(-1px) rotate(-4deg) scale(0.95); }
+    .app-nav-link:active .app-nav-palm{ transform: translateY(-2px) rotate(6deg) scale(0.95); }
+  }
+
+  /* flying parrot decoration in the hero background */
+  .parrot-fly{ position:absolute; left:-10%; top:58%; filter: drop-shadow(0 6px 10px rgba(20,19,16,0.18)); animation: parrotFly 22s var(--ease-in-out) infinite; }
+  @keyframes parrotFly{
+    0%   { left:-10%; top:60%; transform: translateY(0) rotate(-4deg); }
+    20%  { left:18%;  top:38%; transform: translateY(-14px) rotate(2deg); }
+    45%  { left:50%;  top:20%; transform: translateY(8px) rotate(-3deg); }
+    70%  { left:80%;  top:34%; transform: translateY(-10px) rotate(3deg); }
+    100% { left:112%; top:18%; transform: translateY(0) rotate(-4deg); }
+  }
+
+  /* animated weather badge icon */
+  #weatherBadgeIcon svg{ overflow: visible; }
+  .wx-sun{ transform-origin: 16px 16px; animation: wxSpin 26s linear infinite; }
+  @keyframes wxSpin{ to{ transform: rotate(360deg); } }
+  .wx-glow{ animation: wxGlow 3.2s var(--ease-in-out) infinite; transform-origin: 16px 16px; }
+  @keyframes wxGlow{ 0%,100%{ opacity:.55; transform: scale(1); } 50%{ opacity:.9; transform: scale(1.12); } }
+  .wx-cloud{ animation: wxSway 6s var(--ease-in-out) infinite; transform-origin: 16px 20px; }
+  @keyframes wxSway{ 0%,100%{ transform: translateX(-1.5px); } 50%{ transform: translateX(1.5px); } }
+  .wx-drop{ animation: wxDrop 1.3s linear infinite; }
+  @keyframes wxDrop{ 0%{ transform: translateY(-2px); opacity:0; } 25%{ opacity:1; } 90%{ opacity:0; } 100%{ transform: translateY(7px); opacity:0; } }
+  .wx-flake{ animation: wxFlake 2.6s linear infinite; }
+  @keyframes wxFlake{ 0%{ transform: translate(0,-2px); opacity:0; } 20%{ opacity:1; } 90%{ opacity:0; } 100%{ transform: translate(2px,8px); opacity:0; } }
+  .wx-fog-line{ animation: wxFog 3.4s var(--ease-in-out) infinite; }
+  @keyframes wxFog{ 0%,100%{ transform: translateX(-1.5px); opacity:.55; } 50%{ transform: translateX(1.5px); opacity:1; } }
+  .wx-bolt{ animation: wxBolt 2s ease-in-out infinite; }
+  @keyframes wxBolt{ 0%,45%,100%{ opacity:.35; } 50%,58%{ opacity:1; } 65%{ opacity:.35; } }
+
+  /* vintage postcard treatment for the hero card */
+  .postcard-card{
+    position:relative;
+    background:
+      radial-gradient(ellipse at center, transparent 60%, rgba(120,86,38,.05) 100%),
+      radial-gradient(circle at 18% 28%, rgba(120,86,38,.035) 0, transparent 3px) 0 0/150px 150px,
+      radial-gradient(circle at 66% 74%, rgba(120,86,38,.03) 0, transparent 3px) 0 0/170px 170px,
+      radial-gradient(circle at 82% 18%, rgba(120,86,38,.035) 0, transparent 3px) 0 0/130px 130px,
+      radial-gradient(circle at 30% 88%, rgba(120,86,38,.03) 0, transparent 3px) 0 0/190px 190px,
+      #ffffff;
+    box-shadow: 0 0 0 2px #b8863f, 0 0 0 8px #ffffff, 0 0 0 10px #b8863f, 0 25px 70px -20px rgba(20,19,16,.35);
+  }
+  .postcard-corner{ position:absolute; width:30px; height:30px; opacity:.85; z-index:1; }
+  .postcard-watermark{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none; opacity:.06; z-index:-1; }
+  .postcard-stamp{
+    position:absolute; top:18px; right:18px; width:78px; z-index:2;
+    background:#ffffff; border:2px dashed #b8863f; border-radius:2px;
+    padding:8px 6px 7px; text-align:center; transform:rotate(6deg);
+    box-shadow: 2px 3px 6px rgba(70,45,15,.25);
+  }
+  .postcard-postmark{
+    position:absolute; top:40px; right:66px; z-index:3; width:82px; height:82px;
+    opacity:.8; transform:rotate(-12deg); mix-blend-mode:multiply; pointer-events:none;
+  }
+
+  /* WINTER 2026 destinations — bento grid */
+  .winter-card{ position:relative; border-radius:1.75rem; overflow:hidden; background:#0b1830; box-shadow: 0 1px 1px rgba(20,19,16,0.03), 0 6px 16px -6px rgba(20,19,16,0.08); transition: transform 420ms var(--ease-out), box-shadow 420ms var(--ease-out), opacity 380ms var(--ease-out); }
+  .winter-card:hover{ transform: translateY(-6px); box-shadow: 0 25px 60px -20px rgba(11,24,48,0.45); }
+  .winter-card img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform 700ms var(--ease-out); }
+  .winter-card:hover img{ transform: scale(1.07); }
+  .winter-card .winter-scrim{ position:absolute; inset:0; background: linear-gradient(180deg, rgba(11,20,38,0.05) 0%, rgba(11,20,38,0.18) 42%, rgba(8,15,30,0.92) 100%); }
+  .winter-card .winter-ring{ position:absolute; inset:0; border-radius:1.75rem; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.14); transition: box-shadow 420ms var(--ease-out); pointer-events:none; }
+  .winter-card:hover .winter-ring{ box-shadow: inset 0 0 0 1.5px rgba(255,181,112,0.55); }
+  .winter-card.is-hidden{ opacity:0; transform: scale(0.94); pointer-events:none; }
+  .winter-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22); }
+  .winter-cta{ transition: transform 280ms var(--ease-out); }
+  .winter-card:hover .winter-cta{ transform: translateX(3px); }
+</style>
+</head>
+<body class="text-ink-900 antialiased bg-[#faf8f3]">
+<!-- Metadane tego artykułu — czyta je build.js na Netlify przy każdym
+     wdrożeniu, żeby automatycznie zbudować data/articles.json (karty na
+     stronie głównej). Nie edytuj tego bloku ręcznie. -->
+<script type="application/json" id="article-meta">{"slug": "boze-narodzenie-w-podrozy-2026-najpiekniejsze-miejsca-na-swieta", "title": "Boże Narodzenie w podróży: najpiękniejsze miejsca na święta 2026, od jarmarków po słoneczne wyspy", "excerpt": "Budapeszt, Göteborg i Wrocław wygrywają w tegorocznym rankingu jarmarków, Strasburg w uroku. Wykresy pokazują, dokąd pojechać na święta 2026, ile to kosztuje i które jarmarki są otwarte w Wigilię.", "tag": "Kierunki", "tagColor": "#3454c7", "image": "https://images.pexels.com/photos/35401516/pexels-photo-35401516.jpeg?auto=compress&cs=tinysrgb&w=1200", "gradient": "linear-gradient(160deg,#0f3b2e,#2c5a3f 55%,#c2453a)", "date": "2026-12-06", "dateLabel": "6 grudnia 2026", "readTime": "9 min", "url": "artykuly/boze-narodzenie-w-podrozy-2026-najpiekniejsze-miejsca-na-swieta.html"}</script>
+<header id="site-header" class="sticky top-0 z-50 bg-[#faf8f3]/80 backdrop-blur-md border-b border-ink-900/[0.06]">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <nav class="flex items-center justify-between h-16 sm:h-[72px]">
+      <a href="../index.html" class="flex items-center gap-2.5 shrink-0">
+        <img src="../logo.svg" alt="OgarnijWakacje.pl" class="h-12 sm:h-14 w-auto" />
+      </a>
+
+      <div class="hidden md:flex items-center gap-8 text-[13.5px] font-medium text-ink-600">
+        <a href="../newsy.html" class="hover:text-ink-900 transition-colors duration-160">Newsy</a>
+        <a href="../miejsca.html" class="hover:text-ink-900 transition-colors duration-160">Miejsca</a>
+        <a href="../ciekawostki.html" class="hover:text-ink-900 transition-colors duration-160">Ciekawostki</a>
+        <a href="../poradniki.html" class="hover:text-ink-900 transition-colors duration-160">Poradniki</a>
+        <a href="../poznaj-aplikacje.html" class="app-nav-link group relative inline-flex items-center gap-2 hover:text-ink-900 transition-colors duration-160">
+          Poznaj aplikację
+          <span class="app-nav-icons relative inline-flex items-center w-[30px] h-[20px] shrink-0" aria-hidden="true">
+            <span class="app-nav-phone absolute left-0 top-0 grid place-items-center w-[18px] h-[18px] rounded-[6px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15">
+              <i data-lucide="smartphone" class="w-2.5 h-2.5"></i>
+            </span>
+            <span class="app-nav-palm absolute left-[13px] top-[2px] grid place-items-center w-[15px] h-[15px] rounded-full bg-leaf-500/10 text-leaf-500">
+              <i data-lucide="palmtree" class="w-2.5 h-2.5"></i>
+            </span>
+          </span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <a href="../index.html#pobierz" class="pressable hidden sm:inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white text-[13.5px] font-semibold px-4 py-2.5 rounded-full shadow-softer transition-colors duration-160">
+          Zapisz się do beta
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+        </a>
+        <button id="menuBtn" aria-label="Otwórz menu" aria-expanded="false" class="pressable md:hidden grid place-items-center w-10 h-10 rounded-full border border-ink-900/10">
+          <i data-lucide="menu" class="w-4.5 h-4.5"></i>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div id="mobileMenu" class="md:hidden absolute inset-x-0 top-full bg-[#faf8f3]/95 backdrop-blur-md border-b border-ink-900/[0.06] shadow-soft">
+    <div class="max-w-7xl mx-auto px-5 py-5 flex flex-col gap-1 text-[15px] font-medium">
+      <a href="../newsy.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Newsy</a>
+      <a href="../miejsca.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Miejsca</a>
+      <a href="../ciekawostki.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Ciekawostki</a>
+      <a href="../poradniki.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Poradniki</a>
+      <a href="../poznaj-aplikacje.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5 flex items-center gap-2">
+        Poznaj aplikację
+        <span class="relative inline-flex items-center w-[26px] h-[18px] shrink-0" aria-hidden="true">
+          <span class="absolute left-0 top-0 grid place-items-center w-4 h-4 rounded-[5px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15">
+            <i data-lucide="smartphone" class="w-2.5 h-2.5"></i>
+          </span>
+          <span class="absolute left-[11px] top-[1px] grid place-items-center w-3.5 h-3.5 rounded-full bg-leaf-500/10 text-leaf-500">
+            <i data-lucide="palmtree" class="w-2.5 h-2.5"></i>
+          </span>
+        </span>
+      </a>
+      <a href="../index.html#pobierz" class="mt-2 text-center bg-ink-900 text-white px-3 py-3 rounded-full font-semibold">Zapisz się do beta</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <article class="py-14 sm:py-20">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <a href="../newsy.html" class="flex w-fit items-center gap-2 text-[13px] font-semibold text-ink-500 hover:text-ink-900 transition-colors duration-160 mb-8">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+        Wróć do newsów
+      </a>
+
+      <span class="inline-block text-[11.5px] font-bold uppercase tracking-wide mb-3" style="color:#3454c7">Kierunki</span>
+      <h1 class="font-display font-extrabold tracking-tight text-[clamp(1.7rem,4.2vw,2.6rem)] leading-[1.12] text-ink-950 mb-4">Boże Narodzenie w podróży: najpiękniejsze miejsca na święta 2026, od jarmarków po słoneczne wyspy</h1>
+      <div class="text-[12.5px] text-ink-400 uppercase tracking-wide mb-8">9 min · 6 grudnia 2026 · Redakcja OW</div>
+
+      <div class="relative aspect-[16/9] rounded-3xl overflow-hidden border border-ink-900/[0.07] mb-10" style="background-image:linear-gradient(160deg,#0f3b2e,#2c5a3f 55%,#c2453a);background-size:cover;">
+        <img src="https://images.pexels.com/photos/35401516/pexels-photo-35401516.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover">
+      </div>
+
+      
+<style>
+.xm{--pine:#0f2e26;--pine2:#1d4a3b;--gold:#e8c26a;--gold2:#f6e3a8;--red:#b3302f;--red2:#d4574a;--cream:#faf8f3;--ink:#1c1a16;}
+.xm *{box-sizing:border-box}
+.xm-banner{position:relative;overflow:hidden;border-radius:2rem;padding:2.6rem 1.6rem 1.8rem;color:#fff;
+  background:radial-gradient(120% 90% at 85% 0%,#2b6a54 0%,transparent 55%),radial-gradient(90% 80% at 0% 100%,#7d1f27 0%,transparent 60%),linear-gradient(160deg,#0b241e,#143d31 60%,#1d4a3b);
+  box-shadow:0 30px 70px -28px rgba(15,46,38,.7)}
+.xm-banner:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(232,194,106,.06) 0 2px,transparent 2px 26px);pointer-events:none}
+.xm-eyebrow{position:relative;padding-right:3.4rem;font-size:11.5px;letter-spacing:.18em;font-weight:700;text-transform:uppercase;color:var(--gold)}
+.xm-big{position:relative;font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui;font-weight:800;letter-spacing:-.02em;line-height:1.08;font-size:clamp(1.7rem,5vw,2.5rem);margin:.6rem 0 1.4rem}
+.xm-big em{font-style:normal;color:var(--gold)}
+.xm-stats{position:relative;display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+@media(min-width:640px){.xm-stats{grid-template-columns:repeat(4,1fr)}}
+.xm-stat{background:rgba(255,255,255,.08);border:1px solid rgba(232,194,106,.35);border-radius:1.1rem;padding:.8rem .9rem;backdrop-filter:blur(3px)}
+.xm-stat b{display:block;font-family:"Plus Jakarta Sans",ui-sans-serif;font-size:1.45rem;line-height:1.1;color:var(--gold2)}
+.xm-stat span{display:block;font-size:12px;line-height:1.35;color:rgba(255,255,255,.78);margin-top:.25rem}
+.xm-snow i{position:absolute;top:-12px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:rgba(255,255,255,.85);
+  animation:xmFall var(--t) linear var(--d) infinite;opacity:.0;filter:blur(.3px)}
+@keyframes xmFall{0%{transform:translate3d(0,-10px,0);opacity:0}10%{opacity:.9}100%{transform:translate3d(var(--dx),420px,0);opacity:0}}
+.xm-star{position:absolute;right:1.2rem;top:1rem;width:46px;height:46px;opacity:.95;animation:xmTw 3.2s ease-in-out infinite}
+@keyframes xmTw{50%{transform:scale(1.12) rotate(8deg);opacity:.75}}
+.xm-fig{position:relative;background:#fff;border:1px solid rgba(28,26,22,.08);border-radius:1.8rem;padding:1.3rem 1.2rem 1rem;
+  box-shadow:0 1px 2px rgba(20,19,16,.04),0 14px 30px -12px rgba(20,19,16,.12);margin:2.2rem 0}
+.xm-fig:before{content:"";position:absolute;left:1.4rem;right:1.4rem;top:0;height:4px;border-radius:0 0 6px 6px;
+  background:repeating-linear-gradient(90deg,var(--red) 0 18px,var(--gold) 18px 36px,#2f7d4f 36px 54px)}
+@media(min-width:1024px){.xm-wide{margin-left:-4.5rem;margin-right:-4.5rem}}
+.xm-lab{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--red);margin-top:.5rem}
+.xm-ttl{font-family:"Plus Jakarta Sans",ui-sans-serif;font-weight:800;letter-spacing:-.01em;color:#141310;font-size:1.2rem;line-height:1.25;margin:.15rem 0 .35rem}
+.xm-sub{font-size:13.5px;line-height:1.55;color:#5c5648;margin-bottom:1rem}
+.xm-src{font-size:11.5px;line-height:1.45;color:#7a7364;margin-top:.9rem}
+.xm-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.xm-scroll>svg{display:block;min-width:620px;width:100%;height:auto}
+.xm-legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:12px;color:#5c5648;margin:0 0 .8rem}
+.xm-legend span{display:inline-flex;align-items:center;gap:.4rem}
+.xm-legend i{width:12px;height:12px;border-radius:4px;display:inline-block}
+/* bars */
+.xm-row{display:grid;grid-template-columns:6.4rem 1fr 3.1rem;align-items:center;gap:.7rem;padding:.38rem 0;border-bottom:1px dashed rgba(28,26,22,.08)}
+.xm-row:last-child{border-bottom:0}
+.xm-name{font-size:13.5px;font-weight:700;color:#1c1a16;line-height:1.2}
+.xm-name small{display:block;font-weight:500;font-size:11px;color:#7a7364}
+.xm-bars{display:grid;gap:3px}
+.xm-bar{height:9px;border-radius:6px;background:rgba(28,26,22,.05);position:relative;overflow:hidden}
+.xm-bar i{position:absolute;inset:0 auto 0 0;width:var(--w);border-radius:6px;transform-origin:left;transition:transform 1s cubic-bezier(.23,1,.32,1) var(--dl,0s)}
+.xm-anim .xm-bar i{transform:scaleX(0)}
+.xm-anim .xm-in .xm-bar i{transform:scaleX(1)}
+.xm-urok{background:linear-gradient(90deg,#c9443d,#e07a5f)}
+.xm-koszt{background:linear-gradient(90deg,#2f7d4f,#6fb58a)}
+.xm-pill{justify-self:end;font-family:"Plus Jakarta Sans",ui-sans-serif;font-weight:800;font-size:13px;color:#4a3708;background:linear-gradient(135deg,#f6e3a8,#e8c26a);border-radius:999px;padding:.25rem .55rem}
+.xm-one{height:14px}
+.xm-val{justify-self:end;font-size:12.5px;font-weight:700;color:#3e3a32;white-space:nowrap}
+.xm-two{display:grid;gap:1.2rem}
+@media(min-width:900px){.xm-two{grid-template-columns:1fr 1fr}}
+.xm-two .xm-row{grid-template-columns:5.6rem 1fr 3.6rem}
+/* calendar */
+.xm-cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.4rem}
+.xm-day{border-radius:1rem;padding:.55rem .3rem .5rem;text-align:center;background:#efebe1;color:#5c5648;min-height:5.2rem;display:flex;flex-direction:column;justify-content:space-between;border:1px solid transparent}
+.xm-day b{display:block;font-family:"Plus Jakarta Sans",ui-sans-serif;font-size:1.25rem;line-height:1;color:inherit}
+.xm-day s{text-decoration:none;font-size:10px;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.xm-day em{font-style:normal;font-size:10.5px;line-height:1.2;font-weight:600}
+.xm-hol{background:linear-gradient(160deg,#c9443d,#8e2230);color:#fff}
+.xm-wk{background:linear-gradient(160deg,#2f7d4f,#1d4a3b);color:#fff}
+.xm-pto{background:repeating-linear-gradient(135deg,#fff6d8 0 8px,#fbeab4 8px 16px);color:#6b4d05;border:1.5px dashed #d9a93a}
+.xm-work{background:#efebe1}
+.xm-comp{background:linear-gradient(160deg,#e8c26a,#d9a93a);color:#4a3708}
+@media(max-width:520px){.xm-fig{padding:1.1rem .85rem .9rem}.xm-cal{gap:.25rem}.xm-day{padding:.4rem .1rem;min-height:4.7rem;border-radius:.7rem}.xm-day b{font-size:1rem}.xm-day em{font-size:8.5px;overflow-wrap:anywhere;hyphens:auto}.xm-day s{font-size:8px;letter-spacing:0}.xm-row{grid-template-columns:5rem 1fr 2.8rem;gap:.5rem}.xm-two .xm-row{grid-template-columns:4.6rem 1fr 3.3rem}.xm-name{font-size:12.5px}}
+.xm-calhead{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;margin-bottom:.8rem}
+.xm-count{font-family:"Plus Jakarta Sans",ui-sans-serif;font-weight:800;font-size:2.4rem;line-height:1;color:var(--red)}
+/* cards */
+.xm-cards{display:grid;gap:1rem;margin-top:2rem;margin-bottom:2rem}
+@media(min-width:720px){.xm-cards{grid-template-columns:1fr 1fr}.xm-cards .xm-card:last-child:nth-child(odd){grid-column:1/-1}}
+.xm-card{position:relative;background:#fff;border:1px solid rgba(28,26,22,.08);border-radius:1.6rem;overflow:hidden;box-shadow:0 14px 30px -14px rgba(20,19,16,.18);display:flex;flex-direction:column}
+.xm-head{position:relative;padding:1rem 1.1rem .9rem;color:#fff;overflow:hidden}
+.xm-head svg{position:absolute;right:-8px;top:-8px;width:96px;height:96px;opacity:.22}
+.xm-head h4{font-family:"Plus Jakarta Sans",ui-sans-serif;font-weight:800;font-size:1.25rem;line-height:1.1;margin:0;letter-spacing:-.01em}
+.xm-head p{margin:.2rem 0 0;font-size:12px;opacity:.88}
+.xm-badge{position:absolute;right:.9rem;bottom:.8rem;font-family:"Plus Jakarta Sans",ui-sans-serif;font-weight:800;font-size:12.5px;background:rgba(255,255,255,.95);color:#1c1a16;border-radius:999px;padding:.2rem .6rem}
+.xm-body{padding:.9rem 1.1rem 1.1rem;font-size:13.5px;line-height:1.55;color:#3e3a32;display:grid;gap:.55rem;flex:1}
+.xm-body p{margin:0}
+.xm-kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .6rem;font-size:12.5px;border-top:1px dashed rgba(28,26,22,.12);padding-top:.55rem}
+.xm-kv dt{color:#7a7364;font-weight:600}.xm-kv dd{margin:0;color:#1c1a16;font-weight:600}
+.g-hu{background:linear-gradient(135deg,#7d1f27,#c9443d)}
+.g-fr{background:linear-gradient(135deg,#1e3a6b,#4a72b8)}
+.g-pl{background:linear-gradient(135deg,#8e2230,#d4574a)}
+.g-lv{background:linear-gradient(135deg,#5b1f3a,#a8456a)}
+.g-se{background:linear-gradient(135deg,#143d5c,#3f86a8)}
+.g-ro{background:linear-gradient(135deg,#6a4a12,#c99a2e)}
+.g-de{background:linear-gradient(135deg,#1d4a3b,#3f8a68)}
+.g-sun{background:linear-gradient(135deg,#d9731e,#f0a830)}
+.g-sun2{background:linear-gradient(135deg,#c2453a,#ec8a4a)}
+.g-sun3{background:linear-gradient(135deg,#b8541c,#e8a13a)}
+.xm-note{font-size:12.5px;line-height:1.55;color:#7a7364;font-style:italic}
+.xm a.xm-link{color:#b34a22;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(prefers-reduced-motion:reduce){.xm-snow i,.xm-star{animation:none}.xm-bar i{transition:none}}
+</style>
+
+<script>
+(function(){
+  try{
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    document.documentElement.classList.add('xm-anim');
+    var run=function(){
+      var els=document.querySelectorAll('.xm-fig');
+      if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('xm-in')});return;}
+      var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('xm-in');io.unobserve(x.target);}})},{threshold:.18});
+      els.forEach(function(e){io.observe(e)});
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+  }catch(e){}
+})();
+</script>
+<div class="xm prose-article text-[16px] leading-[1.75] text-ink-700 space-y-5">
+        <div class="xm xm-banner xm-wide">
+  <div class="xm-snow" aria-hidden="true"><i style="--x:43%;--s:4px;--t:13s;--d:-5.9s;--dx:-31px"></i><i style="--x:70%;--s:3px;--t:11s;--d:-5.2s;--dx:24px"></i><i style="--x:29%;--s:3px;--t:7s;--d:-3.9s;--dx:-32px"></i><i style="--x:32%;--s:3px;--t:8s;--d:-3.8s;--dx:32px"></i><i style="--x:17%;--s:4px;--t:10s;--d:-5.6s;--dx:-33px"></i><i style="--x:75%;--s:3px;--t:13s;--d:-0.4s;--dx:-12px"></i><i style="--x:7%;--s:3px;--t:9s;--d:-2.6s;--dx:-22px"></i><i style="--x:71%;--s:3px;--t:8s;--d:-2.8s;--dx:-17px"></i><i style="--x:15%;--s:3px;--t:8s;--d:-5.8s;--dx:7px"></i><i style="--x:14%;--s:3px;--t:10s;--d:-0.6s;--dx:-33px"></i><i style="--x:81%;--s:4px;--t:13s;--d:-6.1s;--dx:14px"></i><i style="--x:42%;--s:6px;--t:8s;--d:-8.3s;--dx:6px"></i><i style="--x:40%;--s:4px;--t:9s;--d:-6.3s;--dx:-9px"></i><i style="--x:12%;--s:3px;--t:11s;--d:-4.7s;--dx:3px"></i><i style="--x:95%;--s:6px;--t:11s;--d:-5.5s;--dx:-31px"></i><i style="--x:17%;--s:3px;--t:13s;--d:-1.5s;--dx:3px"></i><i style="--x:21%;--s:6px;--t:13s;--d:-0.4s;--dx:-31px"></i><i style="--x:73%;--s:3px;--t:11s;--d:-3.1s;--dx:4px"></i><i style="--x:78%;--s:6px;--t:8s;--d:-7.2s;--dx:-32px"></i><i style="--x:13%;--s:5px;--t:13s;--d:-6.3s;--dx:-32px"></i><i style="--x:9%;--s:4px;--t:10s;--d:-2.8s;--dx:33px"></i><i style="--x:89%;--s:6px;--t:11s;--d:-6.4s;--dx:4px"></i><i style="--x:4%;--s:6px;--t:11s;--d:-1.5s;--dx:-26px"></i><i style="--x:65%;--s:3px;--t:9s;--d:-6.9s;--dx:-24px"></i><i style="--x:96%;--s:4px;--t:13s;--d:-3.5s;--dx:23px"></i><i style="--x:12%;--s:4px;--t:13s;--d:-3.6s;--dx:-5px"></i></div>
+  <svg class="xm-star" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2l4.6 14.2L43 17.5l-11.5 8.7L35.7 41 24 32.4 12.3 41l4.2-14.8L5 17.5l14.4-1.3z" fill="#e8c26a"/></svg>
+  <div class="xm-eyebrow">Świąteczny raport podróżniczy 2026</div>
+  <div class="xm-big">30 miast, jedno pytanie:<br><em>gdzie w święta jest najpiękniej?</em></div>
+  <div class="xm-stats">
+    <div class="xm-stat"><b>66,9/100</b><span>Budapeszt, najwyższy wynik łączny</span></div>
+    <div class="xm-stat"><b>71,6/100</b><span>Strasburg, rekord uroku</span></div>
+    <div class="xm-stat"><b>~378 zł</b><span>najtańsza noc w grudniu (Wrocław)</span></div>
+    <div class="xm-stat"><b>11 dni</b><span>wolnego za 3 dni urlopu</span></div>
+  </div>
+</div>
+        <p>Strasburg wygrywa w urodzie, Göteborg w cenie, a w klasyfikacji łącznej pierwszy jest Budapeszt. Tak wygląda tegoroczny Ranking Świątecznej Magii firmy Saily, który porównuje 30 europejskich miast na podstawie danych z października. Połowę punktów daje rachunek za hotel, grzańca i tani obiad, drugą połowę urok: liczba straganów, zabytki z listy UNESCO, dni ze śniegiem i świąteczne atrakcje. Wygrywa więc ten, kto potrafi jedno i drugie naraz.</p>
+        <p>Zanim wybierzesz miasto, spójrz w kalendarz. Wigilia wypada w czwartek i od 2025 roku jest ustawowo wolna od pracy, po niej przychodzą piątek i sobota, a za sobotnie 26 grudnia pracodawca wyznacza dzień wolny w innym terminie. Jeśli wskaże 31 grudnia, trzy dni urlopu, od 28 do 30 grudnia, dają jedenaście dni przerwy: od 24 grudnia do 3 stycznia. To wystarczy na wyjazd dłuższy niż weekendowy city break.</p>
+        <figure class="xm-fig xm-wide">
+  <div class="xm-lab">Wykres 1 · Kalendarz</div>
+  <div class="xm-calhead"><span class="xm-count">11</span><div class="xm-ttl">dni przerwy od 24 grudnia do 3 stycznia</div></div>
+  <div class="xm-sub">Trzy dni urlopu (28–30 grudnia) plus dzień wolny za sobotnie święto, który wyznacza pracodawca. Pierwszy rząd to 21–27 grudnia, drugi to 28 grudnia – 3 stycznia.</div>
+  <div class="xm-legend"><span><i style="background:#b3302f"></i>święto</span><span><i style="background:#2f7d4f"></i>weekend</span><span><i style="background:#fbeab4;border:1.5px dashed #d9a93a"></i>urlop do wzięcia</span><span><i style="background:#e8c26a"></i>dzień za 26 XII</span></div>
+  <div class="xm-cal"><div class="xm-day xm-work"><s>pon</s><b>21</b><em>praca</em></div><div class="xm-day xm-work"><s>wt</s><b>22</b><em>praca</em></div><div class="xm-day xm-work"><s>śr</s><b>23</b><em>praca</em></div><div class="xm-day xm-hol"><s>czw</s><b>24</b><em>Wigilia</em></div><div class="xm-day xm-hol"><s>pt</s><b>25</b><em>Boże Narodzenie</em></div><div class="xm-day xm-hol"><s>sob</s><b>26</b><em>II dzień świąt</em></div><div class="xm-day xm-wk"><s>nd</s><b>27</b><em>niedziela</em></div><div class="xm-day xm-pto"><s>pon</s><b>28</b><em>urlop</em></div><div class="xm-day xm-pto"><s>wt</s><b>29</b><em>urlop</em></div><div class="xm-day xm-pto"><s>śr</s><b>30</b><em>urlop</em></div><div class="xm-day xm-comp"><s>czw</s><b>31</b><em>dzień za 26 XII</em></div><div class="xm-day xm-hol"><s>pt</s><b>1</b><em>Nowy Rok</em></div><div class="xm-day xm-wk"><s>sob</s><b>2</b><em>weekend</em></div><div class="xm-day xm-wk"><s>nd</s><b>3</b><em>weekend</em></div></div>
+  <div class="xm-src">Schemat zakłada, że pracodawca wskaże 31 grudnia jako dzień wolny za 26 grudnia (sobota). Dotyczy pracowników etatowych, przy B2B tego prawa nie ma. Źródło: infakt.pl, Infor.</div>
+</figure>
+        <p>Czołówka rankingu jest wyjątkowo ciasna. Od Budapesztu (66,9 pkt) do Kolonii na piątym miejscu (65,0) dzieli miasta niespełna dwa punkty, a dziesiątkę zamyka Drezno z wynikiem 59,1. Polska wypada nadspodziewanie dobrze: Wrocław jest trzeci, Gdańsk dziewiąty, a Kraków, czternasty, też mieści się w pierwszej piętnastce. Budapeszt zawdzięcza prowadzenie połączeniu, które trudno znaleźć gdzie indziej: trójwymiarowe projekcje na fasadzie Bazyliki św. Stefana, diabelski młyn, lodowisko i hotel za około 620 zł za noc.</p>
+        <figure class="xm-fig xm-wide">
+  <div class="xm-lab">Wykres 2 · Ranking</div>
+  <div class="xm-ttl">Top 10 jarmarków: złoty wynik łączny, a pod nim urok i koszty</div>
+  <div class="xm-sub">Każde miasto dostaje po połowie punktów za urok i za koszty. Długość pasków to wynik w skali 0–100.</div>
+  <div class="xm-legend"><span><i style="background:#c9443d"></i>urok</span><span><i style="background:#2f7d4f"></i>koszty (im dłuższy pasek, tym taniej)</span><span><i style="background:#e8c26a"></i>wynik łączny</span></div>
+  <div class="xm-row"><div class="xm-name">1. Budapeszt<small>Węgry</small></div>
+<div class="xm-bars"><div class="xm-bar"><i class="xm-urok" style="--w:55.0%;--dl:0.00s"></i></div><div class="xm-bar"><i class="xm-koszt" style="--w:78.8%;--dl:0.00s"></i></div></div>
+<div class="xm-pill">66,9</div></div><div class="xm-row"><div class="xm-name">2. Göteborg<small>Szwecja</small></div>
+<div class="xm-bars"><div class="xm-bar"><i class="xm-urok" style="--w:44.0%;--dl:0.06s"></i></div><div class="xm-bar"><i class="xm-koszt" style="--w:89.2%;--dl:0.06s"></i></div></div>
+<div class="xm-pill">66,6</div></div><div class="xm-row"><div class="xm-name">3. Wrocław<small>Polska</small></div>
+<div class="xm-bars"><div class="xm-bar"><i class="xm-urok" style="--w:45.8%;--dl:0.12s"></i></div><div class="xm-bar"><i class="xm-koszt" style="--w:85.6%;--dl:0.12s"></i></div></div>
+<div class="xm-pill">65,7</div></div><div class="xm-row"><div class="xm-name">4. Ryga<small>Łotwa</small></div>
+<div class="xm-bars"><div class="xm-bar"><i class="xm-urok" style="--w:55.7%;--dl:0.18s"></i></div><div class="xm-bar"><i class="xm-koszt" style="--w:75.1%;--dl:0.18s"></i></div></div>
+<div class="xm-pill">65,4</div></div><div class="xm-row"><div class="xm-name">5. Kolonia<small>Niemcy</small></div>
+<div class="xm-bars"><div class="xm-bar"><i class="xm-urok" style="--w:57.6%;--dl:0.24s"></i></div><div class="xm-bar"><i class="xm-koszt" style="--w:72.4%;--dl:0.24s"></i></div></div>
+<div class="xm-pill">65,0</div></div><div class="xm-row"><div class="xm-name">6. Sibiu<small>Rumunia</small></div>
+<div class="xm-bars"><div class="xm-bar"><i class="xm-urok" style="--w:41.9%;--dl:0.30s"></i></div><div class="xm-bar"><i class="xm-koszt" style="--w:85.8%;--dl:0.30s"></i></div></div>
+<div class="xm-pill">63,9</div></div><div class="xm-row"><div class="xm-name">7. Strasburg<small>Francja</small></div>
+<div class="xm-bars"><div class="xm-bar"><i class="xm-urok" style="--w:71.6%;--dl:0.36s"></i></div><div class="xm-bar"><i class="xm-koszt" style="--w:52.2%;--dl:0.36s"></i></div></div>
+<div class="xm-pill">61,9</div></div><div class="xm-row"><div class="xm-name">8. Zagrzeb<small>Chorwacja</small></div>
+<div class="xm-bars"><div class="xm-bar"><i class="xm-urok" style="--w:40.8%;--dl:0.42s"></i></div><div class="xm-bar"><i class="xm-koszt" style="--w:81.8%;--dl:0.42s"></i></div></div>
+<div class="xm-pill">61,3</div></div><div class="xm-row"><div class="xm-name">9. Gdańsk<small>Polska</small></div>
+<div class="xm-bars"><div class="xm-bar"><i class="xm-urok" style="--w:44.5%;--dl:0.48s"></i></div><div class="xm-bar"><i class="xm-koszt" style="--w:76.3%;--dl:0.48s"></i></div></div>
+<div class="xm-pill">60,4</div></div><div class="xm-row"><div class="xm-name">10. Drezno<small>Niemcy</small></div>
+<div class="xm-bars"><div class="xm-bar"><i class="xm-urok" style="--w:52.8%;--dl:0.54s"></i></div><div class="xm-bar"><i class="xm-koszt" style="--w:65.3%;--dl:0.54s"></i></div></div>
+<div class="xm-pill">59,1</div></div>
+  <div class="xm-src">Źródło: Ranking Świątecznej Magii 2026, Saily (dane z października 2026).</div>
+</figure>
+        <p>Najciekawiej widać to na wykresie, który zestawia urok z kosztami. Strasburg ma rekord uroku (71,6 pkt), ale przy średnio 1395 zł za noc w hotelu jego wynik kosztowy to tylko 52,2. Göteborg jest jego lustrzanym odbiciem: 89,2 pkt za koszty i 44 za urok. W prawym górnym rogu, tam gdzie jest i ładnie, i niedrogo, zmieściły się Budapeszt, Ryga, Kolonia i Drezno. Na przeciwnym biegunie leżą Brugia, Manchester i Bazylea, a Wiedeń, który ze świętami kojarzy się jak mało które miasto, jest dopiero dwudziesty pierwszy, bo średnia cena hotelu sięga tam 1685 zł.</p>
+        <figure class="xm-fig xm-wide">
+  <div class="xm-lab">Wykres 3 · Urok kontra koszty</div>
+  <div class="xm-ttl">Gdzie jest ładnie i niedrogo, a gdzie ładnie i drogo</div>
+  <div class="xm-sub">Każda kropka to jedno z 30 miast z rankingu. Im bardziej w prawo, tym więcej uroku. Im wyżej, tym taniej.</div>
+  <div class="xm-legend"><span><i style="background:#e8c26a;border:1.5px solid #8a6410"></i>pierwsza dziesiątka</span><span><i style="background:#c9443d"></i>Polska</span><span><i style="background:#2f7d4f;opacity:.6"></i>pozostałe miasta</span></div>
+  <div class="xm-scroll"><svg viewBox="0 0 720 470" role="img" aria-label="Wykres punktowy: urok i koszty 30 europejskich jarmarków"><rect x="459.2" y="24.0" width="240.8" height="172.4" rx="14" fill="#f6e3a8" opacity=".55"/><text x="692.0" y="32.9" text-anchor="end" font-size="13" font-weight="800" fill="#8a6410">PIĘKNIE I NIEDROGO</text><text x="66.0" y="403.2" font-size="12" font-weight="700" fill="#a39c8c">DROGO I MNIEJ BAJKOWO</text><line x1="58.0" x2="58.0" y1="24" y2="418" stroke="#e2ddd0" stroke-dasharray="3 5"/><text x="58.0" y="436" text-anchor="middle" font-size="12" fill="#7a7364">0</text><line x1="218.5" x2="218.5" y1="24" y2="418" stroke="#e2ddd0" stroke-dasharray="3 5"/><text x="218.5" y="436" text-anchor="middle" font-size="12" fill="#7a7364">20</text><line x1="379.0" x2="379.0" y1="24" y2="418" stroke="#e2ddd0" stroke-dasharray="3 5"/><text x="379.0" y="436" text-anchor="middle" font-size="12" fill="#7a7364">40</text><line x1="539.5" x2="539.5" y1="24" y2="418" stroke="#e2ddd0" stroke-dasharray="3 5"/><text x="539.5" y="436" text-anchor="middle" font-size="12" fill="#7a7364">60</text><line x1="700.0" x2="700.0" y1="24" y2="418" stroke="#e2ddd0" stroke-dasharray="3 5"/><text x="700.0" y="436" text-anchor="middle" font-size="12" fill="#7a7364">80</text><line x1="58" x2="700" y1="393.4" y2="393.4" stroke="#e2ddd0" stroke-dasharray="3 5"/><text x="48" y="397.4" text-anchor="end" font-size="12" fill="#7a7364">20</text><line x1="58" x2="700" y1="294.9" y2="294.9" stroke="#e2ddd0" stroke-dasharray="3 5"/><text x="48" y="298.9" text-anchor="end" font-size="12" fill="#7a7364">40</text><line x1="58" x2="700" y1="196.4" y2="196.4" stroke="#e2ddd0" stroke-dasharray="3 5"/><text x="48" y="200.4" text-anchor="end" font-size="12" fill="#7a7364">60</text><line x1="58" x2="700" y1="97.9" y2="97.9" stroke="#e2ddd0" stroke-dasharray="3 5"/><text x="48" y="101.9" text-anchor="end" font-size="12" fill="#7a7364">80</text><text x="379.0" y="460" text-anchor="middle" font-size="13" font-weight="700" fill="#3e3a32">UROK (stragany, UNESCO, śnieg, atrakcje) →</text><text transform="translate(16 221.0) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#3e3a32">NISKIE KOSZTY (wyżej = taniej) →</text><circle cx="499.4" cy="103.8" r="7.5" fill="#e8c26a" stroke="#8a6410" stroke-width="1.6"/><text x="508.4" y="107.8" text-anchor="start" font-size="12.5" font-weight="800" fill="#1c1a16" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Budapeszt</text><circle cx="411.1" cy="52.6" r="7.5" fill="#e8c26a" stroke="#8a6410" stroke-width="1.6"/><text x="420.1" y="56.6" text-anchor="start" font-size="12.5" font-weight="800" fill="#1c1a16" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Göteborg</text><circle cx="425.5" cy="70.3" r="7.5" fill="#c9443d" stroke="#fff" stroke-width="2"/><text x="434.5" y="74.3" text-anchor="start" font-size="12.5" font-weight="800" fill="#1c1a16" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Wrocław</text><circle cx="505.0" cy="122.0" r="7.5" fill="#e8c26a" stroke="#8a6410" stroke-width="1.6"/><text x="514.0" y="126.0" text-anchor="start" font-size="12.5" font-weight="800" fill="#1c1a16" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Ryga</text><circle cx="520.2" cy="135.3" r="7.5" fill="#e8c26a" stroke="#8a6410" stroke-width="1.6"/><text x="529.2" y="139.3" text-anchor="start" font-size="12.5" font-weight="800" fill="#1c1a16" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Kolonia</text><circle cx="394.2" cy="69.3" r="7.5" fill="#e8c26a" stroke="#8a6410" stroke-width="1.6"/><text x="385.2" y="73.3" text-anchor="end" font-size="12.5" font-weight="800" fill="#1c1a16" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Sibiu</text><circle cx="632.6" cy="234.8" r="7.5" fill="#e8c26a" stroke="#8a6410" stroke-width="1.6"/><text x="632.6" y="223.8" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1c1a16" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Strasburg</text><circle cx="385.4" cy="89.0" r="7.5" fill="#e8c26a" stroke="#8a6410" stroke-width="1.6"/><text x="376.4" y="93.0" text-anchor="end" font-size="12.5" font-weight="800" fill="#1c1a16" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Zagrzeb</text><circle cx="415.1" cy="116.1" r="7.5" fill="#c9443d" stroke="#fff" stroke-width="2"/><text x="424.1" y="120.1" text-anchor="start" font-size="12.5" font-weight="800" fill="#1c1a16" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Gdańsk</text><circle cx="481.7" cy="170.3" r="7.5" fill="#e8c26a" stroke="#8a6410" stroke-width="1.6"/><text x="490.7" y="174.3" text-anchor="start" font-size="12.5" font-weight="800" fill="#1c1a16" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Drezno</text><circle cx="571.6" cy="231.8" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><text x="562.6" y="243.8" text-anchor="end" font-size="12.5" font-weight="600" fill="#5c5648" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Bruksela</text><circle cx="369.4" cy="112.7" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><text x="360.4" y="115.7" text-anchor="end" font-size="12.5" font-weight="600" fill="#5c5648" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Berlin</text><circle cx="359.7" cy="117.6" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><circle cx="360.5" cy="124.5" r="7.5" fill="#c9443d" stroke="#fff" stroke-width="2"/><text x="350.5" y="141.5" text-anchor="end" font-size="12.5" font-weight="800" fill="#1c1a16" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Kraków</text><circle cx="522.6" cy="255.5" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><text x="513.6" y="259.5" text-anchor="end" font-size="12.5" font-weight="600" fill="#5c5648" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Salzburg</text><circle cx="317.2" cy="133.8" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><circle cx="358.9" cy="170.8" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><text x="349.9" y="174.8" text-anchor="end" font-size="12.5" font-weight="600" fill="#5c5648" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Praga</text><circle cx="297.1" cy="135.3" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><circle cx="337.3" cy="162.9" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><circle cx="320.4" cy="157.0" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><circle cx="496.2" cy="275.2" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><text x="487.2" y="287.2" text-anchor="end" font-size="12.5" font-weight="600" fill="#5c5648" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Wiedeń</text><circle cx="408.7" cy="222.5" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><circle cx="353.3" cy="207.7" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><circle cx="171.2" cy="99.4" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><text x="180.2" y="103.4" text-anchor="start" font-size="12.5" font-weight="600" fill="#5c5648" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Bratysława</text><circle cx="387.0" cy="241.7" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><circle cx="379.0" cy="305.7" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><text x="370.0" y="309.7" text-anchor="end" font-size="12.5" font-weight="600" fill="#5c5648" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Edynburg</text><circle cx="224.1" cy="259.4" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><circle cx="381.4" cy="376.6" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><text x="390.4" y="380.6" text-anchor="start" font-size="12.5" font-weight="600" fill="#5c5648" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Bazylea</text><circle cx="375.0" cy="378.1" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><text x="366.0" y="382.1" text-anchor="end" font-size="12.5" font-weight="600" fill="#5c5648" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Brugia</text><circle cx="309.2" cy="355.0" r="5" fill="#2f7d4f" opacity=".55" stroke="#fff" stroke-width="1.5"/><text x="300.2" y="359.0" text-anchor="end" font-size="12.5" font-weight="600" fill="#5c5648" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">Manchester</text></svg></div>
+  <div class="xm-src">Źródło: Ranking Świątecznej Magii 2026, Saily. Niektóre miasta bez podpisu, żeby wykres był czytelny. Na telefonie przesuń wykres w bok.</div>
+</figure>
+        <p>Różnice w cenach są większe, niż sugeruje sama kolejność w rankingu. Za średnią noc w grudniu zapłacisz we Wrocławiu około 378 zł, w Brugii około 2380 zł, czyli sześć razy więcej. Z grzańcem jest podobnie: w Sibiu kubek kosztuje euro, w Edynburgu 8,80 euro. To średnie z badania, a nie aktualne oferty, i nie obejmują płatnych wejść, jak bilet do parku Liseberg w Göteborgu.</p>
+        <figure class="xm-fig xm-wide">
+  <div class="xm-lab">Wykres 4 · Dwa rachunki</div>
+  <div class="xm-ttl">Noc w hotelu i kubek grzańca: rozstęp jak między sklepem a butikiem</div>
+  <div class="xm-two">
+    <div><div class="xm-sub"><b>Średnia cena hotelu za noc w grudniu</b>, w zł</div><div class="xm-row"><div class="xm-name">Wrocław</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:15.9%;--dl:0.00s;background:linear-gradient(90deg,#2f7d4f,#e8c26a)"></i></div></div><div class="xm-val">~378 zł</div></div><div class="xm-row"><div class="xm-name">Göteborg</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:16.4%;--dl:0.05s;background:linear-gradient(90deg,#2f7d4f,#e8c26a)"></i></div></div><div class="xm-val">~390 zł</div></div><div class="xm-row"><div class="xm-name">Kraków</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:18.1%;--dl:0.10s;background:linear-gradient(90deg,#2f7d4f,#e8c26a)"></i></div></div><div class="xm-val">~430 zł</div></div><div class="xm-row"><div class="xm-name">Berlin</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:20.1%;--dl:0.15s;background:linear-gradient(90deg,#2f7d4f,#e8c26a)"></i></div></div><div class="xm-val">~478 zł</div></div><div class="xm-row"><div class="xm-name">Ryga</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:25.3%;--dl:0.20s;background:linear-gradient(90deg,#2f7d4f,#e8c26a)"></i></div></div><div class="xm-val">~603 zł</div></div><div class="xm-row"><div class="xm-name">Budapeszt</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:26.2%;--dl:0.25s;background:linear-gradient(90deg,#2f7d4f,#e8c26a)"></i></div></div><div class="xm-val">~623 zł</div></div><div class="xm-row"><div class="xm-name">Zagrzeb</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:27.9%;--dl:0.30s;background:linear-gradient(90deg,#2f7d4f,#e8c26a)"></i></div></div><div class="xm-val">~663 zł</div></div><div class="xm-row"><div class="xm-name">Drezno</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:34.6%;--dl:0.35s;background:linear-gradient(90deg,#e8c26a,#d4574a)"></i></div></div><div class="xm-val">~824 zł</div></div><div class="xm-row"><div class="xm-name">Strasburg</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:58.6%;--dl:0.40s;background:linear-gradient(90deg,#e8c26a,#d4574a)"></i></div></div><div class="xm-val">~1395 zł</div></div><div class="xm-row"><div class="xm-name">Wiedeń</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:70.8%;--dl:0.45s;background:linear-gradient(90deg,#d4574a,#8e2230)"></i></div></div><div class="xm-val">~1685 zł</div></div><div class="xm-row"><div class="xm-name">Manchester</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:88.7%;--dl:0.50s;background:linear-gradient(90deg,#d4574a,#8e2230)"></i></div></div><div class="xm-val">~2111 zł</div></div><div class="xm-row"><div class="xm-name">Brugia</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:100.0%;--dl:0.55s;background:linear-gradient(90deg,#d4574a,#8e2230)"></i></div></div><div class="xm-val">~2380 zł</div></div></div>
+    <div><div class="xm-sub"><b>Kubek grzanego wina</b>, w zł (przeliczone z euro)</div><div class="xm-row"><div class="xm-name">Sibiu</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:10.5%;--dl:0.00s;background:linear-gradient(90deg,#8e2230,#d4574a)"></i></div></div><div class="xm-val">~4 zł</div></div><div class="xm-row"><div class="xm-name">Göteborg</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:26.3%;--dl:0.05s;background:linear-gradient(90deg,#8e2230,#d4574a)"></i></div></div><div class="xm-val">~10 zł</div></div><div class="xm-row"><div class="xm-name">Zagrzeb</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:39.5%;--dl:0.10s;background:linear-gradient(90deg,#8e2230,#d4574a)"></i></div></div><div class="xm-val">~15 zł</div></div><div class="xm-row"><div class="xm-name">Budapeszt</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:42.1%;--dl:0.15s;background:linear-gradient(90deg,#8e2230,#d4574a)"></i></div></div><div class="xm-val">~16 zł</div></div><div class="xm-row"><div class="xm-name">Wrocław</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:55.3%;--dl:0.20s;background:linear-gradient(90deg,#8e2230,#d4574a)"></i></div></div><div class="xm-val">~21 zł</div></div><div class="xm-row"><div class="xm-name">Strasburg</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:57.9%;--dl:0.25s;background:linear-gradient(90deg,#8e2230,#d4574a)"></i></div></div><div class="xm-val">~22 zł</div></div><div class="xm-row"><div class="xm-name">Gdańsk</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:60.5%;--dl:0.30s;background:linear-gradient(90deg,#8e2230,#d4574a)"></i></div></div><div class="xm-val">~23 zł</div></div><div class="xm-row"><div class="xm-name">Kraków</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:84.2%;--dl:0.35s;background:linear-gradient(90deg,#8e2230,#d4574a)"></i></div></div><div class="xm-val">~32 zł</div></div><div class="xm-row"><div class="xm-name">Tallinn</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:86.8%;--dl:0.40s;background:linear-gradient(90deg,#8e2230,#d4574a)"></i></div></div><div class="xm-val">~33 zł</div></div><div class="xm-row"><div class="xm-name">Edynburg</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:100.0%;--dl:0.45s;background:linear-gradient(90deg,#8e2230,#d4574a)"></i></div></div><div class="xm-val">~38 zł</div></div><div class="xm-row"><div class="xm-name">Kopenhaga</div><div class="xm-bars"><div class="xm-bar xm-one"><i style="--w:100.0%;--dl:0.50s;background:linear-gradient(90deg,#8e2230,#d4574a)"></i></div></div><div class="xm-val">~38 zł</div></div></div>
+  </div>
+  <div class="xm-src">Źródło: Saily, orientacyjne średnie z badania z października 2026, nie aktualne oferty. Ceny grzańca mogą oddawać najniższą znalezioną stawkę.</div>
+</figure>
+        <p>Najczęstszy błąd przy planowaniu to założenie, że jarmark działa tak długo, jak trwają święta. Wiele z nich zamyka się przed Bożym Narodzeniem: kolońska oferta przy katedrze i gdański jarmark kończą się 23 grudnia, Strasburg i Drezno 24 grudnia, pierwszy o 18:00, drugi o 14:00. Kto chce zjeść kürtőskalács w pierwszy dzień świąt, powinien celować w Budapeszt (do 1 stycznia), Rygę i Sibiu (do 3 stycznia) albo Zagrzeb (do 7 stycznia). Wrocław działa do 7 stycznia, ale 24 i 25 grudnia jest nieczynny i wraca 26-go w zmienionych godzinach.</p>
+        <figure class="xm-fig xm-wide">
+  <div class="xm-lab">Wykres 5 · Kiedy jarmark jest otwarty</div>
+  <div class="xm-ttl">Cztery z dziesięciu kończą się przed pierwszym dniem świąt</div>
+  <div class="xm-sub">Złota kolumna to 24–26 grudnia. Czerwone paski to jarmarki, które w pierwszy dzień świąt są już zamknięte. We Wrocławiu znak × oznacza dni nieczynne (24, 25 XII i 1 I).</div>
+  <div class="xm-scroll"><svg viewBox="0 0 760 440" role="img" aria-label="Terminy działania jarmarków bożonarodzeniowych wokół świąt 2026"><defs><linearGradient id="xmBad" x1="0" x2="1"><stop offset="0" stop-color="#e07a5f"/><stop offset="1" stop-color="#b3302f"/></linearGradient><linearGradient id="xmOk" x1="0" x2="1"><stop offset="0" stop-color="#6fb58a"/><stop offset="1" stop-color="#2f7d4f"/></linearGradient></defs><rect x="320.3" y="34" width="85.1" height="376" rx="14" fill="#f6e3a8" opacity=".7"/><text x="362.9" y="26" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a6410">24–26 XII · ŚWIĘTA</text><line x1="150.0" x2="150.0" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="178.4" x2="178.4" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="206.8" x2="206.8" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="235.1" x2="235.1" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="263.5" x2="263.5" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="291.9" x2="291.9" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="320.3" x2="320.3" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="348.7" x2="348.7" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="377.0" x2="377.0" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="405.4" x2="405.4" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="433.8" x2="433.8" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="462.2" x2="462.2" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="490.6" x2="490.6" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="519.0" x2="519.0" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="547.3" x2="547.3" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="575.7" x2="575.7" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="604.1" x2="604.1" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="632.5" x2="632.5" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="660.9" x2="660.9" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="689.2" x2="689.2" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="717.6" x2="717.6" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><line x1="746.0" x2="746.0" y1="42" y2="410" stroke="#e2ddd0" stroke-width="1" stroke-dasharray="2 5"/><text x="164.2" y="428" text-anchor="middle" font-size="12" fill="#7a7364" font-weight="600">18 XII</text><text x="249.3" y="428" text-anchor="middle" font-size="12" fill="#7a7364" font-weight="600">21</text><text x="334.5" y="428" text-anchor="middle" font-size="12" fill="#7a7364" font-weight="600">24</text><text x="419.6" y="428" text-anchor="middle" font-size="12" fill="#7a7364" font-weight="600">27</text><text x="504.8" y="428" text-anchor="middle" font-size="12" fill="#7a7364" font-weight="600">30</text><text x="589.9" y="428" text-anchor="middle" font-size="12" fill="#7a7364" font-weight="600">2 I</text><text x="675.0" y="428" text-anchor="middle" font-size="12" fill="#7a7364" font-weight="600">5 I</text><text x="138" y="68.0" text-anchor="end" font-size="13" font-weight="700" fill="#1c1a16">Kolonia (katedra)</text><rect x="150.0" y="53" width="170.3" height="20" rx="9" fill="url(#xmBad)"/><text x="327.3" y="68.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#5c5648">do 23 XII</text><text x="138" y="104.0" text-anchor="end" font-size="13" font-weight="700" fill="#1c1a16">Gdańsk</text><rect x="150.0" y="89" width="170.3" height="20" rx="9" fill="url(#xmBad)"/><text x="327.3" y="104.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#5c5648">do 23 XII</text><text x="138" y="140.0" text-anchor="end" font-size="13" font-weight="700" fill="#1c1a16">Strasburg</text><rect x="150.0" y="125" width="191.6" height="20" rx="9" fill="url(#xmBad)"/><text x="348.6" y="140.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#5c5648">do 24 XII, 18:00</text><text x="138" y="176.0" text-anchor="end" font-size="13" font-weight="700" fill="#1c1a16">Drezno</text><rect x="150.0" y="161" width="186.7" height="20" rx="9" fill="url(#xmBad)"/><text x="343.7" y="176.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#5c5648">do 24 XII, 14:00</text><text x="138" y="212.0" text-anchor="end" font-size="13" font-weight="700" fill="#1c1a16">Göteborg (Liseberg)</text><rect x="150.0" y="197" width="369.0" height="20" rx="9" fill="url(#xmOk)"/><text x="526.0" y="212.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#5c5648">do 30 XII</text><text x="138" y="248.0" text-anchor="end" font-size="13" font-weight="700" fill="#1c1a16">Budapeszt</text><rect x="150.0" y="233" width="425.7" height="20" rx="9" fill="url(#xmOk)"/><text x="582.7" y="248.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#5c5648">do 1 I</text><text x="138" y="284.0" text-anchor="end" font-size="13" font-weight="700" fill="#1c1a16">Ryga</text><rect x="150.0" y="269" width="482.5" height="20" rx="9" fill="url(#xmOk)"/><text x="639.5" y="284.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#5c5648">do 3 I</text><text x="138" y="320.0" text-anchor="end" font-size="13" font-weight="700" fill="#1c1a16">Sibiu</text><rect x="150.0" y="305" width="482.5" height="20" rx="9" fill="url(#xmOk)"/><text x="639.5" y="320.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#5c5648">do 3 I</text><text x="138" y="356.0" text-anchor="end" font-size="13" font-weight="700" fill="#1c1a16">Wrocław</text><rect x="150.0" y="341" width="596.0" height="20" rx="9" fill="url(#xmOk)"/><rect x="321.3" y="339" width="26.4" height="24" rx="4" fill="#fff"/><text x="334.5" y="356.0" text-anchor="middle" font-size="11" font-weight="800" fill="#b3302f">×</text><rect x="349.7" y="339" width="26.4" height="24" rx="4" fill="#fff"/><text x="362.9" y="356.0" text-anchor="middle" font-size="11" font-weight="800" fill="#b3302f">×</text><rect x="548.3" y="339" width="26.4" height="24" rx="4" fill="#fff"/><text x="561.5" y="356.0" text-anchor="middle" font-size="11" font-weight="800" fill="#b3302f">×</text><text x="738.0" y="356.0" text-anchor="end" font-size="11.5" font-weight="800" fill="#fff" paint-order="stroke" stroke="#1d4a3b" stroke-width="3" stroke-linejoin="round">do 7 I</text><text x="138" y="392.0" text-anchor="end" font-size="13" font-weight="700" fill="#1c1a16">Zagrzeb</text><rect x="150.0" y="377" width="596.0" height="20" rx="9" fill="url(#xmOk)"/><text x="738.0" y="392.0" text-anchor="end" font-size="11.5" font-weight="800" fill="#fff" paint-order="stroke" stroke="#1d4a3b" stroke-width="3" stroke-linejoin="round">do 7 I</text></svg></div>
+  <div class="xm-src">Źródło: Saily, terminy 2026 wg opublikowanych informacji o imprezach. Godziny mogą się zmienić, w święta obowiązują zmienione godziny. Na telefonie przesuń wykres w bok.</div>
+</figure>
+        <p>Za liczbami stoją konkretne place. W Strasburgu ranking naliczył około 284 stoisk na ośmiu jarmarkach, Ryga stawia stragany na Placu Katedralnym w centrum z listy UNESCO, a Göteborg przenosi święta do parku rozrywki Liseberg. Historyczne dane mówią o około 10 dniach ze śniegiem w grudniu w Göteborgu i około 11 we Wrocławiu i Rydze, choć to średnia, a nie prognoza. Drezno ma Striezelmarkt z 1434 roku, uznawany za najstarszy jarmark bożonarodzeniowy w Niemczech, a Sibiu najtańsze grzane wino w zestawieniu i średniowieczny Wielki Rynek.</p>
+        <div class="xm-cards xm-wide"><article class="xm-card"><div class="xm-head g-hu"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><g id="a"><path d="M50 8V92M50 22l-11-10M50 22l11-10M50 78l-11 10M50 78l11 10"/></g><use href="#a" transform="rotate(60 50 50)"/><use href="#a" transform="rotate(120 50 50)"/></svg><h4>Budapeszt</h4><p>Węgry · plac Świętego Stefana</p><span class="xm-badge">66,9 pkt</span></div>
+<div class="xm-body"><p>Drewniane stragany pod Bazyliką, a na jej fasadzie trójwymiarowe projekcje świetlne. W komplecie diabelski młyn, lodowisko i Mikołaj, wstęp bez biletu.</p><dl class="xm-kv"><dt>Kiedy</dt><dd>13 XI – 1 I</dd><dt>Spróbuj</dt><dd>kürtőskalács, forralt bor</dd><dt>Nocleg</dt><dd>~623 zł / noc</dd></dl></div></article><article class="xm-card"><div class="xm-head g-fr"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><g id="a"><path d="M50 8V92M50 22l-11-10M50 22l11-10M50 78l-11 10M50 78l11 10"/></g><use href="#a" transform="rotate(60 50 50)"/><use href="#a" transform="rotate(120 50 50)"/></svg><h4>Strasburg</h4><p>Francja · Place Kléber i okolice</p><span class="xm-badge">71,6 uroku</span></div>
+<div class="xm-body"><p>Stolica Bożego Narodzenia: około 284 stoiska na ośmiu jarmarkach w centrum wpisanym na listę UNESCO. Najładniejszy i najdroższy w tym zestawieniu.</p><dl class="xm-kv"><dt>Kiedy</dt><dd>27 XI – 24 XII (w Wigilię do 18:00)</dd><dt>Spróbuj</dt><dd>bredle, tarte flambée</dd><dt>Nocleg</dt><dd>~1395 zł / noc</dd></dl></div></article><article class="xm-card"><div class="xm-head g-pl"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><g id="a"><path d="M50 8V92M50 22l-11-10M50 22l11-10M50 78l-11 10M50 78l11 10"/></g><use href="#a" transform="rotate(60 50 50)"/><use href="#a" transform="rotate(120 50 50)"/></svg><h4>Wrocław</h4><p>Polska · Rynek i Plac Solny</p><span class="xm-badge">65,7 pkt</span></div>
+<div class="xm-body"><p>Około 260 straganów, Bajkowy Las i najtańszy hotel w całym rankingu. Historyczne dane mówią o około 11 dniach ze śniegiem w grudniu.</p><dl class="xm-kv"><dt>Kiedy</dt><dd>20 XI – 7 I, nieczynny 24–25 XII</dd><dt>Spróbuj</dt><dd>grillowany oscypek, piernik</dd><dt>Nocleg</dt><dd>~378 zł / noc</dd></dl></div></article><article class="xm-card"><div class="xm-head g-lv"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><g id="a"><path d="M50 8V92M50 22l-11-10M50 22l11-10M50 78l-11 10M50 78l11 10"/></g><use href="#a" transform="rotate(60 50 50)"/><use href="#a" transform="rotate(120 50 50)"/></svg><h4>Ryga</h4><p>Łotwa · Plac Katedralny</p><span class="xm-badge">65,4 pkt</span></div>
+<div class="xm-body"><p>Stragany w średniowiecznym centrum z listy UNESCO i długa tradycja ubierania choinek. Jarmark trwa do trzeciego stycznia.</p><dl class="xm-kv"><dt>Kiedy</dt><dd>27 XI – 3 I</dd><dt>Spróbuj</dt><dd>piparkūkas, pieczone migdały</dd><dt>Nocleg</dt><dd>~603 zł / noc</dd></dl></div></article><article class="xm-card"><div class="xm-head g-se"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><g id="a"><path d="M50 8V92M50 22l-11-10M50 22l11-10M50 78l-11 10M50 78l11 10"/></g><use href="#a" transform="rotate(60 50 50)"/><use href="#a" transform="rotate(120 50 50)"/></svg><h4>Göteborg</h4><p>Szwecja · park Liseberg</p><span class="xm-badge">89,2 kosztów</span></div>
+<div class="xm-body"><p>Park rozrywki zamienia się w zimową krainę z Wioską Mikołaja, a ranking dał miastu maksimum za świąteczne atrakcje. Wejście płatne, od 125 SEK.</p><dl class="xm-kv"><dt>Kiedy</dt><dd>14 XI – 30 XII, wybrane dni</dd><dt>Spróbuj</dt><dd>glögg, pierniczki</dd><dt>Nocleg</dt><dd>~390 zł / noc</dd></dl></div></article><article class="xm-card"><div class="xm-head g-ro"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><g id="a"><path d="M50 8V92M50 22l-11-10M50 22l11-10M50 78l-11 10M50 78l11 10"/></g><use href="#a" transform="rotate(60 50 50)"/><use href="#a" transform="rotate(120 50 50)"/></svg><h4>Sibiu</h4><p>Rumunia · Wielki Rynek</p><span class="xm-badge">grzaniec ~4 zł</span></div>
+<div class="xm-body"><p>Najtańsze grzane wino w zestawieniu, czyli około euro za kubek, i średniowieczny rynek z diabelskim młynem i Domem Świętego Mikołaja.</p><dl class="xm-kv"><dt>Kiedy</dt><dd>13 XI – 3 I</dd><dt>Spróbuj</dt><dd>rumuńskie pierniczki</dd><dt>Nocleg</dt><dd>~945 zł / noc</dd></dl></div></article><article class="xm-card"><div class="xm-head g-de"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><g id="a"><path d="M50 8V92M50 22l-11-10M50 22l11-10M50 78l-11 10M50 78l11 10"/></g><use href="#a" transform="rotate(60 50 50)"/><use href="#a" transform="rotate(120 50 50)"/></svg><h4>Drezno</h4><p>Niemcy · Altmarkt</p><span class="xm-badge">od 1434 r.</span></div>
+<div class="xm-body"><p>Striezelmarkt uchodzi za najstarszy jarmark bożonarodzeniowy w Niemczech, z wielką świąteczną piramidą i ciastem Christstollen.</p><dl class="xm-kv"><dt>Kiedy</dt><dd>25 XI – 24 XII (w Wigilię 10–14)</dd><dt>Spróbuj</dt><dd>Christstollen, Glühwein</dd><dt>Nocleg</dt><dd>~824 zł / noc</dd></dl></div></article></div>
+        <p>Nie każdy marzy o śniegu. RMF24 wylicza kierunki, na których w grudniu da się zjeść obiad na zewnątrz: Wyspy Kanaryjskie z temperaturą w ciągu dnia często 20–24°C, Maderę z 18–21°C, Malagę i Cypr z 16–19°C, Maltę i Algarve z 15–18°C oraz Kretę, gdzie bywa chłodniej i deszczowo. Funchal przed świętami zamienia się w miasto iluminacji, a w Maladze na Calle Larios gromadzą się tłumy pod lampkami. Na Krecie trzeba liczyć się z tym, że część obiektów turystycznych w grudniu stoi zamknięta.</p>
+        <figure class="xm-fig xm-wide">
+  <div class="xm-lab">Wykres 6 · Święta w słońcu</div>
+  <div class="xm-ttl">Ile stopni w ciągu dnia w grudniu</div>
+  <div class="xm-sub">Pasek pokazuje typowy zakres temperatur dziennych. Skala od 12 do 26°C.</div>
+  <div class="xm-row" style="grid-template-columns:8.2rem 1fr 4.4rem"><div class="xm-name">Wyspy Kanaryjskie</div><div class="xm-bar xm-one" style="background:linear-gradient(90deg,rgba(47,125,79,.08),rgba(240,168,48,.12))"><i style="left:57.1%;--w:28.6%;background:linear-gradient(90deg,#f0a830,#d9731e);--dl:0.00s;inset:0 auto 0 57.1%"></i></div><div class="xm-val">20–24°C</div></div><div class="xm-row" style="grid-template-columns:8.2rem 1fr 4.4rem"><div class="xm-name">Madera</div><div class="xm-bar xm-one" style="background:linear-gradient(90deg,rgba(47,125,79,.08),rgba(240,168,48,.12))"><i style="left:42.9%;--w:21.4%;background:linear-gradient(90deg,#f0a830,#d9731e);--dl:0.06s;inset:0 auto 0 42.9%"></i></div><div class="xm-val">18–21°C</div></div><div class="xm-row" style="grid-template-columns:8.2rem 1fr 4.4rem"><div class="xm-name">Malaga</div><div class="xm-bar xm-one" style="background:linear-gradient(90deg,rgba(47,125,79,.08),rgba(240,168,48,.12))"><i style="left:28.6%;--w:21.4%;background:linear-gradient(90deg,#f0a830,#d9731e);--dl:0.12s;inset:0 auto 0 28.6%"></i></div><div class="xm-val">16–19°C</div></div><div class="xm-row" style="grid-template-columns:8.2rem 1fr 4.4rem"><div class="xm-name">Cypr</div><div class="xm-bar xm-one" style="background:linear-gradient(90deg,rgba(47,125,79,.08),rgba(240,168,48,.12))"><i style="left:28.6%;--w:21.4%;background:linear-gradient(90deg,#f0a830,#d9731e);--dl:0.18s;inset:0 auto 0 28.6%"></i></div><div class="xm-val">16–19°C</div></div><div class="xm-row" style="grid-template-columns:8.2rem 1fr 4.4rem"><div class="xm-name">Malta</div><div class="xm-bar xm-one" style="background:linear-gradient(90deg,rgba(47,125,79,.08),rgba(240,168,48,.12))"><i style="left:21.4%;--w:21.4%;background:linear-gradient(90deg,#f0a830,#d9731e);--dl:0.24s;inset:0 auto 0 21.4%"></i></div><div class="xm-val">15–18°C</div></div><div class="xm-row" style="grid-template-columns:8.2rem 1fr 4.4rem"><div class="xm-name">Algarve</div><div class="xm-bar xm-one" style="background:linear-gradient(90deg,rgba(47,125,79,.08),rgba(240,168,48,.12))"><i style="left:21.4%;--w:21.4%;background:linear-gradient(90deg,#f0a830,#d9731e);--dl:0.30s;inset:0 auto 0 21.4%"></i></div><div class="xm-val">15–18°C</div></div><div class="xm-row" style="grid-template-columns:8.2rem 1fr 4.4rem"><div class="xm-name">Kreta</div><div class="xm-bar xm-one" style="background:linear-gradient(90deg,rgba(47,125,79,.08),rgba(240,168,48,.12))"><i style="left:14.3%;--w:28.6%;background:linear-gradient(90deg,#f0a830,#d9731e);--dl:0.36s;inset:0 auto 0 14.3%"></i></div><div class="xm-val">14–18°C</div></div>
+  <div class="xm-src">Źródło: RMF24 (5 grudnia 2026). To typowe zakresy, nie prognoza na konkretne dni.</div>
+</figure>
+        <div class="xm-cards xm-wide"><article class="xm-card"><div class="xm-head g-sun"><svg viewBox="0 0 100 100" aria-hidden="true" fill="#fff" stroke="#fff" stroke-width="6" stroke-linecap="round"><circle cx="50" cy="50" r="16" stroke="none"/><path d="M50 10v14M50 76v14M10 50h14M76 50h14M22 22l10 10M68 68l10 10M78 22L68 32M32 68L22 78"/></svg><h4>Wyspy Kanaryjskie</h4><p>Hiszpania · Teneryfa, Gran Canaria, Lanzarote</p><span class="xm-badge">20–24°C</span></div>
+<div class="xm-body"><p>Prawie jak lato w grudniu: plaże na południu Teneryfy, wydmy Maspalomas na Gran Canarii, spokojniejsze Lanzarote. Obiad pod gołym niebem, a nie pod grzejnikiem.</p><dl class="xm-kv"><dt>Dla kogo</dt><dd>chcą całkiem oderwać się od zimy</dd></dl></div></article><article class="xm-card"><div class="xm-head g-sun2"><svg viewBox="0 0 100 100" aria-hidden="true" fill="#fff" stroke="#fff" stroke-width="6" stroke-linecap="round"><circle cx="50" cy="50" r="16" stroke="none"/><path d="M50 10v14M50 76v14M10 50h14M76 50h14M22 22l10 10M68 68l10 10M78 22L68 32M32 68L22 78"/></svg><h4>Madera</h4><p>Portugalia · Funchal</p><span class="xm-badge">18–21°C</span></div>
+<div class="xm-body"><p>Funchal w święta zamienia się w miasto świateł: iluminacje, koncerty i lokalne targi. Do tego klify i górskie szlaki.</p><dl class="xm-kv"><dt>Dla kogo</dt><dd>natura i klimat zamiast plażowania</dd></dl></div></article><article class="xm-card"><div class="xm-head g-sun3"><svg viewBox="0 0 100 100" aria-hidden="true" fill="#fff" stroke="#fff" stroke-width="6" stroke-linecap="round"><circle cx="50" cy="50" r="16" stroke="none"/><path d="M50 10v14M50 76v14M10 50h14M76 50h14M22 22l10 10M68 68l10 10M78 22L68 32M32 68L22 78"/></svg><h4>Malaga</h4><p>Hiszpania · Calle Larios</p><span class="xm-badge">16–19°C</span></div>
+<div class="xm-body"><p>Główna ulica centrum, Calle Larios, przyciąga tłumy pod świątecznymi lampkami. Stąd blisko do Marbelli, Nerji i Estepony.</p><dl class="xm-kv"><dt>Dla kogo</dt><dd>miasto, jedzenie i słońce</dd></dl></div></article></div>
+        <p>Przy tak krótkim oknie wolnego loty i noclegi znikają najszybciej, więc rezerwację lepiej zrobić wcześniej niż później, a godziny otwarcia wybranego jarmarku sprawdzić w dniu, w którym kupujesz bilety. W OgarnijWakacje.pl możesz trzymać plan dni, listę pakowania, wspólny budżet i dokumenty podróży w jednym miejscu, co przy wyjeździe z rodziną oszczędza sporo nerwów. A jeśli święta mają Cię zabrać w góry, zajrzyj najpierw do tekstu <a class="xm-link" href="zimowe-wakacje-w-gorach-co-zalatwic-przed-wyjsciem-na-szlak.html">o zimowych wakacjach w górach</a>. Jedna rzecz na koniec: w Polsce od 24 do 27 grudnia obowiązuje zakaz handlu, więc zapasy na drogę kupisz najpóźniej 23-go.</p>
+        <p><span class="xm-note">Źródła danych: Ranking Świątecznej Magii 2026 (Saily, październik 2026), RMF24 (5 grudnia 2026), infakt.pl i Infor (kalendarz dni wolnych). Ceny, terminy i godziny to dane badawcze i mogą się zmienić, więc przed rezerwacją sprawdź aktualne informacje.</span></p>
+      </div>
+
+      <div id="partnersStrip" class="mt-12 pt-8 border-t border-ink-900/[0.08]">
+  <p class="text-[11.5px] font-bold uppercase tracking-wide text-ink-400 mb-4">Nasi partnerzy</p>
+  <div id="partnersLogos" class="flex flex-wrap items-center gap-x-8 gap-y-5"></div>
+</div>
+<script>
+  fetch('../data/partners.json').then(function (r) { return r.ok ? r.json() : []; }).then(function (partners) {
+    var el = document.getElementById('partnersLogos');
+    var strip = document.getElementById('partnersStrip');
+    if (!el || !partners || !partners.length) { if (strip) strip.remove(); return; }
+    el.innerHTML = partners.map(function (p) {
+      return '<a href="' + p.link + '" target="_blank" rel="sponsored noopener" title="' + p.name + '" class="opacity-70 hover:opacity-100 transition-opacity duration-160">' +
+        '<img src="../' + p.logo + '" alt="' + (p.alt || p.name) + '" loading="lazy" class="h-7 sm:h-8 w-auto grayscale hover:grayscale-0 transition-all duration-160" /></a>';
+    }).join('');
+  }).catch(function () { var strip = document.getElementById('partnersStrip'); if (strip) strip.remove(); });
+</script>
+
+      <div class="mt-14 pt-8 border-t border-ink-900/[0.08] flex flex-wrap items-center justify-between gap-4">
+        <a href="../newsy.html" class="pressable inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white font-semibold text-[13.5px] px-5 py-3 rounded-full transition-colors duration-160">
+          Zobacz więcej newsów
+        </a>
+        <a href="../index.html#pobierz" class="pressable inline-flex items-center gap-2 bg-white hover:bg-ink-50 border border-ink-900/12 text-ink-900 font-semibold text-[13.5px] px-5 py-3 rounded-full transition-colors duration-160">
+          Pobierz aplikację
+        </a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="border-t border-ink-900/[0.07] py-12">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-wrap items-center justify-between gap-6 mb-8">
+      <a href="../index.html" class="flex items-center gap-2.5">
+        <img src="../logo.svg" alt="OgarnijWakacje.pl" class="h-11 w-auto" />
+      </a>
+      <div class="flex flex-wrap gap-x-7 gap-y-2 text-[12.5px] font-medium text-ink-500">
+        <a href="../newsy.html" class="hover:text-ink-900 transition-colors duration-160">Newsy</a>
+        <a href="../miejsca.html" class="hover:text-ink-900 transition-colors duration-160">Miejsca</a>
+        <a href="../ciekawostki.html" class="hover:text-ink-900 transition-colors duration-160">Ciekawostki</a>
+        <a href="../poradniki.html" class="hover:text-ink-900 transition-colors duration-160">Poradniki</a>
+        <a href="../poznaj-aplikacje.html" class="hover:text-ink-900 transition-colors duration-160">Poznaj aplikację</a>
+        <a href="../index.html#pobierz" class="hover:text-ink-900 transition-colors duration-160">Beta</a>
+      </div>
+    </div>
+    <div class="pt-6 border-t border-ink-900/[0.07] flex flex-wrap justify-between gap-3 text-[12px] text-ink-400">
+      <span>© 2026 OgarnijWakacje.pl. Wszelkie prawa zastrzeżone.</span>
+      <span class="flex gap-4"><a href="#" class="hover:text-ink-700 transition-colors duration-160">Redakcja</a><a href="#" class="hover:text-ink-700 transition-colors duration-160">Reklama</a><a href="#" class="hover:text-ink-700 transition-colors duration-160">Regulamin</a><a href="#" id="cookieSettingsLink" class="hover:text-ink-700 transition-colors duration-160">Ustawienia cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });
+  window.addEventListener('load', () => { if (window.lucide) lucide.createIcons(); });
+  (function () {
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    if (!btn || !menu) return;
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.innerHTML = open ? '<i data-lucide="x" class="w-4.5 h-4.5"></i>' : '<i data-lucide="menu" class="w-4.5 h-4.5"></i>';
+      if (window.lucide) lucide.createIcons();
+    });
+  })();
+  document.querySelectorAll('.pressable').forEach(function (el) {
+    el.classList.add('transition-transform');
+  });
+</script>
+</body>
+</html>
