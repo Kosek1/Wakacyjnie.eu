@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Wylot przed 19 grudnia, rachunek nawet o połowę niższy: ceny wakacji poza sezonem w liczbach — OgarnijWakacje.pl</title>
+<meta name="description" content="Analiza Wakacje.pl: ten sam hotel z wylotem 1–18 grudnia bywa nawet o 52 proc. tańszy niż tuż przed świętami. Wykresy pokazują oszczędności, ranking kierunków na święta i ceny lotów z regionalnych lotnisk." />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+          display: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui'],
+        },
+        colors: {
+          ink: {
+            950: '#141310',
+            900: '#1c1a16',
+            800: '#2a2722',
+            700: '#3e3a32',
+            600: '#5c5648',
+            500: '#7a7364',
+            400: '#a39c8c',
+            300: '#c7c0b1',
+            200: '#e2ddd0',
+            100: '#efebe1',
+            50: '#faf8f3',
+          },
+          accent: {
+            50: '#fff4e9',
+            100: '#ffe2c4',
+            300: '#ffb570',
+            500: '#e8752e',
+            600: '#c85f1e',
+            700: '#a14a17',
+          },
+          leaf: {
+            500: '#3f6a52',
+            600: '#345a44',
+          },
+          teal: {
+            50: '#eaf7f6',
+            100: '#cdeeec',
+            500: '#4fb8b3',
+            600: '#3b9a95',
+          },
+        },
+        boxShadow: {
+          soft: '0 1px 2px rgba(20,19,16,0.04), 0 12px 28px -8px rgba(20,19,16,0.10)',
+          softer: '0 1px 1px rgba(20,19,16,0.03), 0 6px 16px -6px rgba(20,19,16,0.08)',
+          lifted: '0 30px 70px -20px rgba(20,19,16,0.35)',
+        },
+        transitionTimingFunction: {
+          out: 'cubic-bezier(0.23, 1, 0.32, 1)',
+          inout: 'cubic-bezier(0.77, 0, 0.175, 1)',
+        },
+        borderRadius: {
+          '4xl': '2rem',
+        },
+      },
+    },
+  };
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+<style>
+  :root{
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  }
+  html{ scroll-behavior: smooth; }
+  body{ font-family:'Inter', sans-serif; background:#faf8f3; }
+  h1,h2,h3,h4,h5,.font-display{ font-family:'Plus Jakarta Sans', sans-serif; }
+
+  ::selection{ background:#ffb570; color:#1c1a16; }
+
+  /* focus ring — visible, calm */
+  a:focus-visible, button:focus-visible, input:focus-visible{
+    outline: 2px solid #e8752e;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* reveal-on-scroll */
+  .reveal{ opacity:0; transform: translateY(14px); transition: opacity 620ms var(--ease-out), transform 620ms var(--ease-out); }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+
+  /* cookie consent banner */
+  #cookieBanner{ opacity:0; transform: translateY(16px); transition: opacity 260ms var(--ease-out), transform 260ms var(--ease-out); }
+  #cookieBanner.in{ opacity:1; transform: translateY(0); }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .reveal{ transition: opacity 200ms ease !important; transform:none !important; }
+    *{ animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+
+  /* press feedback for interactive controls */
+  .pressable{ transition: transform 160ms var(--ease-out); }
+  .pressable:active{ transform: scale(0.97); }
+
+  /* range slider */
+  input[type="range"]{ -webkit-appearance:none; appearance:none; width:100%; height:4px; border-radius:99px; background:#e2ddd0; outline:none; }
+  input[type="range"]::-webkit-slider-thumb{
+    -webkit-appearance:none; appearance:none; width:18px; height:18px; border-radius:50%;
+    background:#e8752e; border:3px solid #fff; box-shadow:0 1px 4px rgba(20,19,16,0.35);
+    cursor:pointer; transition: transform 160ms var(--ease-out);
+  }
+  input[type="range"]:active::-webkit-slider-thumb{ transform: scale(1.15); }
+  input[type="range"]::-moz-range-thumb{
+    width:16px; height:16px; border-radius:50%; background:#e8752e; border:3px solid #fff;
+    box-shadow:0 1px 4px rgba(20,19,16,0.35); cursor:pointer;
+  }
+
+  /* ranking bars */
+
+  /* quiz */
+  .quiz-step{ display:none; }
+  .quiz-step.active{ display:block; }
+  .quiz-result-panel{ display:none; }
+  .quiz-result-panel.active{ display:grid; }
+
+  /* showcase tabs */
+  .app-screen{ position:absolute; inset:0; opacity:0; transform: scale(1.02); filter: blur(6px); transition: opacity 480ms var(--ease-in-out), transform 480ms var(--ease-in-out), filter 480ms var(--ease-in-out); pointer-events:none; }
+  .app-screen.active{ opacity:1; transform: scale(1); filter: blur(0); pointer-events:auto; }
+  .showcase-progress > div{ height:100%; width:0%; background:#ffb570; }
+  .showcase-progress > div.filling{ animation: fillbar 5000ms linear forwards; }
+  .showcase-progress > div.filled{ width:100%; }
+  @keyframes fillbar{ from{ width:0%; } to{ width:100%; } }
+
+  /* mobile menu */
+  #mobileMenu{ transform: translateY(-8px); opacity:0; pointer-events:none; transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out); }
+  #mobileMenu.open{ transform: translateY(0); opacity:1; pointer-events:auto; }
+
+  .trip-card{ background-size:cover; background-position:center; }
+  .glass-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+
+  /* subtle float animation for hero decorative chips */
+  @keyframes floaty{ 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-8px); } }
+  .float-slow{ animation: floaty 6s var(--ease-in-out) infinite; }
+  .float-slower{ animation: floaty 8s var(--ease-in-out) infinite; animation-delay: .8s; }
+
+  /* "Poznaj aplikację" nav item — tiny phone + palm duo that wakes up on hover */
+  .app-nav-icons{ transform-origin: bottom left; }
+  .app-nav-phone, .app-nav-palm{
+    transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+  }
+  @media (hover: hover) and (pointer: fine){
+    .app-nav-link:hover .app-nav-phone{ transform: translateY(-3px) rotate(-8deg); box-shadow: 0 3px 8px rgba(232,117,46,0.22); }
+    .app-nav-link:hover .app-nav-palm{ transform: translateY(-4px) rotate(10deg); }
+    .app-nav-link:active .app-nav-phone{ transform: translateY(-1px) rotate(-4deg) scale(0.95); }
+    .app-nav-link:active .app-nav-palm{ transform: translateY(-2px) rotate(6deg) scale(0.95); }
+  }
+
+  /* flying parrot decoration in the hero background */
+  .parrot-fly{ position:absolute; left:-10%; top:58%; filter: drop-shadow(0 6px 10px rgba(20,19,16,0.18)); animation: parrotFly 22s var(--ease-in-out) infinite; }
+  @keyframes parrotFly{
+    0%   { left:-10%; top:60%; transform: translateY(0) rotate(-4deg); }
+    20%  { left:18%;  top:38%; transform: translateY(-14px) rotate(2deg); }
+    45%  { left:50%;  top:20%; transform: translateY(8px) rotate(-3deg); }
+    70%  { left:80%;  top:34%; transform: translateY(-10px) rotate(3deg); }
+    100% { left:112%; top:18%; transform: translateY(0) rotate(-4deg); }
+  }
+
+  /* animated weather badge icon */
+  #weatherBadgeIcon svg{ overflow: visible; }
+  .wx-sun{ transform-origin: 16px 16px; animation: wxSpin 26s linear infinite; }
+  @keyframes wxSpin{ to{ transform: rotate(360deg); } }
+  .wx-glow{ animation: wxGlow 3.2s var(--ease-in-out) infinite; transform-origin: 16px 16px; }
+  @keyframes wxGlow{ 0%,100%{ opacity:.55; transform: scale(1); } 50%{ opacity:.9; transform: scale(1.12); } }
+  .wx-cloud{ animation: wxSway 6s var(--ease-in-out) infinite; transform-origin: 16px 20px; }
+  @keyframes wxSway{ 0%,100%{ transform: translateX(-1.5px); } 50%{ transform: translateX(1.5px); } }
+  .wx-drop{ animation: wxDrop 1.3s linear infinite; }
+  @keyframes wxDrop{ 0%{ transform: translateY(-2px); opacity:0; } 25%{ opacity:1; } 90%{ opacity:0; } 100%{ transform: translateY(7px); opacity:0; } }
+  .wx-flake{ animation: wxFlake 2.6s linear infinite; }
+  @keyframes wxFlake{ 0%{ transform: translate(0,-2px); opacity:0; } 20%{ opacity:1; } 90%{ opacity:0; } 100%{ transform: translate(2px,8px); opacity:0; } }
+  .wx-fog-line{ animation: wxFog 3.4s var(--ease-in-out) infinite; }
+  @keyframes wxFog{ 0%,100%{ transform: translateX(-1.5px); opacity:.55; } 50%{ transform: translateX(1.5px); opacity:1; } }
+  .wx-bolt{ animation: wxBolt 2s ease-in-out infinite; }
+  @keyframes wxBolt{ 0%,45%,100%{ opacity:.35; } 50%,58%{ opacity:1; } 65%{ opacity:.35; } }
+
+  /* vintage postcard treatment for the hero card */
+  .postcard-card{
+    position:relative;
+    background:
+      radial-gradient(ellipse at center, transparent 60%, rgba(120,86,38,.05) 100%),
+      radial-gradient(circle at 18% 28%, rgba(120,86,38,.035) 0, transparent 3px) 0 0/150px 150px,
+      radial-gradient(circle at 66% 74%, rgba(120,86,38,.03) 0, transparent 3px) 0 0/170px 170px,
+      radial-gradient(circle at 82% 18%, rgba(120,86,38,.035) 0, transparent 3px) 0 0/130px 130px,
+      radial-gradient(circle at 30% 88%, rgba(120,86,38,.03) 0, transparent 3px) 0 0/190px 190px,
+      #ffffff;
+    box-shadow: 0 0 0 2px #b8863f, 0 0 0 8px #ffffff, 0 0 0 10px #b8863f, 0 25px 70px -20px rgba(20,19,16,.35);
+  }
+  .postcard-corner{ position:absolute; width:30px; height:30px; opacity:.85; z-index:1; }
+  .postcard-watermark{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none; opacity:.06; z-index:-1; }
+  .postcard-stamp{
+    position:absolute; top:18px; right:18px; width:78px; z-index:2;
+    background:#ffffff; border:2px dashed #b8863f; border-radius:2px;
+    padding:8px 6px 7px; text-align:center; transform:rotate(6deg);
+    box-shadow: 2px 3px 6px rgba(70,45,15,.25);
+  }
+  .postcard-postmark{
+    position:absolute; top:40px; right:66px; z-index:3; width:82px; height:82px;
+    opacity:.8; transform:rotate(-12deg); mix-blend-mode:multiply; pointer-events:none;
+  }
+
+  /* WINTER 2026 destinations — bento grid */
+  .winter-card{ position:relative; border-radius:1.75rem; overflow:hidden; background:#0b1830; box-shadow: 0 1px 1px rgba(20,19,16,0.03), 0 6px 16px -6px rgba(20,19,16,0.08); transition: transform 420ms var(--ease-out), box-shadow 420ms var(--ease-out), opacity 380ms var(--ease-out); }
+  .winter-card:hover{ transform: translateY(-6px); box-shadow: 0 25px 60px -20px rgba(11,24,48,0.45); }
+  .winter-card img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform 700ms var(--ease-out); }
+  .winter-card:hover img{ transform: scale(1.07); }
+  .winter-card .winter-scrim{ position:absolute; inset:0; background: linear-gradient(180deg, rgba(11,20,38,0.05) 0%, rgba(11,20,38,0.18) 42%, rgba(8,15,30,0.92) 100%); }
+  .winter-card .winter-ring{ position:absolute; inset:0; border-radius:1.75rem; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.14); transition: box-shadow 420ms var(--ease-out); pointer-events:none; }
+  .winter-card:hover .winter-ring{ box-shadow: inset 0 0 0 1.5px rgba(255,181,112,0.55); }
+  .winter-card.is-hidden{ opacity:0; transform: scale(0.94); pointer-events:none; }
+  .winter-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22); }
+  .winter-cta{ transition: transform 280ms var(--ease-out); }
+  .winter-card:hover .winter-cta{ transform: translateX(3px); }
+</style>
+</head>
+<body class="text-ink-900 antialiased bg-[#faf8f3]">
+<!-- Metadane tego artykułu — czyta je build.js na Netlify przy każdym
+     wdrożeniu, żeby automatycznie zbudować data/articles.json (karty na
+     stronie głównej). Nie edytuj tego bloku ręcznie. -->
+<script type="application/json" id="article-meta">{"slug": "ceny-wakacji-poza-sezonem-grudzien-2026-wylot-przed-swietami-taniej", "title": "Wylot przed 19 grudnia, rachunek nawet o połowę niższy: ceny wakacji poza sezonem w liczbach", "excerpt": "Analiza Wakacje.pl: ten sam hotel z wylotem 1–18 grudnia bywa nawet o 52 proc. tańszy niż tuż przed świętami. Wykresy pokazują oszczędności, ranking kierunków na święta i ceny lotów z regionalnych lotnisk.", "tag": "Trendy", "tagColor": "#33455e", "image": "https://images.pexels.com/photos/30566907/pexels-photo-30566907.jpeg?auto=compress&cs=tinysrgb&w=1200", "gradient": "linear-gradient(160deg,#0a2a36,#0f6b7a 55%,#f2c879)", "date": "2026-12-07", "dateLabel": "7 grudnia 2026", "readTime": "8 min", "url": "artykuly/ceny-wakacji-poza-sezonem-grudzien-2026-wylot-przed-swietami-taniej.html"}</script>
+<header id="site-header" class="sticky top-0 z-50 bg-[#faf8f3]/80 backdrop-blur-md border-b border-ink-900/[0.06]">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <nav class="flex items-center justify-between h-16 sm:h-[72px]">
+      <a href="../index.html" class="flex items-center gap-2.5 shrink-0">
+        <img src="../logo.svg" alt="OgarnijWakacje.pl" class="h-12 sm:h-14 w-auto" />
+      </a>
+
+      <div class="hidden md:flex items-center gap-8 text-[13.5px] font-medium text-ink-600">
+        <a href="../newsy.html" class="hover:text-ink-900 transition-colors duration-160">Newsy</a>
+        <a href="../miejsca.html" class="hover:text-ink-900 transition-colors duration-160">Miejsca</a>
+        <a href="../ciekawostki.html" class="hover:text-ink-900 transition-colors duration-160">Ciekawostki</a>
+        <a href="../poradniki.html" class="hover:text-ink-900 transition-colors duration-160">Poradniki</a>
+        <a href="../poznaj-aplikacje.html" class="app-nav-link group relative inline-flex items-center gap-2 hover:text-ink-900 transition-colors duration-160">
+          Poznaj aplikację
+          <span class="app-nav-icons relative inline-flex items-center w-[30px] h-[20px] shrink-0" aria-hidden="true">
+            <span class="app-nav-phone absolute left-0 top-0 grid place-items-center w-[18px] h-[18px] rounded-[6px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15">
+              <i data-lucide="smartphone" class="w-2.5 h-2.5"></i>
+            </span>
+            <span class="app-nav-palm absolute left-[13px] top-[2px] grid place-items-center w-[15px] h-[15px] rounded-full bg-leaf-500/10 text-leaf-500">
+              <i data-lucide="palmtree" class="w-2.5 h-2.5"></i>
+            </span>
+          </span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <a href="../index.html#pobierz" class="pressable hidden sm:inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white text-[13.5px] font-semibold px-4 py-2.5 rounded-full shadow-softer transition-colors duration-160">
+          Zapisz się do beta
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+        </a>
+        <button id="menuBtn" aria-label="Otwórz menu" aria-expanded="false" class="pressable md:hidden grid place-items-center w-10 h-10 rounded-full border border-ink-900/10">
+          <i data-lucide="menu" class="w-4.5 h-4.5"></i>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div id="mobileMenu" class="md:hidden absolute inset-x-0 top-full bg-[#faf8f3]/95 backdrop-blur-md border-b border-ink-900/[0.06] shadow-soft">
+    <div class="max-w-7xl mx-auto px-5 py-5 flex flex-col gap-1 text-[15px] font-medium">
+      <a href="../newsy.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Newsy</a>
+      <a href="../miejsca.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Miejsca</a>
+      <a href="../ciekawostki.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Ciekawostki</a>
+      <a href="../poradniki.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Poradniki</a>
+      <a href="../poznaj-aplikacje.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5 flex items-center gap-2">
+        Poznaj aplikację
+        <span class="relative inline-flex items-center w-[26px] h-[18px] shrink-0" aria-hidden="true">
+          <span class="absolute left-0 top-0 grid place-items-center w-4 h-4 rounded-[5px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15">
+            <i data-lucide="smartphone" class="w-2.5 h-2.5"></i>
+          </span>
+          <span class="absolute left-[11px] top-[1px] grid place-items-center w-3.5 h-3.5 rounded-full bg-leaf-500/10 text-leaf-500">
+            <i data-lucide="palmtree" class="w-2.5 h-2.5"></i>
+          </span>
+        </span>
+      </a>
+      <a href="../index.html#pobierz" class="mt-2 text-center bg-ink-900 text-white px-3 py-3 rounded-full font-semibold">Zapisz się do beta</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <article class="py-14 sm:py-20">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <a href="../newsy.html" class="flex w-fit items-center gap-2 text-[13px] font-semibold text-ink-500 hover:text-ink-900 transition-colors duration-160 mb-8">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+        Wróć do newsów
+      </a>
+
+      <span class="inline-block text-[11.5px] font-bold uppercase tracking-wide mb-3" style="color:#33455e">Trendy</span>
+      <h1 class="font-display font-extrabold tracking-tight text-[clamp(1.7rem,4.2vw,2.6rem)] leading-[1.12] text-ink-950 mb-4">Wylot przed 19 grudnia, rachunek nawet o połowę niższy: ceny wakacji poza sezonem w liczbach</h1>
+      <div class="text-[12.5px] text-ink-400 uppercase tracking-wide mb-8">8 min · 7 grudnia 2026 · Redakcja OW</div>
+
+      <div class="relative aspect-[16/9] rounded-3xl overflow-hidden border border-ink-900/[0.07] mb-10" style="background-image:linear-gradient(160deg,#0a2a36,#0f6b7a 55%,#f2c879);background-size:cover;">
+        <img src="https://images.pexels.com/photos/30566907/pexels-photo-30566907.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover">
+      </div>
+
+      
+<style>
+.ow{--deep:#0a2a36;--teal:#0f6b7a;--sea:#2aa6a6;--sand:#f2c879;--coral:#e8674a;--ink:#1c1a16}
+.ow *{box-sizing:border-box}
+.ow-banner{position:relative;overflow:hidden;border-radius:2rem;padding:2.6rem 1.6rem 3.4rem;color:#fff;
+  background:radial-gradient(70% 90% at 88% 8%,rgba(242,200,121,.55) 0%,transparent 55%),linear-gradient(165deg,#07222c,#0c4a59 58%,#12808a);
+  box-shadow:0 30px 70px -28px rgba(10,42,54,.75)}
+.ow-sun{position:absolute;right:1.4rem;top:1.2rem;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle,#fff6d8 0%,#f2c879 55%,rgba(242,200,121,0) 72%);animation:owPulse 4s ease-in-out infinite}
+@keyframes owPulse{50%{transform:scale(1.15);opacity:.85}}
+.ow-eyebrow{position:relative;padding-right:4.2rem;font-size:11.5px;letter-spacing:.18em;font-weight:700;text-transform:uppercase;color:var(--sand)}
+.ow-big{position:relative;font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui;font-weight:800;letter-spacing:-.02em;line-height:1.08;font-size:clamp(1.7rem,5vw,2.5rem);margin:.6rem 0 1.4rem}
+.ow-big em{font-style:normal;color:var(--sand)}
+.ow-stats{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+@media(min-width:640px){.ow-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ow-stat{background:rgba(255,255,255,.1);border:1px solid rgba(242,200,121,.4);border-radius:1.1rem;padding:.8rem .9rem;backdrop-filter:blur(3px)}
+.ow-stat b{display:block;font-family:"Plus Jakarta Sans",ui-sans-serif;font-size:1.4rem;line-height:1.1;color:#ffe9b3}
+.ow-stat span{display:block;font-size:12px;line-height:1.35;color:rgba(255,255,255,.82);margin-top:.25rem}
+.ow-waves{position:absolute;left:0;right:0;bottom:-1px;height:44px;overflow:hidden;pointer-events:none}
+.ow-waves svg{position:absolute;left:0;bottom:0;width:200%;height:44px;animation:owWave 14s linear infinite}
+.ow-waves svg+svg{animation-duration:9s;animation-direction:reverse;opacity:.55}
+@keyframes owWave{to{transform:translateX(-50%)}}
+.ow-fig{position:relative;background:#fff;border:1px solid rgba(28,26,22,.08);border-radius:1.8rem;padding:1.3rem 1.2rem 1rem;box-shadow:0 1px 2px rgba(20,19,16,.04),0 14px 30px -12px rgba(20,19,16,.12);margin:2.2rem 0}
+.ow-fig:before{content:"";position:absolute;left:1.4rem;right:1.4rem;top:0;height:4px;border-radius:0 0 6px 6px;background:repeating-linear-gradient(90deg,var(--teal) 0 18px,var(--sand) 18px 36px,var(--coral) 36px 54px)}
+@media(min-width:1024px){.ow-wide{margin-left:-4.5rem;margin-right:-4.5rem}}
+.ow-lab{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--teal);margin-top:.5rem}
+.ow-ttl{font-family:"Plus Jakarta Sans",ui-sans-serif;font-weight:800;letter-spacing:-.01em;color:#141310;font-size:1.2rem;line-height:1.25;margin:.15rem 0 .35rem}
+.ow-sub{font-size:13.5px;line-height:1.55;color:#5c5648;margin-bottom:1rem}
+.ow-src{font-size:11.5px;line-height:1.45;color:#7a7364;margin-top:.9rem}
+.ow-legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:12px;color:#5c5648;margin:0 0 .8rem}
+.ow-legend span{display:inline-flex;align-items:center;gap:.4rem}
+.ow-legend i{width:12px;height:12px;border-radius:4px;display:inline-block}
+.ow-row{display:grid;grid-template-columns:7.2rem minmax(0,1fr) 5.2rem;align-items:center;gap:.7rem;padding:.42rem 0;border-bottom:1px dashed rgba(28,26,22,.08)}
+.ow-row:last-child{border-bottom:0}
+.ow-name{font-size:13.5px;font-weight:700;color:#1c1a16;line-height:1.2}
+.ow-name small{display:block;font-weight:500;font-size:11px;color:#7a7364}
+.ow-bar{height:14px;border-radius:7px;background:rgba(28,26,22,.05);position:relative;overflow:hidden}
+.ow-bar i{position:absolute;inset:0 auto 0 0;width:var(--w);border-radius:7px;transform-origin:left;transition:transform 1s cubic-bezier(.23,1,.32,1) var(--dl,0s)}
+.ow-anim .ow-bar i{transform:scaleX(0)}
+.ow-anim .ow-in .ow-bar i{transform:scaleX(1)}
+.ow-val{justify-self:end;text-align:right;font-size:12.5px;font-weight:800;color:#3e3a32;line-height:1.15}
+.ow-val small{display:block;font-weight:600;font-size:11px;color:#7a7364}
+.g-teal{background:linear-gradient(90deg,#0f6b7a,#4fc3c0)}.g-sand{background:linear-gradient(90deg,#e0a73a,#f2c879)}.g-coral{background:linear-gradient(90deg,#d4574a,#f0906f)}.g-grey{background:linear-gradient(90deg,#8f98a3,#c4cad2)}
+.ow-two{display:grid;gap:1.4rem}
+@media(min-width:900px){.ow-two{grid-template-columns:1fr 1fr}}
+.ow-two .ow-row{grid-template-columns:6.4rem minmax(0,1fr) 3.8rem}
+.ow-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:1rem}
+@media(min-width:720px){.ow-tiles.t4{grid-template-columns:repeat(4,minmax(0,1fr))}.ow-tiles.t2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ow-tile{background:linear-gradient(160deg,#eaf6f6,#fdf4de);border:1px solid rgba(15,107,122,.18);border-radius:1.1rem;padding:.8rem .9rem}
+.ow-tile b{display:block;font-family:"Plus Jakarta Sans",ui-sans-serif;font-size:1.3rem;line-height:1.1;color:#0c4a59}
+.ow-tile span{display:block;font-size:12px;line-height:1.4;color:#5c5648;margin-top:.25rem}
+.ow-dow,.ow-cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.4rem}
+.ow-dow{font-size:10.5px;text-transform:uppercase;letter-spacing:.1em;color:#7a7364;font-weight:700;text-align:center;margin-bottom:.4rem}
+.ow-day{border-radius:.9rem;padding:.45rem .2rem .4rem;text-align:center;min-height:4.4rem;display:flex;flex-direction:column;justify-content:space-between;color:#1c1a16;border:1.5px solid transparent;position:relative}
+.ow-day b{display:block;font-family:"Plus Jakarta Sans",ui-sans-serif;font-size:1.15rem;line-height:1}
+.ow-day em{font-style:normal;font-size:10px;line-height:1.15;font-weight:700}
+.ow-blank{visibility:hidden}
+.d-past{background:#e6eded;color:#8a9a9c}
+.d-today{background:#fff;border-color:#0f6b7a;box-shadow:0 0 0 3px rgba(15,107,122,.18);color:#0c4a59}
+.d-cheap{background:linear-gradient(160deg,#bfe9e6,#7fd0cc);color:#073b44}
+.d-pricey{background:linear-gradient(160deg,#f4a58f,#e8674a);color:#fff}
+.d-hol{background:linear-gradient(160deg,#f8dd9d,#f2c879);color:#5a4107}
+.d-wave{background:linear-gradient(160deg,#fbd9cd,#f4b8a6);color:#6b2a1b}
+.ow-donut{display:grid;gap:1.2rem;align-items:center}
+@media(min-width:760px){.ow-donut{grid-template-columns:240px 1fr}}
+.ow-donut svg{width:100%;max-width:240px;margin:0 auto;display:block}
+.ow-cards{display:grid;gap:1rem;margin-top:2rem;margin-bottom:2rem}
+@media(min-width:720px){.ow-cards{grid-template-columns:1fr 1fr}}
+.ow-card{position:relative;background:#fff;border:1px solid rgba(28,26,22,.08);border-radius:1.6rem;overflow:hidden;box-shadow:0 14px 30px -14px rgba(20,19,16,.18);display:flex;flex-direction:column}
+.ow-head{position:relative;padding:1rem 1.1rem .95rem;color:#fff;overflow:hidden}
+.ow-head svg{position:absolute;right:-8px;top:-8px;width:96px;height:96px;opacity:.22}
+.ow-head h4{font-family:"Plus Jakarta Sans",ui-sans-serif;font-weight:800;font-size:1.25rem;line-height:1.1;margin:0;letter-spacing:-.01em}
+.ow-head p{margin:.2rem 0 0;font-size:12px;opacity:.9}
+.ow-badge{position:absolute;right:.9rem;bottom:.8rem;font-family:"Plus Jakarta Sans",ui-sans-serif;font-weight:800;font-size:12.5px;background:rgba(255,255,255,.95);color:#1c1a16;border-radius:999px;padding:.2rem .6rem}
+.ow-body{padding:.9rem 1.1rem 1.1rem;font-size:13.5px;line-height:1.55;color:#3e3a32;display:grid;gap:.55rem;flex:1}
+.ow-body p{margin:0}
+.ow-kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .6rem;font-size:12.5px;border-top:1px dashed rgba(28,26,22,.12);padding-top:.55rem;margin:0}
+.ow-kv dt{color:#7a7364;font-weight:600}.ow-kv dd{margin:0;color:#1c1a16;font-weight:600}
+.c-cy{background:linear-gradient(135deg,#0c4a7a,#2f8fc4)}.c-tr{background:linear-gradient(135deg,#8e2230,#e0644f)}
+.c-eg{background:linear-gradient(135deg,#b8741c,#f0b24a)}.c-ca{background:linear-gradient(135deg,#0c5c52,#2aa68f)}
+.ow-note{font-size:12.5px;line-height:1.55;color:#7a7364;font-style:italic}
+.ow a.ow-link{color:#0f6b7a;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:520px){.ow-fig{padding:1.1rem .85rem .9rem}.ow-cal,.ow-dow{gap:.22rem}.ow-day{padding:.35rem .05rem;min-height:3.9rem;border-radius:.65rem}.ow-day b{font-size:1rem}.ow-day em{font-size:8.5px}.ow-row{grid-template-columns:5.4rem minmax(0,1fr) 4.2rem;gap:.5rem}.ow-two .ow-row{grid-template-columns:5rem minmax(0,1fr) 3.4rem}.ow-name{font-size:12.5px}}
+@media(prefers-reduced-motion:reduce){.ow-sun,.ow-waves svg{animation:none}.ow-bar i{transition:none}}
+</style>
+
+<script>
+(function(){
+  try{
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    document.documentElement.classList.add('ow-anim');
+    var run=function(){
+      var els=document.querySelectorAll('.ow-fig');
+      if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('ow-in')});return;}
+      var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('ow-in');io.unobserve(x.target);}})},{threshold:.18});
+      els.forEach(function(e){io.observe(e)});
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+  }catch(e){}
+})();
+</script>
+<div class="ow prose-article text-[16px] leading-[1.75] text-ink-700 space-y-5">
+        <div class="ow ow-banner ow-wide">
+  <div class="ow-sun" aria-hidden="true"></div>
+  <div class="ow-eyebrow">Raport cenowy · grudzień 2026</div>
+  <div class="ow-big">Ten sam hotel,<br><em>inny dzień wylotu</em></div>
+  <div class="ow-stats">
+    <div class="ow-stat"><b>do 52%</b><span>taniej: wylot 1–18 XII zamiast 19–23 XII</span></div>
+    <div class="ow-stat"><b>~3 tys. zł</b><span>mniej na osobę, Gran Canaria, 3★ z all inclusive</span></div>
+    <div class="ow-stat"><b>+74%</b><span>o tyle sierpień był droższy niż listopad na Maltę (2025)</span></div>
+    <div class="ow-stat"><b>do 500 zł</b><span>taniej z lotniska regionalnego niż z Warszawy</span></div>
+  </div>
+  <div class="ow-waves" aria-hidden="true"><svg viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 Q150 0 300 22 T600 22 T900 22 T1200 22 V44 H0Z" fill="#faf8f3"/></svg><svg viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 Q150 0 300 22 T600 22 T900 22 T1200 22 V44 H0Z" fill="#faf8f3"/></svg></div>
+</div>
+        <p>Jedenaście dni. Tyle zostało do 18 grudnia, czyli do końca okna, w którym ten sam hotel kosztuje wyraźnie mniej niż przy wylocie tuż przed świętami. Tak wynika z analizy Wakacje.pl z 25 listopada: w wybranych popularnych hotelach wylot między 1 a 18 grudnia bywał nawet o 52 proc. tańszy niż wylot między 19 a 23 grudnia. W przykładzie trzygwiazdkowego hotelu z all inclusive na południu Gran Canarii wcześniejszy wylot dawał blisko 3 tys. zł oszczędności na osobę.</p>
+        <p>Agent porównał najniższe dostępne ceny w obu terminach. Czterogwiazdkowy hotel na Fuerteventurze wypadł o 51 proc. taniej (2 900 zł na osobę), w Hurghadzie różnica wyniosła 50 proc. przy czterech gwiazdkach i 45 proc. przy pięciu, czyli blisko 2 tys. zł oszczędności. To przykłady wybranych hoteli, a nie średnia rynku, i dane z 25 listopada, więc traktuj je jako wskazówkę, w którą stronę ceny idą, a nie obietnicę.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 1 · Kalendarz grudnia</div>
+  <div class="ow-ttl">Okno tańszych wylotów zamyka się 18 grudnia</div>
+  <div class="ow-sub">Turkusowe dni to wyloty, które w analizie Wakacje.pl wypadały taniej niż wyloty z 19–23 grudnia. Samolot ✈ oznacza najczęstsze dni wylotu na święta i sylwestra.</div>
+  <div class="ow-legend"><span><i style="background:#7fd0cc"></i>wylot taniej</span><span><i style="background:#e8674a"></i>wylot 19–23 XII</span><span><i style="background:#f2c879"></i>Wigilia i Boże Narodzenie</span><span><i style="background:#f4b8a6"></i>druga fala wylotów</span></div>
+  <div class="ow-dow"><span>pon</span><span>wt</span><span>śr</span><span>czw</span><span>pt</span><span>sob</span><span>nd</span></div><div class="ow-cal"><div class="ow-day ow-blank"></div><div class="ow-day d-past"><b>1</b><em>minęło</em></div><div class="ow-day d-past"><b>2</b><em>minęło</em></div><div class="ow-day d-past"><b>3</b><em>minęło</em></div><div class="ow-day d-past"><b>4</b><em>minęło</em></div><div class="ow-day d-past"><b>5</b><em>minęło</em></div><div class="ow-day d-past"><b>6</b><em>minęło</em></div><div class="ow-day d-today"><b>7</b><em>dziś</em></div><div class="ow-day d-cheap"><b>8</b><em>taniej</em></div><div class="ow-day d-cheap"><b>9</b><em>taniej</em></div><div class="ow-day d-cheap"><b>10</b><em>taniej</em></div><div class="ow-day d-cheap"><b>11</b><em>taniej</em></div><div class="ow-day d-cheap"><b>12</b><em>taniej</em></div><div class="ow-day d-cheap"><b>13</b><em>taniej</em></div><div class="ow-day d-cheap"><b>14</b><em>taniej</em></div><div class="ow-day d-cheap"><b>15</b><em>taniej</em></div><div class="ow-day d-cheap"><b>16</b><em>taniej</em></div><div class="ow-day d-cheap"><b>17</b><em>taniej</em></div><div class="ow-day d-cheap"><b>18</b><em>taniej</em></div><div class="ow-day d-pricey"><b>19</b><em>drożej ✈</em></div><div class="ow-day d-pricey"><b>20</b><em>drożej ✈</em></div><div class="ow-day d-pricey"><b>21</b><em>drożej</em></div><div class="ow-day d-pricey"><b>22</b><em>drożej ✈</em></div><div class="ow-day d-pricey"><b>23</b><em>drożej</em></div><div class="ow-day d-hol"><b>24</b><em>święta</em></div><div class="ow-day d-hol"><b>25</b><em>święta</em></div><div class="ow-day d-wave"><b>26</b><em>II fala ✈</em></div><div class="ow-day d-wave"><b>27</b><em>II fala ✈</em></div><div class="ow-day d-wave"><b>28</b><em>II fala</em></div><div class="ow-day d-wave"><b>29</b><em>II fala ✈</em></div><div class="ow-day d-wave"><b>30</b><em>II fala</em></div><div class="ow-day d-wave"><b>31</b><em>II fala</em></div><div class="ow-day ow-blank"></div><div class="ow-day ow-blank"></div><div class="ow-day ow-blank"></div></div>
+  <div class="ow-src">Źródło: analiza ofert Wakacje.pl z 25 listopada 2026 (najniższe dostępne ceny w wybranych hotelach) oraz dane rezerwacyjne na okres 18 XII – 6 I. Ceny zmieniają się codziennie, to kierunek, a nie gwarancja.</div>
+</figure>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 2 · Oszczędność na tym samym hotelu</div>
+  <div class="ow-ttl">O ile taniej: wylot 1–18 grudnia kontra 19–23 grudnia</div>
+  <div class="ow-sub">Różnica między najniższymi dostępnymi cenami w czterech wybranych hotelach. Pod procentem oszczędność na osobę, o ile podał ją Wakacje.pl.</div>
+  
+  <div class="ow-row"><div class="ow-name">Gran Canaria<small>3★ · all inclusive</small></div><div class="ow-bar"><i class="g-teal" style="--w:86.7%;--dl:0.00s"></i></div><div class="ow-val">do −52%<small>blisko 3 tys. zł</small></div></div><div class="ow-row"><div class="ow-name">Fuerteventura<small>4★</small></div><div class="ow-bar"><i class="g-teal" style="--w:85.0%;--dl:0.08s"></i></div><div class="ow-val">−51%<small>2 900 zł</small></div></div><div class="ow-row"><div class="ow-name">Hurghada<small>4★</small></div><div class="ow-bar"><i class="g-teal" style="--w:83.3%;--dl:0.16s"></i></div><div class="ow-val">−50%<small>—</small></div></div><div class="ow-row"><div class="ow-name">Hurghada<small>5★</small></div><div class="ow-bar"><i class="g-teal" style="--w:75.0%;--dl:0.24s"></i></div><div class="ow-val">−45%<small>blisko 2 tys. zł</small></div></div>
+  <div class="ow-src">Źródło: Wakacje.pl, analiza z 25 listopada 2026. To przykłady wybranych, popularnych hoteli, nie średnia rynku. Dla Gran Canarii komunikat podaje „do 52%” i blisko 3 tys. zł oszczędności na osobę. Skala paska 0–60%.</div>
+</figure>
+        <p>Sezonowość widać też w średnich z całego roku. Według danych rezerwacyjnych Wakacje.pl z 2025 roku wyjazdy do Turcji i na Cypr kosztowały w sierpniu średnio o 43 proc. więcej niż w listopadzie, a na Maltę aż o 74 proc. Na poziomie pojedynczych hoteli różnice też są wyraźne: za listopadowy pobyt w czterogwiazdkowym hotelu w Hurghadzie klienci płacili średnio o prawie 740 zł na osobę mniej niż w sierpniu, a na Fuerteventurze o ponad 1 400 zł. Skala oszczędności zależy od kierunku, hotelu i terminu.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 3 · Sezonowość</div>
+  <div class="ow-ttl">Sierpień kontra listopad: o ile drożej latem</div>
+  <div class="ow-sub">O tyle średnie ceny wyjazdów zarezerwowanych na sierpień 2025 były wyższe od cen wyjazdów na listopad.</div>
+  
+  <div class="ow-row"><div class="ow-name">Turcja</div><div class="ow-bar"><i class="g-coral" style="--w:53.8%;--dl:0.00s"></i></div><div class="ow-val">+43%</div></div><div class="ow-row"><div class="ow-name">Cypr</div><div class="ow-bar"><i class="g-coral" style="--w:53.8%;--dl:0.10s"></i></div><div class="ow-val">+43%</div></div><div class="ow-row"><div class="ow-name">Malta</div><div class="ow-bar"><i class="g-coral" style="--w:92.5%;--dl:0.20s"></i></div><div class="ow-val">+74%</div></div><div class="ow-tiles t2">
+<div class="ow-tile"><b>~740 zł</b><span>mniej na osobę za listopad niż za sierpień 2025: Hurghada, hotel 4★</span></div>
+<div class="ow-tile"><b>1 400+ zł</b><span>mniej na osobę za listopad niż za sierpień 2025: Fuerteventura, hotel 4★</span></div></div>
+  <div class="ow-src">Źródło: dane rezerwacyjne Wakacje.pl za 2025 rok. Skala paska 0–80%. Skala oszczędności zależy od kierunku, hotelu i terminu.</div>
+</figure>
+        <p>Niższa cena to nie jedyny argument. Marzena Buczkowska-German, ekspertka rynku turystycznego Wakacje.pl, zwraca uwagę, że chłodniejsze miesiące zmieniają charakter kierunków kojarzonych z leżakiem. Na Cyprze można zamiast plaży wybrać szlaki półwyspu Akamas i górskie wioski, w Turcji hotele z krytym basenem i spa, w Egipcie zwiedzanie Luksoru i Gizy bez letniego skwaru, a na Wyspach Kanaryjskich plaże Fuerteventury albo wulkaniczne trasy Teneryfy. Do tego dochodzi spokojniej: mniej turystów to więcej miejsca przy basenie i na plaży, co docenią pary i rodziny z przedszkolakami.</p>
+        <div class="ow-cards ow-wide"><article class="ow-card"><div class="ow-head c-cy"><svg viewBox="0 0 100 100" aria-hidden="true" fill="#fff" stroke="#fff" stroke-width="6" stroke-linecap="round"><circle cx="50" cy="50" r="16" stroke="none"/><path d="M50 10v14M50 76v14M10 50h14M76 50h14M22 22l10 10M68 68l10 10M78 22L68 32M32 68L22 78"/></svg><h4>Cypr</h4><p>Akamas, Pafos, górskie wioski</p><span class="ow-badge">+43% latem</span></div><div class="ow-body"><p>Poza sezonem plaża ustępuje miejsca szlakom półwyspu Akamas, zabytkom Pafos i wioskom w górach. Latem ceny były średnio o 43% wyższe niż w listopadzie.</p><dl class="ow-kv"><dt>Zrób</dt><dd>trekking i zwiedzanie</dd><dt>Dane</dt><dd>sierpień vs listopad 2025</dd></dl></div></article><article class="ow-card"><div class="ow-head c-tr"><svg viewBox="0 0 100 100" aria-hidden="true" fill="#fff" stroke="#fff" stroke-width="6" stroke-linecap="round"><circle cx="50" cy="50" r="16" stroke="none"/><path d="M50 10v14M50 76v14M10 50h14M76 50h14M22 22l10 10M68 68l10 10M78 22L68 32M32 68L22 78"/></svg><h4>Turcja</h4><p>Spa, wellness, kryte baseny</p><span class="ow-badge">+43% latem</span></div><div class="ow-body"><p>Dobry moment na hotele z rozbudowanym spa, krytymi basenami i hammamem. Kilka dni regeneracji przed końcem roku.</p><dl class="ow-kv"><dt>Zrób</dt><dd>masaże, hammam, basen kryty</dd><dt>Dane</dt><dd>sierpień vs listopad 2025</dd></dl></div></article><article class="ow-card"><div class="ow-head c-eg"><svg viewBox="0 0 100 100" aria-hidden="true" fill="#fff" stroke="#fff" stroke-width="6" stroke-linecap="round"><circle cx="50" cy="50" r="16" stroke="none"/><path d="M50 10v14M50 76v14M10 50h14M76 50h14M22 22l10 10M68 68l10 10M78 22L68 32M32 68L22 78"/></svg><h4>Egipt</h4><p>Hurghada, Luksor, Giza</p><span class="ow-badge">−45–50%</span></div><div class="ow-body"><p>Morze Czerwone nadal nadaje się do kąpieli, a Luksor i Gizę zwiedza się wygodniej niż latem. W analizie wylot przed 19 grudnia był tańszy o 45–50%.</p><dl class="ow-kv"><dt>Zrób</dt><dd>nurkowanie + zabytki</dd><dt>Dane</dt><dd>wylot 1–18 XII vs 19–23 XII</dd></dl></div></article><article class="ow-card"><div class="ow-head c-ca"><svg viewBox="0 0 100 100" aria-hidden="true" fill="#fff" stroke="#fff" stroke-width="6" stroke-linecap="round"><circle cx="50" cy="50" r="16" stroke="none"/><path d="M50 10v14M50 76v14M10 50h14M76 50h14M22 22l10 10M68 68l10 10M78 22L68 32M32 68L22 78"/></svg><h4>Wyspy Kanaryjskie</h4><p>Fuerteventura, Teneryfa, Gran Canaria</p><span class="ow-badge">−51–52%</span></div><div class="ow-body"><p>Łagodny klimat także zimą. Fuerteventura to plaże i wiatr dla windsurferów i kitesurferów, Teneryfa to wulkaniczne szlaki.</p><dl class="ow-kv"><dt>Zrób</dt><dd>plaża, sporty wodne, szlaki</dd><dt>Dane</dt><dd>wylot 1–18 XII vs 19–23 XII</dd></dl></div></article></div>
+        <p>Kto ma urlop dopiero na święta, trafia na zupełnie inny rynek. W rezerwacjach na okres od 18 grudnia do 6 stycznia Egipt zachowuje pierwsze miejsce, Malta jest druga (wzrost rezerwacji o ponad jedną piątą), a Hiszpania, głównie dzięki Wyspom Kanaryjskim, awansowała z piątej pozycji na trzecią. Największy skok zanotowało Maroko: z 11. miejsca na 7., przy wzroście o 50 proc. Wietnam i Kenia dołożyły po 46 proc. i weszły do dziesiątki z 13. i 14. miejsca, więc cztery z dziesięciu kierunków są dziś egzotyczne. Maltę w pierwszych dziewięciu miesiącach 2026 roku odwiedziło blisko 417 tys. Polaków, więcej niż w całym poprzednim roku. Wylatujemy w dwóch falach: 19, 20 i 22 grudnia oraz po świętach, 26, 27 i 29 grudnia.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 4 · Ranking świąteczny</div>
+  <div class="ow-ttl">TOP 10 kierunków na święta i sylwestra oraz wzrost rezerwacji rok do roku</div>
+  <div class="ow-sub">▲ oznacza awans w rankingu względem poprzedniego roku (liczba miejsc). Paski pokazują wzrost liczby rezerwacji tam, gdzie podał go Wakacje.pl. Znak + po liczbie oznacza „ponad”.</div>
+  
+  <div class="ow-row"><div class="ow-name">1. Egipt </div><div class="ow-bar" style="background:repeating-linear-gradient(90deg,rgba(28,26,22,.04) 0 6px,transparent 6px 12px)"></div><div class="ow-val">lider</div></div><div class="ow-row"><div class="ow-name">2. Malta </div><div class="ow-bar"><i class="g-sand" style="--w:36.4%;--dl:0.06s"></i></div><div class="ow-val">20%+</div></div><div class="ow-row"><div class="ow-name">3. Hiszpania <span style="font-size:11.5px;font-weight:800;color:#2f7d4f">▲2</span></div><div class="ow-bar"><i class="g-sand" style="--w:60.0%;--dl:0.12s"></i></div><div class="ow-val">33%+</div></div><div class="ow-row"><div class="ow-name">4. Tajlandia <span style="font-size:11.5px;font-weight:800;color:#2f7d4f">▲2</span></div><div class="ow-bar" style="background:repeating-linear-gradient(90deg,rgba(28,26,22,.04) 0 6px,transparent 6px 12px)"></div><div class="ow-val">—</div></div><div class="ow-row"><div class="ow-name">5. Cypr </div><div class="ow-bar" style="background:repeating-linear-gradient(90deg,rgba(28,26,22,.04) 0 6px,transparent 6px 12px)"></div><div class="ow-val">—</div></div><div class="ow-row"><div class="ow-name">6. Turcja </div><div class="ow-bar" style="background:repeating-linear-gradient(90deg,rgba(28,26,22,.04) 0 6px,transparent 6px 12px)"></div><div class="ow-val">—</div></div><div class="ow-row"><div class="ow-name">7. Maroko <span style="font-size:11.5px;font-weight:800;color:#2f7d4f">▲4</span></div><div class="ow-bar"><i class="g-sand" style="--w:90.9%;--dl:0.36s"></i></div><div class="ow-val">+50%</div></div><div class="ow-row"><div class="ow-name">8. Zanzibar </div><div class="ow-bar" style="background:repeating-linear-gradient(90deg,rgba(28,26,22,.04) 0 6px,transparent 6px 12px)"></div><div class="ow-val">—</div></div><div class="ow-row"><div class="ow-name">9. Wietnam <span style="font-size:11.5px;font-weight:800;color:#2f7d4f">▲4</span></div><div class="ow-bar"><i class="g-sand" style="--w:83.6%;--dl:0.48s"></i></div><div class="ow-val">+46%</div></div><div class="ow-row"><div class="ow-name">10. Kenia <span style="font-size:11.5px;font-weight:800;color:#2f7d4f">▲4</span></div><div class="ow-bar"><i class="g-sand" style="--w:83.6%;--dl:0.54s"></i></div><div class="ow-val">+46%</div></div>
+  <div class="ow-src">Źródło: dane rezerwacyjne Wakacje.pl na wyloty od 18 grudnia 2026 do 6 stycznia 2027 (komunikat z 12 listopada). Dla pozostałych kierunków komunikat nie podaje wzrostu. Skala paska 0–55%.</div>
+</figure>
+        <p>Cena zapłacona to inny świat niż cena „od”. Dwie dorosłe osoby wydały średnio na świąteczno-noworoczny wyjazd do Egiptu 8 669 zł, do Hiszpanii 9 306 zł, a na Maltę 4 794 zł. Rodzina 2+2 zapłaciła odpowiednio 14 228 zł, 12 902 zł i 7 769 zł. Samo miejsce nie tłumaczy tych różnic: w Egipcie króluje all inclusive, a na Malcie i w Hiszpanii więcej osób łączy pobyt ze zwiedzaniem i wybiera inne wyżywienie. Tygodniowe oferty startowe są przy tym znacznie niższe: od 2 500 zł na osobę na Malcie, od 2 600 zł na Costa del Sol i od 2 700 zł w Egipcie, a na Fuerteventurze od 3 600 zł.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 5 · Ile zapłacili klienci</div>
+  <div class="ow-ttl">Średnia cena świąteczno-noworocznego wyjazdu: Egipt, Hiszpania, Malta</div>
+  <div class="ow-sub">To ceny faktycznie zapłacone za całą rezerwację, nie oferty „od”. Poniżej, dla kontrastu, najtańsze tygodniowe oferty startowe.</div>
+  <div class="ow-legend"><span><i style="background:#4fc3c0"></i>2 dorosłych</span><span><i style="background:#f2c879"></i>2+1</span><span><i style="background:#f0906f"></i>2+2</span></div>
+  <div class="ow-name" style="margin:.7rem 0 .1rem;font-size:14px">Egipt</div><div class="ow-row" style="padding:.25rem 0;border:0"><div class="ow-name" style="font-weight:600;font-size:12.5px;color:#5c5648">2 dorosłych</div><div class="ow-bar"><i class="g-teal" style="--w:57.8%;--dl:0.00s"></i></div><div class="ow-val">8 669 zł</div></div><div class="ow-row" style="padding:.25rem 0;border:0"><div class="ow-name" style="font-weight:600;font-size:12.5px;color:#5c5648">rodzina 2+1</div><div class="ow-bar"><i class="g-sand" style="--w:74.7%;--dl:0.05s"></i></div><div class="ow-val">11 211 zł</div></div><div class="ow-row" style="padding:.25rem 0;border:0"><div class="ow-name" style="font-weight:600;font-size:12.5px;color:#5c5648">rodzina 2+2</div><div class="ow-bar"><i class="g-coral" style="--w:94.9%;--dl:0.10s"></i></div><div class="ow-val">14 228 zł</div></div><div class="ow-name" style="margin:.7rem 0 .1rem;font-size:14px">Hiszpania</div><div class="ow-row" style="padding:.25rem 0;border:0"><div class="ow-name" style="font-weight:600;font-size:12.5px;color:#5c5648">2 dorosłych</div><div class="ow-bar"><i class="g-teal" style="--w:62.0%;--dl:0.15s"></i></div><div class="ow-val">9 306 zł</div></div><div class="ow-row" style="padding:.25rem 0;border:0"><div class="ow-name" style="font-weight:600;font-size:12.5px;color:#5c5648">rodzina 2+1</div><div class="ow-bar"><i class="g-sand" style="--w:75.2%;--dl:0.20s"></i></div><div class="ow-val">11 278 zł</div></div><div class="ow-row" style="padding:.25rem 0;border:0"><div class="ow-name" style="font-weight:600;font-size:12.5px;color:#5c5648">rodzina 2+2</div><div class="ow-bar"><i class="g-coral" style="--w:86.0%;--dl:0.25s"></i></div><div class="ow-val">12 902 zł</div></div><div class="ow-name" style="margin:.7rem 0 .1rem;font-size:14px">Malta</div><div class="ow-row" style="padding:.25rem 0;border:0"><div class="ow-name" style="font-weight:600;font-size:12.5px;color:#5c5648">2 dorosłych</div><div class="ow-bar"><i class="g-teal" style="--w:32.0%;--dl:0.30s"></i></div><div class="ow-val">4 794 zł</div></div><div class="ow-row" style="padding:.25rem 0;border:0"><div class="ow-name" style="font-weight:600;font-size:12.5px;color:#5c5648">rodzina 2+1</div><div class="ow-bar"><i class="g-sand" style="--w:41.8%;--dl:0.35s"></i></div><div class="ow-val">6 266 zł</div></div><div class="ow-row" style="padding:.25rem 0;border:0"><div class="ow-name" style="font-weight:600;font-size:12.5px;color:#5c5648">rodzina 2+2</div><div class="ow-bar"><i class="g-coral" style="--w:51.8%;--dl:0.40s"></i></div><div class="ow-val">7 769 zł</div></div><div class="ow-tiles t4">
+<div class="ow-tile"><b>od 2 500 zł</b><span>tydzień na Malcie, oferty startowe, za osobę</span></div>
+<div class="ow-tile"><b>od 2 600 zł</b><span>tydzień na Costa del Sol, 4★, dwa posiłki</span></div>
+<div class="ow-tile"><b>od 2 700 zł</b><span>tydzień w Egipcie, 4★ z all inclusive</span></div>
+<div class="ow-tile"><b>od 3 600 zł</b><span>tydzień na Fuerteventurze, za osobę</span></div></div>
+  <div class="ow-src">Źródło: dane transakcyjne i oferty Wakacje.pl (komunikat z 12 listopada 2026). Na cenę wpływa wyżywienie (w Egipcie przeważa all inclusive), standard hotelu, termin i długość pobytu. Skala 0–15 000 zł.</div>
+</figure>
+        <p>Chęć wyjazdu rośnie. Według badania Inny Format dla Wakacje.pl 53 proc. ankietowanych już spędzało święta poza domem (18 proc.) albo chciałoby spróbować (35 proc.). Wśród osób, które nie wykluczają takiego wyjazdu, 40 proc. wskazuje ucieczkę od chłodu i braku słońca, a połowa wybrałaby ciepły kraj z all inclusive. Elastyczność terminu się opłaca, o czym świadczą wykresy powyżej, a część badanych o tym wie: co dziesiąty zmieniłby datę podróży, gdyby wakacje wyszły drożej, niż zakładał.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 6 · Badanie</div>
+  <div class="ow-ttl">Co drugi badany myśli o świętach poza domem</div>
+  
+  
+  <div class="ow-donut"><div><svg viewBox="0 0 180 180" role="img" aria-label="53 procent badanych spędzało święta poza domem lub chciałoby spróbować"><circle r="62" cx="90" cy="90" fill="none" stroke="#0f6b7a" stroke-width="26" stroke-dasharray="70.12 319.44" stroke-dashoffset="0.00" transform="rotate(-90 90 90)"/><circle r="62" cx="90" cy="90" fill="none" stroke="#f2c879" stroke-width="26" stroke-dasharray="136.35 253.21" stroke-dashoffset="-70.12" transform="rotate(-90 90 90)"/><circle r="62" cx="90" cy="90" fill="none" stroke="#e3e6ea" stroke-width="26" stroke-dasharray="183.09 206.47" stroke-dashoffset="-206.47" transform="rotate(-90 90 90)"/>
+<text x="90" y="88" text-anchor="middle" font-size="30" font-weight="800" fill="#0c4a59" font-family="Plus Jakarta Sans,sans-serif">53%</text>
+<text x="90" y="108" text-anchor="middle" font-size="11" fill="#7a7364">święta poza domem</text></svg></div><div><div class="ow-legend"><span><i style="background:#0f6b7a"></i>już spędzało święta poza domem (18%)</span><span><i style="background:#f2c879"></i>chciałoby spróbować (35%)</span><span><i style="background:#e3e6ea"></i>nie (47%)</span></div><div style="margin:.55rem 0"><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#1c1a16;margin-bottom:.25rem"><span>Chcą uciec od chłodu i braku słońca</span><span>40%</span></div><div class="ow-bar"><i class="g-sand" style="--w:40%;--dl:0.00s"></i></div></div><div style="margin:.55rem 0"><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#1c1a16;margin-bottom:.25rem"><span>Wybrałoby ciepły kraj z all inclusive</span><span>50%</span></div><div class="ow-bar"><i class="g-teal" style="--w:50%;--dl:0.10s"></i></div></div><div style="margin:.55rem 0"><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#1c1a16;margin-bottom:.25rem"><span>Dla biura podróży: łatwiej o egzotykę</span><span>54%</span></div><div class="ow-bar"><i class="g-coral" style="--w:54%;--dl:0.20s"></i></div></div></div></div>
+  <div class="ow-src">Źródło: badanie Inny Format dla Wakacje.pl, wrzesień 2026. 53% dotyczy całej próby (n=500). Pozostałe dwa wyniki to osoby niewykluczające wyjazdu (n=440), a 54% to odpowiedzi o ułatwieniu, jakie daje biuro podróży.</div>
+</figure>
+        <p>Druga dźwignia cenowa to lotnisko. Co trzeci badany (31 proc.) leci wyłącznie z portu najbliższego domu, ale 19 proc. dojedzie dalej dla tańszej oferty, a wśród osób w wieku 18–30 lat taką decyzję podjęłoby 26 proc. Średnia cena rezerwacji z Warszawy od stycznia do połowy listopada wyniosła 3 832 zł na osobę, z lotnisk regionalnych około 3 300–3 450 zł. W przykładzie Radomia różnica to 479 zł w Egipcie i 263 zł w Turcji. Porty regionalne rosną w oczach: w pierwszym półroczu obsłużyły o 3 mln pasażerów więcej niż rok wcześniej, Wrocław w październiku po raz pierwszy w jednym roku przekroczył 5 mln pasażerów, a Kraków już w połowie listopada pobił wynik całego 2025 roku.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 7 · Lotniska</div>
+  <div class="ow-ttl">Skąd lecieć, żeby zapłacić mniej</div>
+  
+  
+  <div class="ow-two"><div><div class="ow-sub"><b>Jak Polacy wybierają lotnisko</b> (pytanie wielokrotnego wyboru)</div><div class="ow-row"><div class="ow-name" style="font-size:12.5px;font-weight:600">Tylko najbliższe lotnisko</div><div class="ow-bar"><i class="g-teal" style="--w:88.6%;--dl:0.00s"></i></div><div class="ow-val">31%</div></div><div class="ow-row"><div class="ow-name" style="font-size:12.5px;font-weight:600">Liczy się dostępny termin</div><div class="ow-bar"><i class="g-teal" style="--w:85.7%;--dl:0.05s"></i></div><div class="ow-val">30%</div></div><div class="ow-row"><div class="ow-name" style="font-size:12.5px;font-weight:600">Lotnisko do 2 godz. dojazdu</div><div class="ow-bar"><i class="g-teal" style="--w:65.7%;--dl:0.10s"></i></div><div class="ow-val">23%</div></div><div class="ow-row"><div class="ow-name" style="font-size:12.5px;font-weight:600">Dojadę dalej dla tańszej oferty</div><div class="ow-bar"><i class="g-teal" style="--w:54.3%;--dl:0.15s"></i></div><div class="ow-val">19%</div></div><div class="ow-row"><div class="ow-name" style="font-size:12.5px;font-weight:600">Liczy się kierunek lub hotel</div><div class="ow-bar"><i class="g-teal" style="--w:45.7%;--dl:0.20s"></i></div><div class="ow-val">16%</div></div><div class="ow-row"><div class="ow-name" style="font-size:12.5px;font-weight:600">Do 3–4 godz. dojazdu</div><div class="ow-bar"><i class="g-teal" style="--w:28.6%;--dl:0.25s"></i></div><div class="ow-val">10%</div></div><div class="ow-row"><div class="ow-name" style="font-size:12.5px;font-weight:600">Wybór lotniska bez znaczenia</div><div class="ow-bar"><i class="g-teal" style="--w:14.3%;--dl:0.30s"></i></div><div class="ow-val">5%</div></div><div class="ow-row"><div class="ow-name" style="font-size:12.5px;font-weight:600">4–6 godz. dojazdu</div><div class="ow-bar"><i class="g-teal" style="--w:8.6%;--dl:0.35s"></i></div><div class="ow-val">3%</div></div></div><div><div class="ow-sub"><b>Średnia cena na osobę</b>, Radom kontra Warszawa</div><div class="ow-row"><div class="ow-name">Egipt<small>z Radomia</small></div><div class="ow-bar"><i class="g-teal" style="--w:79.0%;--dl:0.00s"></i></div><div class="ow-val">2 844 zł</div></div><div class="ow-row"><div class="ow-name">Egipt<small>z Warszawy</small></div><div class="ow-bar"><i class="g-coral" style="--w:92.3%;--dl:0.06s"></i></div><div class="ow-val">3 323 zł</div></div><div class="ow-row"><div class="ow-name">Turcja<small>z Radomia</small></div><div class="ow-bar"><i class="g-teal" style="--w:88.0%;--dl:0.12s"></i></div><div class="ow-val">3 167 zł</div></div><div class="ow-row"><div class="ow-name">Turcja<small>z Warszawy</small></div><div class="ow-bar"><i class="g-coral" style="--w:95.3%;--dl:0.18s"></i></div><div class="ow-val">3 430 zł</div></div><div class="ow-note" style="margin-top:.6rem">Różnica: 479 zł w Egipcie i 263 zł w Turcji.</div></div></div><div class="ow-tiles t4">
+<div class="ow-tile"><b>3 832 zł</b><span>średnia cena rezerwacji z Warszawy na osobę (I–połowa XI)</span></div>
+<div class="ow-tile"><b>3 300–3 450 zł</b><span>to samo z lotnisk regionalnych</span></div>
+<div class="ow-tile"><b>+16%</b><span>pasażerów portów regionalnych w I półroczu 2026 (+3 mln)</span></div>
+<div class="ow-tile"><b>100%+</b><span>wzrost rezerwacji zimowych wylotów z Wrocławia r/r (Modlin: 70%+)</span></div></div>
+  <div class="ow-src">Źródło: badanie Inny Format dla Wakacje.pl (wrzesień 2026, n=500), rezerwacje Wakacje.pl 1.01–15.11.2026, Związek Regionalnych Portów Lotniczych (przez komunikat Wakacje.pl z 30 listopada). Do ceny warto doliczyć dojazd i parking.</div>
+</figure>
+        <p>Co z tego wynika, jeśli planujesz wyjazd teraz? Zanim porównasz hotele, porównaj ten sam hotel w kilku terminach. Zanim ucieszysz się z taniego lotu z mniejszego lotniska, doliczysz dojazd i parking, bo bez nich kilkaset złotych różnicy potrafi się skurczyć. A jeśli lecisz na święta, rezerwuj wcześnie, bo obie fale wylotów przypadają na najdroższe dni. W OgarnijWakacje.pl możesz wpisać koszt lotu, noclegu i dojazdu do wspólnego budżetu wyjazdu i śledzić, ile naprawdę wydajesz. A jeśli wolisz zostać w Europie i zobaczyć jarmarki, zajrzyj do tekstu <a class="ow-link" href="boze-narodzenie-w-podrozy-2026-najpiekniejsze-miejsca-na-swieta.html">o najpiękniejszych miejscach na święta 2026</a>.</p>
+        <p><span class="ow-note">Źródła danych: Centrum Prasowe Wakacje.pl (komunikaty z 12, 25 i 30 listopada 2026), badania Inny Format dla Wakacje.pl (wrzesień 2026, n=500, podgrupa n=440). Dane dotyczące wybranych hoteli i terminów to przykłady, nie średnia rynku, i mogły się zmienić, więc przed rezerwacją sprawdź aktualne ceny.</span></p>
+      </div>
+
+      <div id="partnersStrip" class="mt-12 pt-8 border-t border-ink-900/[0.08]">
+  <p class="text-[11.5px] font-bold uppercase tracking-wide text-ink-400 mb-4">Nasi partnerzy</p>
+  <div id="partnersLogos" class="flex flex-wrap items-center gap-x-8 gap-y-5"></div>
+</div>
+<script>
+  fetch('../data/partners.json').then(function (r) { return r.ok ? r.json() : []; }).then(function (partners) {
+    var el = document.getElementById('partnersLogos');
+    var strip = document.getElementById('partnersStrip');
+    if (!el || !partners || !partners.length) { if (strip) strip.remove(); return; }
+    el.innerHTML = partners.map(function (p) {
+      return '<a href="' + p.link + '" target="_blank" rel="sponsored noopener" title="' + p.name + '" class="opacity-70 hover:opacity-100 transition-opacity duration-160">' +
+        '<img src="../' + p.logo + '" alt="' + (p.alt || p.name) + '" loading="lazy" class="h-7 sm:h-8 w-auto grayscale hover:grayscale-0 transition-all duration-160" /></a>';
+    }).join('');
+  }).catch(function () { var strip = document.getElementById('partnersStrip'); if (strip) strip.remove(); });
+</script>
+
+      <div class="mt-14 pt-8 border-t border-ink-900/[0.08] flex flex-wrap items-center justify-between gap-4">
+        <a href="../newsy.html" class="pressable inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white font-semibold text-[13.5px] px-5 py-3 rounded-full transition-colors duration-160">
+          Zobacz więcej newsów
+        </a>
+        <a href="../index.html#pobierz" class="pressable inline-flex items-center gap-2 bg-white hover:bg-ink-50 border border-ink-900/12 text-ink-900 font-semibold text-[13.5px] px-5 py-3 rounded-full transition-colors duration-160">
+          Pobierz aplikację
+        </a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="border-t border-ink-900/[0.07] py-12">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-wrap items-center justify-between gap-6 mb-8">
+      <a href="../index.html" class="flex items-center gap-2.5">
+        <img src="../logo.svg" alt="OgarnijWakacje.pl" class="h-11 w-auto" />
+      </a>
+      <div class="flex flex-wrap gap-x-7 gap-y-2 text-[12.5px] font-medium text-ink-500">
+        <a href="../newsy.html" class="hover:text-ink-900 transition-colors duration-160">Newsy</a>
+        <a href="../miejsca.html" class="hover:text-ink-900 transition-colors duration-160">Miejsca</a>
+        <a href="../ciekawostki.html" class="hover:text-ink-900 transition-colors duration-160">Ciekawostki</a>
+        <a href="../poradniki.html" class="hover:text-ink-900 transition-colors duration-160">Poradniki</a>
+        <a href="../poznaj-aplikacje.html" class="hover:text-ink-900 transition-colors duration-160">Poznaj aplikację</a>
+        <a href="../index.html#pobierz" class="hover:text-ink-900 transition-colors duration-160">Beta</a>
+      </div>
+    </div>
+    <div class="pt-6 border-t border-ink-900/[0.07] flex flex-wrap justify-between gap-3 text-[12px] text-ink-400">
+      <span>© 2026 OgarnijWakacje.pl. Wszelkie prawa zastrzeżone.</span>
+      <span class="flex gap-4"><a href="#" class="hover:text-ink-700 transition-colors duration-160">Redakcja</a><a href="#" class="hover:text-ink-700 transition-colors duration-160">Reklama</a><a href="#" class="hover:text-ink-700 transition-colors duration-160">Regulamin</a><a href="#" id="cookieSettingsLink" class="hover:text-ink-700 transition-colors duration-160">Ustawienia cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });
+  window.addEventListener('load', () => { if (window.lucide) lucide.createIcons(); });
+  (function () {
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    if (!btn || !menu) return;
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.innerHTML = open ? '<i data-lucide="x" class="w-4.5 h-4.5"></i>' : '<i data-lucide="menu" class="w-4.5 h-4.5"></i>';
+      if (window.lucide) lucide.createIcons();
+    });
+  })();
+  document.querySelectorAll('.pressable').forEach(function (el) {
+    el.classList.add('transition-transform');
+  });
+</script>
+</body>
+</html>
