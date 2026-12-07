@@ -320,6 +320,26 @@
   @keyframes xmasSwing{ 0%,100%{ transform: rotate(-5deg); } 50%{ transform: rotate(5deg); } }
   .xmas-count{ background: rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.18); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 
+  /* świąteczno-tropikalne naklejki rozsiane po stronie */
+  #zima2026, #quiz, #ciekawostka-wakacje, #poradniki, #pobierz{ position:relative; }
+  .xmas-deco{ position:absolute; pointer-events:none; z-index:1; filter: drop-shadow(0 10px 14px rgba(20,19,16,.16)); }
+  .xmas-deco svg{ display:block; width:100%; height:auto; overflow:visible; }
+  .xmas-bob{ animation: xmasBob 5.5s ease-in-out infinite; }
+  .xmas-bob-slow{ animation: xmasBob 7.5s ease-in-out infinite; animation-delay:-2s; }
+  @keyframes xmasBob{ 0%,100%{ transform: translateY(0) rotate(-1.5deg); } 50%{ transform: translateY(-7px) rotate(1.5deg); } }
+  .xmas-surf{ animation: xmasSurf 4.5s ease-in-out infinite; transform-origin: 50% 80%; }
+  @keyframes xmasSurf{ 0%,100%{ transform: translateY(0) rotate(-3deg); } 50%{ transform: translateY(-6px) rotate(3deg); } }
+  .xmas-drink{ animation: xmasDrink 3.2s ease-in-out infinite; transform-origin: 104px 76px; transform-box: view-box; }
+  @keyframes xmasDrink{ 0%,100%{ transform: rotate(0deg); } 50%{ transform: rotate(-8deg); } }
+  .xmas-deco--santa{ top:6px; right:12px; width:130px; }
+  @media (min-width:640px){ .xmas-deco--santa{ top:4px; right:max(20px, calc(50% - 620px)); width:230px; } }
+  .xmas-deco--palm{ top:30px; right:max(24px, calc(50% - 600px)); width:150px; }
+  .xmas-deco--flamingo{ bottom:90px; left:calc(50% - 480px - 150px); width:118px; }
+  .xmas-deco--snowman{ top:calc(50% - 60px); left:calc(50% + 420px); width:128px; }
+  .xmas-deco--surf{ top:110px; left:calc(50% - 610px); width:190px; }
+  .xmas-deco--coco{ top:52px; right:calc(50% - 480px + 36px); width:92px; }
+  @media (prefers-reduced-motion: reduce){ .xmas-bob, .xmas-bob-slow, .xmas-surf, .xmas-drink{ animation:none; } }
+
   /* życzenia "Wesołych Świąt od OgarnijWakacje.pl" */
   .xmas-greet-title{
     font-family:'Great Vibes', cursive; font-weight:400; line-height:1.05;
@@ -723,6 +743,59 @@
 
   <!-- NEWS GRID -->
   <section id="newsy" class="relative overflow-hidden py-16 sm:py-20">
+    <!-- XMAS: Mikołaj opalający się na plaży -->
+    <div class="xmas-deco xmas-deco--santa" aria-hidden="true">
+      <svg viewBox="0 0 240 132">
+        <ellipse cx="120" cy="122" rx="116" ry="9" fill="#f3d9a4"/>
+        <ellipse cx="78" cy="124" rx="40" ry="3" fill="#e5c387" opacity=".7"/>
+        <!-- parasol -->
+        <line x1="192" y1="122" x2="176" y2="34" stroke="#8a5a32" stroke-width="3" stroke-linecap="round"/>
+        <g transform="rotate(-10 176 36)">
+          <path d="M176 36L130 36A46 46 0 0 1 143.5 3.5Z" fill="#d7303b"/>
+          <path d="M176 36L143.5 3.5A46 46 0 0 1 176 -10Z" fill="#ffffff"/>
+          <path d="M176 36L176 -10A46 46 0 0 1 208.5 3.5Z" fill="#d7303b"/>
+          <path d="M176 36L208.5 3.5A46 46 0 0 1 222 36Z" fill="#ffffff"/>
+          <path d="M130 36A46 46 0 0 1 222 36" fill="none" stroke="#b3242f" stroke-width="1.2"/>
+          <circle cx="176" cy="-11" r="3" fill="#f3c34e"/>
+        </g>
+        <!-- leżak -->
+        <path d="M34 120L40 84M56 120L60 100M150 120L146 100" stroke="#a7742f" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M28 70L60 100H156" fill="none" stroke="#c99a2a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M30 64L60 93H156" fill="none" stroke="#4fb8b3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M44 77L49 82M120 93h8M100 93h8" stroke="#ffffff" stroke-width="6" opacity=".85"/>
+        <!-- nogi -->
+        <path d="M136 86L176 90" stroke="#f2c29b" stroke-width="10" stroke-linecap="round"/>
+        <path d="M134 80L172 80" stroke="#f5c9a5" stroke-width="10" stroke-linecap="round"/>
+        <ellipse cx="181" cy="88" rx="5" ry="6" fill="#f2c29b"/><ellipse cx="177" cy="78" rx="5" ry="6" fill="#f5c9a5"/>
+        <!-- brzuch i kąpielówki -->
+        <ellipse cx="96" cy="78" rx="32" ry="17" fill="#f5c9a5"/>
+        <path d="M84 70q4 3 8 0M96 72q4 3 8 0" stroke="#e8a985" stroke-width="1.2" fill="none"/>
+        <path d="M114 66Q134 62 142 74L142 92H114Z" fill="#d7303b"/>
+        <path d="M114 70Q132 66 142 77" stroke="#ffffff" stroke-width="3" fill="none"/>
+        <circle cx="128" cy="84" r="2" fill="#f3c34e"/><circle cx="135" cy="80" r="1.6" fill="#f3c34e"/>
+        <!-- ręka z drinkiem -->
+        <g class="xmas-drink">
+          <path d="M100 76L106 56" stroke="#f5c9a5" stroke-width="7" stroke-linecap="round"/>
+          <path d="M97 40H117L107 52Z" fill="#7fd8cf" stroke="#3b9a95" stroke-width="1"/>
+          <line x1="107" y1="52" x2="107" y2="58" stroke="#3b9a95" stroke-width="1.6"/>
+          <path d="M112 41L120 28" stroke="#ff8a3d" stroke-width="1.4"/>
+          <path d="M114 30Q120 22 127 28Z" fill="#ff8a3d"/>
+          <circle cx="101" cy="40" r="3" fill="#ffd36a"/>
+        </g>
+        <!-- głowa: broda, okulary, czapka -->
+        <circle cx="56" cy="62" r="12" fill="#f5c9a5"/>
+        <path d="M44 64Q46 86 64 84Q76 80 70 62Q62 70 44 64Z" fill="#ffffff"/>
+        <path d="M52 66q5 4 10 0" stroke="#e6e0d4" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+        <rect x="47" y="56" width="9" height="6" rx="2.5" fill="#1c1a16"/><rect x="58" y="55" width="9" height="6" rx="2.5" fill="#1c1a16"/>
+        <path d="M56 58.5h2" stroke="#1c1a16" stroke-width="1.5"/>
+        <path d="M44 54Q44 38 62 40Q52 30 34 38Q30 48 44 54Z" fill="#d7303b"/>
+        <path d="M43 55L67 49" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="33" cy="38" r="5" fill="#ffffff"/>
+        <!-- muszelka i rozgwiazda -->
+        <path d="M206 118l3-7 3 7 7 1-6 4 2 7-6-4-6 4 2-7-6-4z" fill="#ff8a3d"/>
+        <path d="M14 120a6 6 0 0 1 12 0z" fill="#f6b3c2"/>
+      </svg>
+    </div>
     <div class="pointer-events-none absolute -top-16 left-1/2 -translate-x-1/2 w-[640px] h-[320px] rounded-full bg-accent-100/40 blur-3xl" style="mask-image: radial-gradient(ellipse 50% 55% at 50% 60%, black 0%, transparent 72%); -webkit-mask-image: radial-gradient(ellipse 50% 55% at 50% 60%, black 0%, transparent 72%);"></div>
     <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
       <div class="reveal flex items-end justify-between gap-6 mb-3 flex-wrap">
@@ -842,6 +915,33 @@
 
   <!-- WINTER 2026 DESTINATIONS -->
   <section id="zima2026" class="py-16 sm:py-20">
+    <!-- XMAS: palma z bombkami -->
+    <div class="xmas-deco xmas-deco--palm xmas-bob-slow hidden lg:block" aria-hidden="true">
+      <svg viewBox="0 0 200 280" fill="none">
+        <ellipse cx="104" cy="272" rx="70" ry="7" fill="#f3d9a4"/>
+        <path d="M106 270C102 222 92 172 101 112" stroke="#8a5a32" stroke-width="13" stroke-linecap="round"/>
+        <path d="M95 250h16M94 228h15M93 206h14M94 184h13M96 162h12M98 140h11" stroke="#6e4524" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M101 110C70 82 40 86 16 112c28-14 54-12 85-2z" fill="#2f7d4f"/>
+        <path d="M101 110c31-28 61-24 85 2-28-14-54-12-85-2z" fill="#2f7d4f"/>
+        <path d="M101 110C82 72 56 56 28 60c30 8 50 22 73 50z" fill="#3d9a5c"/>
+        <path d="M101 110c19-38 45-54 73-50-30 8-50 22-73 50z" fill="#3d9a5c"/>
+        <path d="M101 110c-4-40 2-64 14-82-6 26-8 50-14 82z" fill="#2f7d4f"/>
+        <path d="M101 110c-30-6-50 12-60 38 20-20 38-30 60-38z" fill="#27693f"/>
+        <path d="M101 110c30-6 50 12 60 38-20-20-38-30-60-38z" fill="#27693f"/>
+        <circle cx="95" cy="116" r="6" fill="#6e4524"/><circle cx="107" cy="117" r="6" fill="#5a381d"/>
+        <path d="M24 108c25-8 45-6 77 2 26-8 50-10 80 0" stroke="#c99a2a" stroke-width="1.4"/>
+        <line x1="30" y1="106" x2="30" y2="118" stroke="#a7742f" stroke-width=".8"/><circle cx="30" cy="124" r="6.5" fill="#d7303b"/><circle cx="28" cy="122" r="1.8" fill="#fff" opacity=".7"/>
+        <line x1="62" y1="101" x2="62" y2="128" stroke="#a7742f" stroke-width=".8"/><circle cx="62" cy="134" r="7" fill="#f3c34e"/><circle cx="60" cy="132" r="2" fill="#fff" opacity=".7"/>
+        <line x1="142" y1="102" x2="142" y2="126" stroke="#a7742f" stroke-width=".8"/><circle cx="142" cy="132" r="7" fill="#3fbfb6"/><circle cx="140" cy="130" r="2" fill="#fff" opacity=".7"/>
+        <line x1="172" y1="106" x2="172" y2="116" stroke="#a7742f" stroke-width=".8"/><circle cx="172" cy="122" r="6.5" fill="#d7303b"/><circle cx="170" cy="120" r="1.8" fill="#fff" opacity=".7"/>
+        <line x1="48" y1="66" x2="48" y2="80" stroke="#a7742f" stroke-width=".8"/><circle cx="48" cy="86" r="5.5" fill="#ff8a3d"/>
+        <line x1="152" y1="66" x2="152" y2="80" stroke="#a7742f" stroke-width=".8"/><circle cx="152" cy="86" r="5.5" fill="#f3c34e"/>
+        <path d="M115 8l4.4 9.6 10.4 1.1-7.8 7 2.3 10.3-9.3-5.4-9.3 5.4 2.3-10.3-7.8-7 10.4-1.1z" fill="#f3c34e" stroke="#c99a2a" stroke-width="1"/>
+        <rect x="56" y="244" width="32" height="26" rx="3" fill="#d7303b"/><rect x="69" y="244" width="6" height="26" fill="#f3c34e"/><rect x="56" y="254" width="32" height="6" fill="#f3c34e"/>
+        <path d="M72 244c-7-9-14-5-10 0zM72 244c7-9 14-5 10 0z" fill="#f3c34e"/>
+        <rect x="124" y="252" width="26" height="19" rx="3" fill="#3fbfb6"/><rect x="134" y="252" width="6" height="19" fill="#d7303b"/>
+      </svg>
+    </div>
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <div class="reveal mb-8">
         <div class="text-[11.5px] font-bold uppercase tracking-wide text-accent-600 mb-2">Magia zimy 2026</div>
@@ -914,6 +1014,29 @@
 
   <!-- QUIZ -->
   <section id="quiz" class="py-20 sm:py-28">
+    <!-- XMAS: flaming w czapce Mikołaja -->
+    <div class="xmas-deco xmas-deco--flamingo xmas-bob hidden xl:block" aria-hidden="true">
+      <svg viewBox="0 0 120 210">
+        <ellipse cx="62" cy="202" rx="34" ry="5" fill="#f3d9a4"/>
+        <path d="M58 118V200M68 118L74 156L60 162" stroke="#e05f82" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <ellipse cx="66" cy="104" rx="34" ry="21" fill="#f68aa6"/>
+        <path d="M56 98Q78 84 100 100Q84 112 60 110Z" fill="#e8708f"/>
+        <path d="M96 100L112 92L104 108Z" fill="#e8708f"/>
+        <path d="M40 102C20 84 26 54 44 48C58 44 62 32 54 22" stroke="#f68aa6" stroke-width="10" stroke-linecap="round" fill="none"/>
+        <!-- szalik -->
+        <path d="M28 66Q40 74 50 64L52 72Q40 82 26 74Z" fill="#d7303b"/>
+        <path d="M33 70l4 6M41 70l3 6" stroke="#ffffff" stroke-width="2"/>
+        <path d="M46 70L54 92L46 92L42 74Z" fill="#d7303b"/><path d="M45 80h6" stroke="#fff" stroke-width="2"/>
+        <circle cx="54" cy="22" r="10" fill="#f68aa6"/>
+        <circle cx="57" cy="19" r="1.8" fill="#1c1a16"/>
+        <path d="M61 22Q76 24 72 38Q66 31 60 29Z" fill="#ffffff"/>
+        <path d="M70 30Q73 34 72 38Q68 34 67 32Z" fill="#1c1a16"/>
+        <!-- czapka -->
+        <path d="M44 16Q48 -2 70 0Q62 6 62 13Z" fill="#d7303b"/>
+        <path d="M43 17L64 12" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="71" cy="1" r="4" fill="#ffffff"/>
+      </svg>
+    </div>
     <div class="max-w-5xl mx-auto px-5 sm:px-8">
       <div class="reveal text-center mb-10">
         <div class="text-[11.5px] font-bold uppercase tracking-wide text-accent-600 mb-2">Quiz redakcji</div>
@@ -1062,6 +1185,33 @@
 
   <!-- CIEKAWOSTKA -->
   <section id="ciekawostka-wakacje" class="py-20 sm:py-28 bg-ink-100/50">
+    <!-- XMAS: bałwan z piasku -->
+    <div class="xmas-deco xmas-deco--snowman xmas-bob-slow hidden xl:block" aria-hidden="true">
+      <svg viewBox="0 0 130 176">
+        <ellipse cx="62" cy="168" rx="58" ry="7" fill="#e5c387"/>
+        <circle cx="62" cy="136" r="34" fill="#ecc98f"/>
+        <circle cx="62" cy="88" r="25" fill="#f0d29c"/>
+        <circle cx="62" cy="52" r="18" fill="#f3d9a4"/>
+        <g fill="#d6ae6c" opacity=".7"><circle cx="48" cy="128" r="1.3"/><circle cx="76" cy="146" r="1.3"/><circle cx="70" cy="120" r="1"/><circle cx="52" cy="152" r="1"/><circle cx="74" cy="96" r="1"/><circle cx="50" cy="84" r="1"/></g>
+        <!-- guziki-rozgwiazdy -->
+        <path d="M62 76l1.8 4 4.4.4-3.3 2.9 1 4.3-3.9-2.3-3.9 2.3 1-4.3-3.3-2.9 4.4-.4z" fill="#ff8a3d"/>
+        <path d="M62 92l1.8 4 4.4.4-3.3 2.9 1 4.3-3.9-2.3-3.9 2.3 1-4.3-3.3-2.9 4.4-.4z" fill="#ef4f63"/>
+        <!-- twarz -->
+        <circle cx="56" cy="48" r="2.2" fill="#3a2317"/><circle cx="68" cy="48" r="2.2" fill="#3a2317"/>
+        <path d="M62 53L76 56L62 57Z" fill="#ff8a3d"/>
+        <path d="M55 60q7 5 14 0" stroke="#3a2317" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <!-- ręce-patyki -->
+        <path d="M38 84L14 70M20 74L14 78M86 84L108 66M102 70L108 74" stroke="#6e4524" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- czapka -->
+        <path d="M45 40Q52 14 80 20Q70 26 78 38Z" fill="#d7303b"/>
+        <path d="M44 41L80 37" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="82" cy="20" r="5" fill="#ffffff"/>
+        <!-- wiaderko i łopatka -->
+        <path d="M100 148H122L119 168H103Z" fill="#3fbfb6"/><path d="M100 148Q111 136 122 148" stroke="#2c8f89" stroke-width="1.6" fill="none"/>
+        <path d="M106 156h10" stroke="#ffffff" stroke-width="2"/>
+        <path d="M4 168L18 140" stroke="#f3c34e" stroke-width="3" stroke-linecap="round"/><path d="M14 136l9 2-3 9z" fill="#f3c34e"/>
+      </svg>
+    </div>
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <div class="reveal text-center max-w-2xl mx-auto mb-14">
         <div class="text-[11.5px] font-bold uppercase tracking-wide text-accent-600 mb-2">Ciekawostka</div>
@@ -1204,6 +1354,33 @@
 
   <!-- GUIDES + CALCULATOR -->
   <section id="poradniki" class="py-20 sm:py-28">
+    <!-- XMAS: Mikołaj na desce surfingowej -->
+    <div class="xmas-deco xmas-deco--surf hidden xl:block" aria-hidden="true">
+      <svg viewBox="0 0 200 150">
+        <g class="xmas-surf">
+          <g transform="rotate(-8 100 112)">
+            <ellipse cx="100" cy="112" rx="64" ry="7.5" fill="#f3c34e"/>
+            <path d="M40 112H160" stroke="#d7303b" stroke-width="2.5"/>
+          </g>
+          <path d="M88 108L92 88M112 104L108 86" stroke="#d7303b" stroke-width="9" stroke-linecap="round"/>
+          <ellipse cx="87" cy="109" rx="6" ry="3.5" fill="#1c1a16"/><ellipse cx="113" cy="104" rx="6" ry="3.5" fill="#1c1a16"/>
+          <ellipse cx="100" cy="70" rx="20" ry="22" fill="#d7303b"/>
+          <path d="M100 50V90" stroke="#ffffff" stroke-width="4" opacity=".9"/>
+          <rect x="80" y="72" width="40" height="7" fill="#1c1a16"/><rect x="95" y="71" width="10" height="9" rx="1.5" fill="none" stroke="#f3c34e" stroke-width="2"/>
+          <path d="M84 62L58 48M116 62L144 54" stroke="#d7303b" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="56" cy="47" r="5" fill="#1c1a16"/><circle cx="146" cy="53" r="5" fill="#1c1a16"/>
+          <circle cx="100" cy="40" r="11" fill="#f5c9a5"/>
+          <path d="M88 42Q100 66 112 42Q100 49 88 42Z" fill="#ffffff"/>
+          <rect x="91" y="35" width="8" height="5" rx="2" fill="#1c1a16"/><rect x="101" y="35" width="8" height="5" rx="2" fill="#1c1a16"/>
+          <path d="M89 32Q95 14 118 18Q108 22 111 31Z" fill="#d7303b"/>
+          <path d="M88 33L112 30" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="120" cy="18" r="4.5" fill="#ffffff"/>
+        </g>
+        <path d="M4 118Q30 98 64 116T130 112T196 110Q206 136 100 142Q-6 136 4 118Z" fill="#7fd8cf"/>
+        <path d="M10 128Q46 112 98 130T192 124Q198 140 100 146Q2 140 10 128Z" fill="#3fbfb6"/>
+        <g fill="#ffffff" opacity=".9"><circle cx="22" cy="112" r="3"/><circle cx="30" cy="108" r="2"/><circle cx="150" cy="112" r="2.6"/><circle cx="158" cy="109" r="1.8"/><circle cx="96" cy="124" r="2.2"/></g>
+      </svg>
+    </div>
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <div class="reveal text-center max-w-2xl mx-auto mb-14">
         <div class="text-[11.5px] font-bold uppercase tracking-wide text-accent-600 mb-2">Poradniki</div>
@@ -1273,6 +1450,23 @@
 
   <!-- FINAL CTA -->
   <section id="pobierz" class="py-20 sm:py-28">
+    <!-- XMAS: kokosowy drink w czapce Mikołaja -->
+    <div class="xmas-deco xmas-deco--coco xmas-bob hidden lg:block" style="z-index:2" aria-hidden="true">
+      <svg viewBox="0 0 100 104">
+        <path d="M58 30L72 4" stroke="#ef4f63" stroke-width="3" stroke-linecap="round"/>
+        <path d="M30 34L22 12" stroke="#2f7d4f" stroke-width="1.6"/>
+        <path d="M10 14Q22 2 34 12Z" fill="#3fbfb6"/><path d="M22 12V5" stroke="#2c8f89" stroke-width="1"/>
+        <circle cx="50" cy="66" r="34" fill="#7a4a26"/>
+        <path d="M24 46q8 4 4 12M70 52q6 6 0 14M40 86q8 2 14-2" stroke="#5a381d" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <ellipse cx="50" cy="38" rx="26" ry="8" fill="#fbf4e6"/>
+        <ellipse cx="50" cy="38" rx="20" ry="5" fill="#f1e2c4"/>
+        <!-- czapka na kokosie -->
+        <path d="M60 38Q66 10 92 16Q82 22 86 34Z" fill="#d7303b"/>
+        <path d="M58 39L88 33" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="94" cy="16" r="5" fill="#ffffff"/>
+        <circle cx="38" cy="62" r="2" fill="#fbf4e6" opacity=".25"/>
+      </svg>
+    </div>
     <div class="max-w-5xl mx-auto px-5 sm:px-8">
       <div class="reveal bg-ink-950 rounded-4xl px-8 py-16 sm:py-20 text-center relative overflow-hidden">
         <div class="pointer-events-none absolute -bottom-24 left-1/2 -translate-x-1/2 w-[500px] h-[300px] rounded-full bg-accent-500/15 blur-3xl"></div>
