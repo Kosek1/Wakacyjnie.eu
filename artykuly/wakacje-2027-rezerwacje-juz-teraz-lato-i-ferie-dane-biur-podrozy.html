@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Wakacje 2027 rezerwujemy już teraz: trzy razy więcej zamówień na lato i Egipt na czele — OgarnijWakacje.pl</title>
+<meta name="description" content="Biura podróży notują rekordowo wczesne rezerwacje: eSky ma trzy razy więcej zamówień na lato 2027, a na ferie o 148 proc. więcej niż rok temu. Wykresy pokazują kierunki, ceny i podział na góry oraz morze." />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+          display: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui'],
+        },
+        colors: {
+          ink: {
+            950: '#141310',
+            900: '#1c1a16',
+            800: '#2a2722',
+            700: '#3e3a32',
+            600: '#5c5648',
+            500: '#7a7364',
+            400: '#a39c8c',
+            300: '#c7c0b1',
+            200: '#e2ddd0',
+            100: '#efebe1',
+            50: '#faf8f3',
+          },
+          accent: {
+            50: '#fff4e9',
+            100: '#ffe2c4',
+            300: '#ffb570',
+            500: '#e8752e',
+            600: '#c85f1e',
+            700: '#a14a17',
+          },
+          leaf: {
+            500: '#3f6a52',
+            600: '#345a44',
+          },
+          teal: {
+            50: '#eaf7f6',
+            100: '#cdeeec',
+            500: '#4fb8b3',
+            600: '#3b9a95',
+          },
+        },
+        boxShadow: {
+          soft: '0 1px 2px rgba(20,19,16,0.04), 0 12px 28px -8px rgba(20,19,16,0.10)',
+          softer: '0 1px 1px rgba(20,19,16,0.03), 0 6px 16px -6px rgba(20,19,16,0.08)',
+          lifted: '0 30px 70px -20px rgba(20,19,16,0.35)',
+        },
+        transitionTimingFunction: {
+          out: 'cubic-bezier(0.23, 1, 0.32, 1)',
+          inout: 'cubic-bezier(0.77, 0, 0.175, 1)',
+        },
+        borderRadius: {
+          '4xl': '2rem',
+        },
+      },
+    },
+  };
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+<style>
+  :root{
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  }
+  html{ scroll-behavior: smooth; }
+  body{ font-family:'Inter', sans-serif; background:#faf8f3; }
+  h1,h2,h3,h4,h5,.font-display{ font-family:'Plus Jakarta Sans', sans-serif; }
+
+  ::selection{ background:#ffb570; color:#1c1a16; }
+
+  /* focus ring — visible, calm */
+  a:focus-visible, button:focus-visible, input:focus-visible{
+    outline: 2px solid #e8752e;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* reveal-on-scroll */
+  .reveal{ opacity:0; transform: translateY(14px); transition: opacity 620ms var(--ease-out), transform 620ms var(--ease-out); }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+
+  /* cookie consent banner */
+  #cookieBanner{ opacity:0; transform: translateY(16px); transition: opacity 260ms var(--ease-out), transform 260ms var(--ease-out); }
+  #cookieBanner.in{ opacity:1; transform: translateY(0); }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .reveal{ transition: opacity 200ms ease !important; transform:none !important; }
+    *{ animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+
+  /* press feedback for interactive controls */
+  .pressable{ transition: transform 160ms var(--ease-out); }
+  .pressable:active{ transform: scale(0.97); }
+
+  /* range slider */
+  input[type="range"]{ -webkit-appearance:none; appearance:none; width:100%; height:4px; border-radius:99px; background:#e2ddd0; outline:none; }
+  input[type="range"]::-webkit-slider-thumb{
+    -webkit-appearance:none; appearance:none; width:18px; height:18px; border-radius:50%;
+    background:#e8752e; border:3px solid #fff; box-shadow:0 1px 4px rgba(20,19,16,0.35);
+    cursor:pointer; transition: transform 160ms var(--ease-out);
+  }
+  input[type="range"]:active::-webkit-slider-thumb{ transform: scale(1.15); }
+  input[type="range"]::-moz-range-thumb{
+    width:16px; height:16px; border-radius:50%; background:#e8752e; border:3px solid #fff;
+    box-shadow:0 1px 4px rgba(20,19,16,0.35); cursor:pointer;
+  }
+
+  /* ranking bars */
+
+  /* quiz */
+  .quiz-step{ display:none; }
+  .quiz-step.active{ display:block; }
+  .quiz-result-panel{ display:none; }
+  .quiz-result-panel.active{ display:grid; }
+
+  /* showcase tabs */
+  .app-screen{ position:absolute; inset:0; opacity:0; transform: scale(1.02); filter: blur(6px); transition: opacity 480ms var(--ease-in-out), transform 480ms var(--ease-in-out), filter 480ms var(--ease-in-out); pointer-events:none; }
+  .app-screen.active{ opacity:1; transform: scale(1); filter: blur(0); pointer-events:auto; }
+  .showcase-progress > div{ height:100%; width:0%; background:#ffb570; }
+  .showcase-progress > div.filling{ animation: fillbar 5000ms linear forwards; }
+  .showcase-progress > div.filled{ width:100%; }
+  @keyframes fillbar{ from{ width:0%; } to{ width:100%; } }
+
+  /* mobile menu */
+  #mobileMenu{ transform: translateY(-8px); opacity:0; pointer-events:none; transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out); }
+  #mobileMenu.open{ transform: translateY(0); opacity:1; pointer-events:auto; }
+
+  .trip-card{ background-size:cover; background-position:center; }
+  .glass-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+
+  /* subtle float animation for hero decorative chips */
+  @keyframes floaty{ 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-8px); } }
+  .float-slow{ animation: floaty 6s var(--ease-in-out) infinite; }
+  .float-slower{ animation: floaty 8s var(--ease-in-out) infinite; animation-delay: .8s; }
+
+  /* "Poznaj aplikację" nav item — tiny phone + palm duo that wakes up on hover */
+  .app-nav-icons{ transform-origin: bottom left; }
+  .app-nav-phone, .app-nav-palm{
+    transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+  }
+  @media (hover: hover) and (pointer: fine){
+    .app-nav-link:hover .app-nav-phone{ transform: translateY(-3px) rotate(-8deg); box-shadow: 0 3px 8px rgba(232,117,46,0.22); }
+    .app-nav-link:hover .app-nav-palm{ transform: translateY(-4px) rotate(10deg); }
+    .app-nav-link:active .app-nav-phone{ transform: translateY(-1px) rotate(-4deg) scale(0.95); }
+    .app-nav-link:active .app-nav-palm{ transform: translateY(-2px) rotate(6deg) scale(0.95); }
+  }
+
+  /* flying parrot decoration in the hero background */
+  .parrot-fly{ position:absolute; left:-10%; top:58%; filter: drop-shadow(0 6px 10px rgba(20,19,16,0.18)); animation: parrotFly 22s var(--ease-in-out) infinite; }
+  @keyframes parrotFly{
+    0%   { left:-10%; top:60%; transform: translateY(0) rotate(-4deg); }
+    20%  { left:18%;  top:38%; transform: translateY(-14px) rotate(2deg); }
+    45%  { left:50%;  top:20%; transform: translateY(8px) rotate(-3deg); }
+    70%  { left:80%;  top:34%; transform: translateY(-10px) rotate(3deg); }
+    100% { left:112%; top:18%; transform: translateY(0) rotate(-4deg); }
+  }
+
+  /* animated weather badge icon */
+  #weatherBadgeIcon svg{ overflow: visible; }
+  .wx-sun{ transform-origin: 16px 16px; animation: wxSpin 26s linear infinite; }
+  @keyframes wxSpin{ to{ transform: rotate(360deg); } }
+  .wx-glow{ animation: wxGlow 3.2s var(--ease-in-out) infinite; transform-origin: 16px 16px; }
+  @keyframes wxGlow{ 0%,100%{ opacity:.55; transform: scale(1); } 50%{ opacity:.9; transform: scale(1.12); } }
+  .wx-cloud{ animation: wxSway 6s var(--ease-in-out) infinite; transform-origin: 16px 20px; }
+  @keyframes wxSway{ 0%,100%{ transform: translateX(-1.5px); } 50%{ transform: translateX(1.5px); } }
+  .wx-drop{ animation: wxDrop 1.3s linear infinite; }
+  @keyframes wxDrop{ 0%{ transform: translateY(-2px); opacity:0; } 25%{ opacity:1; } 90%{ opacity:0; } 100%{ transform: translateY(7px); opacity:0; } }
+  .wx-flake{ animation: wxFlake 2.6s linear infinite; }
+  @keyframes wxFlake{ 0%{ transform: translate(0,-2px); opacity:0; } 20%{ opacity:1; } 90%{ opacity:0; } 100%{ transform: translate(2px,8px); opacity:0; } }
+  .wx-fog-line{ animation: wxFog 3.4s var(--ease-in-out) infinite; }
+  @keyframes wxFog{ 0%,100%{ transform: translateX(-1.5px); opacity:.55; } 50%{ transform: translateX(1.5px); opacity:1; } }
+  .wx-bolt{ animation: wxBolt 2s ease-in-out infinite; }
+  @keyframes wxBolt{ 0%,45%,100%{ opacity:.35; } 50%,58%{ opacity:1; } 65%{ opacity:.35; } }
+
+  /* vintage postcard treatment for the hero card */
+  .postcard-card{
+    position:relative;
+    background:
+      radial-gradient(ellipse at center, transparent 60%, rgba(120,86,38,.05) 100%),
+      radial-gradient(circle at 18% 28%, rgba(120,86,38,.035) 0, transparent 3px) 0 0/150px 150px,
+      radial-gradient(circle at 66% 74%, rgba(120,86,38,.03) 0, transparent 3px) 0 0/170px 170px,
+      radial-gradient(circle at 82% 18%, rgba(120,86,38,.035) 0, transparent 3px) 0 0/130px 130px,
+      radial-gradient(circle at 30% 88%, rgba(120,86,38,.03) 0, transparent 3px) 0 0/190px 190px,
+      #ffffff;
+    box-shadow: 0 0 0 2px #b8863f, 0 0 0 8px #ffffff, 0 0 0 10px #b8863f, 0 25px 70px -20px rgba(20,19,16,.35);
+  }
+  .postcard-corner{ position:absolute; width:30px; height:30px; opacity:.85; z-index:1; }
+  .postcard-watermark{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none; opacity:.06; z-index:-1; }
+  .postcard-stamp{
+    position:absolute; top:18px; right:18px; width:78px; z-index:2;
+    background:#ffffff; border:2px dashed #b8863f; border-radius:2px;
+    padding:8px 6px 7px; text-align:center; transform:rotate(6deg);
+    box-shadow: 2px 3px 6px rgba(70,45,15,.25);
+  }
+  .postcard-postmark{
+    position:absolute; top:40px; right:66px; z-index:3; width:82px; height:82px;
+    opacity:.8; transform:rotate(-12deg); mix-blend-mode:multiply; pointer-events:none;
+  }
+
+  /* WINTER 2026 destinations — bento grid */
+  .winter-card{ position:relative; border-radius:1.75rem; overflow:hidden; background:#0b1830; box-shadow: 0 1px 1px rgba(20,19,16,0.03), 0 6px 16px -6px rgba(20,19,16,0.08); transition: transform 420ms var(--ease-out), box-shadow 420ms var(--ease-out), opacity 380ms var(--ease-out); }
+  .winter-card:hover{ transform: translateY(-6px); box-shadow: 0 25px 60px -20px rgba(11,24,48,0.45); }
+  .winter-card img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform 700ms var(--ease-out); }
+  .winter-card:hover img{ transform: scale(1.07); }
+  .winter-card .winter-scrim{ position:absolute; inset:0; background: linear-gradient(180deg, rgba(11,20,38,0.05) 0%, rgba(11,20,38,0.18) 42%, rgba(8,15,30,0.92) 100%); }
+  .winter-card .winter-ring{ position:absolute; inset:0; border-radius:1.75rem; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.14); transition: box-shadow 420ms var(--ease-out); pointer-events:none; }
+  .winter-card:hover .winter-ring{ box-shadow: inset 0 0 0 1.5px rgba(255,181,112,0.55); }
+  .winter-card.is-hidden{ opacity:0; transform: scale(0.94); pointer-events:none; }
+  .winter-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22); }
+  .winter-cta{ transition: transform 280ms var(--ease-out); }
+  .winter-card:hover .winter-cta{ transform: translateX(3px); }
+</style>
+</head>
+<body class="text-ink-900 antialiased bg-[#faf8f3]">
+<!-- Metadane tego artykułu — czyta je build.js na Netlify przy każdym
+     wdrożeniu, żeby automatycznie zbudować data/articles.json (karty na
+     stronie głównej). Nie edytuj tego bloku ręcznie. -->
+<script type="application/json" id="article-meta">{"slug": "wakacje-2027-rezerwacje-juz-teraz-lato-i-ferie-dane-biur-podrozy", "title": "Wakacje 2027 rezerwujemy już teraz: trzy razy więcej zamówień na lato i Egipt na czele", "excerpt": "Biura podróży notują rekordowo wczesne rezerwacje: eSky ma trzy razy więcej zamówień na lato 2027, a na ferie o 148 proc. więcej niż rok temu. Wykresy pokazują kierunki, ceny i podział na góry oraz morze.", "tag": "Trendy", "tagColor": "#33455e", "image": "https://images.pexels.com/photos/30675902/pexels-photo-30675902.jpeg?auto=compress&cs=tinysrgb&w=1200", "gradient": "linear-gradient(160deg,#10213f,#1d4f78 55%,#f2c879)", "date": "2026-12-07", "dateLabel": "7 grudnia 2026", "readTime": "5 min", "url": "artykuly/wakacje-2027-rezerwacje-juz-teraz-lato-i-ferie-dane-biur-podrozy.html"}</script>
+<header id="site-header" class="sticky top-0 z-50 bg-[#faf8f3]/80 backdrop-blur-md border-b border-ink-900/[0.06]">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <nav class="flex items-center justify-between h-16 sm:h-[72px]">
+      <a href="../index.html" class="flex items-center gap-2.5 shrink-0">
+        <img src="../logo.svg" alt="OgarnijWakacje.pl" class="h-12 sm:h-14 w-auto" />
+      </a>
+
+      <div class="hidden md:flex items-center gap-8 text-[13.5px] font-medium text-ink-600">
+        <a href="../newsy.html" class="hover:text-ink-900 transition-colors duration-160">Newsy</a>
+        <a href="../miejsca.html" class="hover:text-ink-900 transition-colors duration-160">Miejsca</a>
+        <a href="../ciekawostki.html" class="hover:text-ink-900 transition-colors duration-160">Ciekawostki</a>
+        <a href="../poradniki.html" class="hover:text-ink-900 transition-colors duration-160">Poradniki</a>
+        <a href="../poznaj-aplikacje.html" class="app-nav-link group relative inline-flex items-center gap-2 hover:text-ink-900 transition-colors duration-160">
+          Poznaj aplikację
+          <span class="app-nav-icons relative inline-flex items-center w-[30px] h-[20px] shrink-0" aria-hidden="true">
+            <span class="app-nav-phone absolute left-0 top-0 grid place-items-center w-[18px] h-[18px] rounded-[6px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15">
+              <i data-lucide="smartphone" class="w-2.5 h-2.5"></i>
+            </span>
+            <span class="app-nav-palm absolute left-[13px] top-[2px] grid place-items-center w-[15px] h-[15px] rounded-full bg-leaf-500/10 text-leaf-500">
+              <i data-lucide="palmtree" class="w-2.5 h-2.5"></i>
+            </span>
+          </span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <a href="../index.html#pobierz" class="pressable hidden sm:inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white text-[13.5px] font-semibold px-4 py-2.5 rounded-full shadow-softer transition-colors duration-160">
+          Zapisz się do beta
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+        </a>
+        <button id="menuBtn" aria-label="Otwórz menu" aria-expanded="false" class="pressable md:hidden grid place-items-center w-10 h-10 rounded-full border border-ink-900/10">
+          <i data-lucide="menu" class="w-4.5 h-4.5"></i>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div id="mobileMenu" class="md:hidden absolute inset-x-0 top-full bg-[#faf8f3]/95 backdrop-blur-md border-b border-ink-900/[0.06] shadow-soft">
+    <div class="max-w-7xl mx-auto px-5 py-5 flex flex-col gap-1 text-[15px] font-medium">
+      <a href="../newsy.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Newsy</a>
+      <a href="../miejsca.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Miejsca</a>
+      <a href="../ciekawostki.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Ciekawostki</a>
+      <a href="../poradniki.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Poradniki</a>
+      <a href="../poznaj-aplikacje.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5 flex items-center gap-2">
+        Poznaj aplikację
+        <span class="relative inline-flex items-center w-[26px] h-[18px] shrink-0" aria-hidden="true">
+          <span class="absolute left-0 top-0 grid place-items-center w-4 h-4 rounded-[5px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15">
+            <i data-lucide="smartphone" class="w-2.5 h-2.5"></i>
+          </span>
+          <span class="absolute left-[11px] top-[1px] grid place-items-center w-3.5 h-3.5 rounded-full bg-leaf-500/10 text-leaf-500">
+            <i data-lucide="palmtree" class="w-2.5 h-2.5"></i>
+          </span>
+        </span>
+      </a>
+      <a href="../index.html#pobierz" class="mt-2 text-center bg-ink-900 text-white px-3 py-3 rounded-full font-semibold">Zapisz się do beta</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <article class="py-14 sm:py-20">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <a href="../newsy.html" class="flex w-fit items-center gap-2 text-[13px] font-semibold text-ink-500 hover:text-ink-900 transition-colors duration-160 mb-8">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+        Wróć do newsów
+      </a>
+
+      <span class="inline-block text-[11.5px] font-bold uppercase tracking-wide mb-3" style="color:#33455e">Trendy</span>
+      <h1 class="font-display font-extrabold tracking-tight text-[clamp(1.7rem,4.2vw,2.6rem)] leading-[1.12] text-ink-950 mb-4">Wakacje 2027 rezerwujemy już teraz: trzy razy więcej zamówień na lato i Egipt na czele</h1>
+      <div class="text-[12.5px] text-ink-400 uppercase tracking-wide mb-8">5 min · 7 grudnia 2026 · Redakcja OW</div>
+
+      <div class="relative aspect-[16/9] rounded-3xl overflow-hidden border border-ink-900/[0.07] mb-10" style="background-image:linear-gradient(160deg,#10213f,#1d4f78 55%,#f2c879);background-size:cover;">
+        <img src="https://images.pexels.com/photos/30675902/pexels-photo-30675902.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover">
+      </div>
+
+      
+<style>
+.ow{--deep:#0a2a36;--teal:#0f6b7a;--sea:#2aa6a6;--sand:#f2c879;--coral:#e8674a;--ink:#1c1a16}
+.ow *{box-sizing:border-box}
+.ow-banner{position:relative;overflow:hidden;border-radius:2rem;padding:2.6rem 1.6rem 3.4rem;color:#fff;
+  background:radial-gradient(70% 90% at 88% 8%,rgba(242,200,121,.55) 0%,transparent 55%),linear-gradient(165deg,#07222c,#0c4a59 58%,#12808a);
+  box-shadow:0 30px 70px -28px rgba(10,42,54,.75)}
+.ow-sun{position:absolute;right:1.4rem;top:1.2rem;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle,#fff6d8 0%,#f2c879 55%,rgba(242,200,121,0) 72%);animation:owPulse 4s ease-in-out infinite}
+@keyframes owPulse{50%{transform:scale(1.15);opacity:.85}}
+.ow-eyebrow{position:relative;padding-right:4.2rem;font-size:11.5px;letter-spacing:.18em;font-weight:700;text-transform:uppercase;color:var(--sand)}
+.ow-big{position:relative;font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui;font-weight:800;letter-spacing:-.02em;line-height:1.08;font-size:clamp(1.7rem,5vw,2.5rem);margin:.6rem 0 1.4rem}
+.ow-big em{font-style:normal;color:var(--sand)}
+.ow-stats{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+@media(min-width:640px){.ow-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ow-stat{background:rgba(255,255,255,.1);border:1px solid rgba(242,200,121,.4);border-radius:1.1rem;padding:.8rem .9rem;backdrop-filter:blur(3px)}
+.ow-stat b{display:block;font-family:"Plus Jakarta Sans",ui-sans-serif;font-size:1.4rem;line-height:1.1;color:#ffe9b3}
+.ow-stat span{display:block;font-size:12px;line-height:1.35;color:rgba(255,255,255,.82);margin-top:.25rem}
+.ow-waves{position:absolute;left:0;right:0;bottom:-1px;height:44px;overflow:hidden;pointer-events:none}
+.ow-waves svg{position:absolute;left:0;bottom:0;width:200%;height:44px;animation:owWave 14s linear infinite}
+.ow-waves svg+svg{animation-duration:9s;animation-direction:reverse;opacity:.55}
+@keyframes owWave{to{transform:translateX(-50%)}}
+.ow-fig{position:relative;background:#fff;border:1px solid rgba(28,26,22,.08);border-radius:1.8rem;padding:1.3rem 1.2rem 1rem;box-shadow:0 1px 2px rgba(20,19,16,.04),0 14px 30px -12px rgba(20,19,16,.12);margin:2.2rem 0}
+.ow-fig:before{content:"";position:absolute;left:1.4rem;right:1.4rem;top:0;height:4px;border-radius:0 0 6px 6px;background:repeating-linear-gradient(90deg,var(--teal) 0 18px,var(--sand) 18px 36px,var(--coral) 36px 54px)}
+@media(min-width:1024px){.ow-wide{margin-left:-4.5rem;margin-right:-4.5rem}}
+.ow-lab{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--teal);margin-top:.5rem}
+.ow-ttl{font-family:"Plus Jakarta Sans",ui-sans-serif;font-weight:800;letter-spacing:-.01em;color:#141310;font-size:1.2rem;line-height:1.25;margin:.15rem 0 .35rem}
+.ow-sub{font-size:13.5px;line-height:1.55;color:#5c5648;margin-bottom:1rem}
+.ow-src{font-size:11.5px;line-height:1.45;color:#7a7364;margin-top:.9rem}
+.ow-legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:12px;color:#5c5648;margin:0 0 .8rem}
+.ow-legend span{display:inline-flex;align-items:center;gap:.4rem}
+.ow-legend i{width:12px;height:12px;border-radius:4px;display:inline-block}
+.ow-row{display:grid;grid-template-columns:7.2rem minmax(0,1fr) 5.2rem;align-items:center;gap:.7rem;padding:.42rem 0;border-bottom:1px dashed rgba(28,26,22,.08)}
+.ow-row:last-child{border-bottom:0}
+.ow-name{font-size:13.5px;font-weight:700;color:#1c1a16;line-height:1.2}
+.ow-name small{display:block;font-weight:500;font-size:11px;color:#7a7364}
+.ow-bar{height:14px;border-radius:7px;background:rgba(28,26,22,.05);position:relative;overflow:hidden}
+.ow-bar i{position:absolute;inset:0 auto 0 0;width:var(--w);border-radius:7px;transform-origin:left;transition:transform 1s cubic-bezier(.23,1,.32,1) var(--dl,0s)}
+.ow-anim .ow-bar i{transform:scaleX(0)}
+.ow-anim .ow-in .ow-bar i{transform:scaleX(1)}
+.ow-val{justify-self:end;text-align:right;font-size:12.5px;font-weight:800;color:#3e3a32;line-height:1.15}
+.ow-val small{display:block;font-weight:600;font-size:11px;color:#7a7364}
+.g-teal{background:linear-gradient(90deg,#0f6b7a,#4fc3c0)}.g-sand{background:linear-gradient(90deg,#e0a73a,#f2c879)}.g-coral{background:linear-gradient(90deg,#d4574a,#f0906f)}.g-grey{background:linear-gradient(90deg,#8f98a3,#c4cad2)}
+.ow-two{display:grid;gap:1.4rem}
+@media(min-width:900px){.ow-two{grid-template-columns:1fr 1fr}}
+.ow-two .ow-row{grid-template-columns:6.4rem minmax(0,1fr) 3.8rem}
+.ow-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:1rem}
+@media(min-width:720px){.ow-tiles.t4{grid-template-columns:repeat(4,minmax(0,1fr))}.ow-tiles.t2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ow-tile{background:linear-gradient(160deg,#eaf6f6,#fdf4de);border:1px solid rgba(15,107,122,.18);border-radius:1.1rem;padding:.8rem .9rem}
+.ow-tile b{display:block;font-family:"Plus Jakarta Sans",ui-sans-serif;font-size:1.3rem;line-height:1.1;color:#0c4a59}
+.ow-tile span{display:block;font-size:12px;line-height:1.4;color:#5c5648;margin-top:.25rem}
+.ow-dow,.ow-cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.4rem}
+.ow-dow{font-size:10.5px;text-transform:uppercase;letter-spacing:.1em;color:#7a7364;font-weight:700;text-align:center;margin-bottom:.4rem}
+.ow-day{border-radius:.9rem;padding:.45rem .2rem .4rem;text-align:center;min-height:4.4rem;display:flex;flex-direction:column;justify-content:space-between;color:#1c1a16;border:1.5px solid transparent;position:relative}
+.ow-day b{display:block;font-family:"Plus Jakarta Sans",ui-sans-serif;font-size:1.15rem;line-height:1}
+.ow-day em{font-style:normal;font-size:10px;line-height:1.15;font-weight:700}
+.ow-blank{visibility:hidden}
+.d-past{background:#e6eded;color:#8a9a9c}
+.d-today{background:#fff;border-color:#0f6b7a;box-shadow:0 0 0 3px rgba(15,107,122,.18);color:#0c4a59}
+.d-cheap{background:linear-gradient(160deg,#bfe9e6,#7fd0cc);color:#073b44}
+.d-pricey{background:linear-gradient(160deg,#f4a58f,#e8674a);color:#fff}
+.d-hol{background:linear-gradient(160deg,#f8dd9d,#f2c879);color:#5a4107}
+.d-wave{background:linear-gradient(160deg,#fbd9cd,#f4b8a6);color:#6b2a1b}
+.ow-donut{display:grid;gap:1.2rem;align-items:center}
+@media(min-width:760px){.ow-donut{grid-template-columns:240px 1fr}}
+.ow-donut svg{width:100%;max-width:240px;margin:0 auto;display:block}
+.ow-cards{display:grid;gap:1rem;margin-top:2rem;margin-bottom:2rem}
+@media(min-width:720px){.ow-cards{grid-template-columns:1fr 1fr}}
+.ow-card{position:relative;background:#fff;border:1px solid rgba(28,26,22,.08);border-radius:1.6rem;overflow:hidden;box-shadow:0 14px 30px -14px rgba(20,19,16,.18);display:flex;flex-direction:column}
+.ow-head{position:relative;padding:1rem 1.1rem .95rem;color:#fff;overflow:hidden}
+.ow-head svg{position:absolute;right:-8px;top:-8px;width:96px;height:96px;opacity:.22}
+.ow-head h4{font-family:"Plus Jakarta Sans",ui-sans-serif;font-weight:800;font-size:1.25rem;line-height:1.1;margin:0;letter-spacing:-.01em}
+.ow-head p{margin:.2rem 0 0;font-size:12px;opacity:.9}
+.ow-badge{position:absolute;right:.9rem;bottom:.8rem;font-family:"Plus Jakarta Sans",ui-sans-serif;font-weight:800;font-size:12.5px;background:rgba(255,255,255,.95);color:#1c1a16;border-radius:999px;padding:.2rem .6rem}
+.ow-body{padding:.9rem 1.1rem 1.1rem;font-size:13.5px;line-height:1.55;color:#3e3a32;display:grid;gap:.55rem;flex:1}
+.ow-body p{margin:0}
+.ow-kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .6rem;font-size:12.5px;border-top:1px dashed rgba(28,26,22,.12);padding-top:.55rem;margin:0}
+.ow-kv dt{color:#7a7364;font-weight:600}.ow-kv dd{margin:0;color:#1c1a16;font-weight:600}
+.c-cy{background:linear-gradient(135deg,#0c4a7a,#2f8fc4)}.c-tr{background:linear-gradient(135deg,#8e2230,#e0644f)}
+.c-eg{background:linear-gradient(135deg,#b8741c,#f0b24a)}.c-ca{background:linear-gradient(135deg,#0c5c52,#2aa68f)}
+.ow-note{font-size:12.5px;line-height:1.55;color:#7a7364;font-style:italic}
+.ow a.ow-link{color:#0f6b7a;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:520px){.ow-fig{padding:1.1rem .85rem .9rem}.ow-cal,.ow-dow{gap:.22rem}.ow-day{padding:.35rem .05rem;min-height:3.9rem;border-radius:.65rem}.ow-day b{font-size:1rem}.ow-day em{font-size:8.5px}.ow-row{grid-template-columns:5.4rem minmax(0,1fr) 4.2rem;gap:.5rem}.ow-two .ow-row{grid-template-columns:5rem minmax(0,1fr) 3.4rem}.ow-name{font-size:12.5px}}
+@media(prefers-reduced-motion:reduce){.ow-sun,.ow-waves svg{animation:none}.ow-bar i{transition:none}}
+</style>
+
+<style>
+.ow-pair{display:grid;grid-template-columns:5.6rem minmax(0,1fr) 3.4rem;align-items:center;gap:.5rem .7rem;padding:.5rem 0;border-bottom:1px dashed rgba(28,26,22,.08)}
+.ow-pair:last-child{border-bottom:0}
+.ow-pair .ow-bars{display:grid;gap:.28rem}
+.ow-pair .ow-vals{display:grid;gap:.28rem;font-size:12px;font-weight:800;color:#3e3a32;text-align:right;line-height:14px}
+.ow-pair .ow-vals span{height:14px;display:block}
+.ow-pair .ow-vals span.o{color:#7a7364;font-weight:600}
+@media(max-width:520px){.ow-pair{grid-template-columns:4.6rem minmax(0,1fr) 3rem}}
+.g-navy{background:linear-gradient(90deg,#1e3a5f,#4b78a8)}
+</style>
+
+<script>
+(function(){
+  try{
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    document.documentElement.classList.add('ow-anim');
+    var run=function(){
+      var els=document.querySelectorAll('.ow-fig');
+      if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('ow-in')});return;}
+      var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('ow-in');io.unobserve(x.target);}})},{threshold:.18});
+      els.forEach(function(e){io.observe(e)});
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+  }catch(e){}
+})();
+</script>
+<div class="ow prose-article text-[16px] leading-[1.75] text-ink-700 space-y-5">
+        <div class="ow ow-banner ow-wide" style="background:radial-gradient(70% 90% at 88% 8%,rgba(242,200,121,.6) 0%,transparent 55%),linear-gradient(165deg,#10213f,#1d4f78 55%,#2a8f9a)">
+  <div class="ow-sun" aria-hidden="true"></div>
+  <div class="ow-eyebrow">Raport rezerwacji · grudzień 2026</div>
+  <div class="ow-big">Wakacje 2027<br><em>kupujemy już dziś</em></div>
+  <div class="ow-stats">
+    <div class="ow-stat"><b>3×</b><span>więcej rezerwacji na lato 2027 niż rok temu (eSky, połowa października)</span></div>
+    <div class="ow-stat"><b>+148%</b><span>rezerwacji na ferie 2027 rok do roku (eSky)</span></div>
+    <div class="ow-stat"><b>66%</b><span>zamówień eSky na lato 2027 to podróże z dziećmi</span></div>
+    <div class="ow-stat"><b>70%</b><span>rezerwacji na ferie w kraju to góry (Travelist, wrzesień)</span></div>
+  </div>
+  <div class="ow-waves" aria-hidden="true"><svg viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 Q150 0 300 22 T600 22 T900 22 T1200 22 V44 H0Z" fill="#faf8f3"/></svg><svg viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 Q150 0 300 22 T600 22 T900 22 T1200 22 V44 H0Z" fill="#faf8f3"/></svg></div>
+</div>
+        <p>Najbliższe ferie zaczynają się 18 stycznia, a lato 2027 jest już ponad pół roku przed nami, i jedno, i drugie ma swoich klientów. Z danych internetowego biura podróży eSky.pl wynika, że do połowy października liczba rezerwacji na przyszłoroczne lato była mniej więcej trzy razy wyższa niż rok wcześniej o tej samej porze. Joanna Kwiatkowska z eSky zwraca uwagę, że coraz mniej osób zostawia organizację urlopu na ostatnią chwilę.</p>
+        <p>Skala jest różna u różnych sprzedawców. Travelist.pl, który sprzedaje głównie pobyty w Polsce, do października zanotował około 50 proc. więcej rezerwacji na lato niż rok wcześniej. W Wakacje.pl co trzecia rezerwacja dotyczy wyjazdu z dziećmi, a liczba zamówień na Majorkę jest dwa razy wyższa niż przed rokiem. Każde biuro liczy jednak od własnej bazy, więc te procenty nie dadzą się ani dodać, ani porównać wprost.</p>
+        <p>W zestawieniu eSky na czele stoi Egipt z ponad 15 proc. rezerwacji na lato 2027, przed Hiszpanią (14 proc.), Grecją (13 proc.), Bułgarią (12 proc.) i Cyprem (10 proc.). Rok wcześniej w tym samym okresie prowadziły Hiszpania, Włochy i Cypr. Ekspertka eSky Group wiąże awans Egiptu z pierwszymi bezpośrednimi połączeniami linii niskokosztowych. W Wakacje.pl klienci najchętniej wybierają Turcję, Egipt i Grecję.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 1 · Kierunki zagraniczne</div>
+  <div class="ow-ttl">Gdzie Polacy rezerwują lato 2027: pięć najczęstszych kierunków</div>
+  <div class="ow-sub">Udział w rezerwacjach na lato 2027 w biurze eSky.pl. Rok wcześniej w tym samym okresie prowadziły Hiszpania, Włochy i Cypr.</div>
+  
+  <div class="ow-row"><div class="ow-name">Egipt</div><div class="ow-bar"><i class="g-sand" style="--w:75.0%;--dl:0.00s"></i></div><div class="ow-val">15%+</div></div><div class="ow-row"><div class="ow-name">Hiszpania</div><div class="ow-bar"><i class="g-teal" style="--w:70.0%;--dl:0.07s"></i></div><div class="ow-val">14%</div></div><div class="ow-row"><div class="ow-name">Grecja</div><div class="ow-bar"><i class="g-teal" style="--w:65.0%;--dl:0.14s"></i></div><div class="ow-val">13%</div></div><div class="ow-row"><div class="ow-name">Bułgaria</div><div class="ow-bar"><i class="g-teal" style="--w:60.0%;--dl:0.21s"></i></div><div class="ow-val">12%</div></div><div class="ow-row"><div class="ow-name">Cypr</div><div class="ow-bar"><i class="g-teal" style="--w:50.0%;--dl:0.28s"></i></div><div class="ow-val">10%</div></div>
+  <div class="ow-src">Źródło: eSky.pl, dane do połowy października 2026 (za ESKA.pl i Super Biznes, 20–21 października 2026). Udziały dotyczą rezerwacji tego biura, nie całego rynku. Skala paska 0–20%.</div>
+</figure>
+        <p>Za wczesnym planowaniem stoją przede wszystkim rodziny: według eSky 66 proc. rezerwacji na lato 2027 to podróże z dziećmi, bo rodziny muszą dopasować wyjazd do szkolnego kalendarza. Marzena Buczkowska-German z Wakacje.pl przypomina, że w minionym sezonie najszybciej znikały pokoje rodzinne i hotele z atrakcjami dla dzieci. Do tego all inclusive wybiera 45 proc. klientów eSky, około 60 proc. bierze hotel czterogwiazdkowy, 26 proc. pięciogwiazdkowy, a wyjazdy tygodniowe to ponad 30 proc. zamówień.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 2 · Kto i co rezerwuje</div>
+  <div class="ow-ttl">Rodziny, cztery gwiazdki i all inclusive: profil rezerwacji na lato 2027</div>
+  <div class="ow-sub">Każdy pasek to osobna cecha tych samych rezerwacji, więc wartości się nie sumują (rezerwacja może być jednocześnie rodzinna, 4★ i all inclusive).</div>
+  
+  <div class="ow-row"><div class="ow-name">Podróże rodzinne</div><div class="ow-bar"><i class="g-coral" style="--w:94.3%;--dl:0.00s"></i></div><div class="ow-val">66%</div></div><div class="ow-row"><div class="ow-name">Hotele 4★<small>ok.</small></div><div class="ow-bar"><i class="g-teal" style="--w:85.7%;--dl:0.07s"></i></div><div class="ow-val">ok. 60%</div></div><div class="ow-row"><div class="ow-name">All inclusive</div><div class="ow-bar"><i class="g-teal" style="--w:64.3%;--dl:0.14s"></i></div><div class="ow-val">45%</div></div><div class="ow-row"><div class="ow-name">Pobyt tygodniowy<small>ponad</small></div><div class="ow-bar"><i class="g-sand" style="--w:42.9%;--dl:0.21s"></i></div><div class="ow-val">30%+</div></div><div class="ow-row"><div class="ow-name">Hotele 5★</div><div class="ow-bar"><i class="g-sand" style="--w:37.1%;--dl:0.28s"></i></div><div class="ow-val">26%</div></div>
+  <div class="ow-src">Źródło: eSky.pl, dane do połowy października 2026 (za ESKA.pl, Super Biznes i National Geographic Traveler). Skala paska 0–70%.</div>
+</figure>
+        <p>Ceny „od” z tych samych komunikatów dają punkt odniesienia. Tygodniowy pakiet z lotem i hotelem z all inclusive na Rodos kosztuje od 1 379 zł za osobę, w Szarm el-Szejk 1 389 zł, a w Ayia Napie na Cyprze od 1 869 zł. Na ferie eSky podaje Maltę od 1 199 zł, Hurghadę od 1 679 zł i Fuerteventurę od 1 879 zł. To najniższe oferty, a nie ceny typowego terminu, i trzeba pamiętać, że przy cenach letnich komunikat nie podaje dat wylotu. Marek Świrkowicz z Travelist.pl dodaje, że przeciętna cena doby w hotelu dla dwóch osób na przyszłe lato niemal się nie zmieniła, a długość pobytów i wartość rezerwacji też pozostały stabilne.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 3 · Ceny „od”</div>
+  <div class="ow-ttl">Tygodniowy pakiet z lotem i hotelem, od osoby</div>
+  <div class="ow-sub">Najniższe oferty z komunikatów eSky: pakiety lot + hotel z all inclusive na 7 dni. To ceny startowe, nie to, co zapłaci typowy klient.</div>
+  
+  <div class="ow-legend"><span><i style="background:#4fc3c0"></i>ferie 2027</span><span><i style="background:#f2c879"></i>lato 2027</span></div><div class="ow-row"><div class="ow-name">Malta<small>ferie 2027</small></div><div class="ow-bar"><i class="g-teal" style="--w:60.0%;--dl:0.00s"></i></div><div class="ow-val">od 1 199 zł</div></div><div class="ow-row"><div class="ow-name">Rodos<small>lato 2027</small></div><div class="ow-bar"><i class="g-sand" style="--w:69.0%;--dl:0.07s"></i></div><div class="ow-val">od 1 379 zł</div></div><div class="ow-row"><div class="ow-name">Szarm el-Szejk<small>lato 2027</small></div><div class="ow-bar"><i class="g-sand" style="--w:69.5%;--dl:0.14s"></i></div><div class="ow-val">1 389 zł</div></div><div class="ow-row"><div class="ow-name">Hurghada<small>ferie 2027</small></div><div class="ow-bar"><i class="g-teal" style="--w:84.0%;--dl:0.21s"></i></div><div class="ow-val">od 1 679 zł</div></div><div class="ow-row"><div class="ow-name">Ayia Napa<small>lato 2027</small></div><div class="ow-bar"><i class="g-sand" style="--w:93.5%;--dl:0.28s"></i></div><div class="ow-val">od 1 869 zł</div></div><div class="ow-row"><div class="ow-name">Fuerteventura<small>ferie 2027</small></div><div class="ow-bar"><i class="g-teal" style="--w:94.0%;--dl:0.35s"></i></div><div class="ow-val">od 1 879 zł</div></div><div class="ow-tiles t2"><div class="ow-tile"><b>od 6 919 zł</b><span>Dominikana, 10 dni w luksusowym hotelu z all inclusive i przelotem (ferie 2027, od osoby)</span></div><div class="ow-tile"><b>bez zmian</b><span>tak Travelist.pl opisuje średnią cenę doby w hotelu dla dwóch osób na lato 2027 względem zeszłego roku</span></div></div>
+  <div class="ow-src">Źródło: eSky.pl (za ESKA.pl, 21 i 27 października 2026), Travelist.pl (za Super Biznes, 20 października 2026). Komunikaty nie podają terminów wylotu dla cen letnich, a ceny mogły się zmienić. Skala paska 0–2 000 zł.</div>
+</figure>
+        <p>Zimą wzrost jest jeszcze większy. Rezerwacje na ferie 2027 wzrosły w eSky o 148 proc. rok do roku. Najczęściej wybierana jest Malta (wzrost o 146 proc.), a dalej Egipt, Hiszpania z Wyspami Kanaryjskimi, Włochy i Cypr. Stany Zjednoczone urosły o blisko 190 proc., a Maroko dwukrotnie. Ponad 55 proc. rezerwacji to rodziny, a ponad 70 proc. wybranych obiektów to hotele czterogwiazdkowe i pięciogwiazdkowe. Ponad jedna trzecia zamówień powstała około trzech miesięcy przed wylotem, blisko jedna piąta nawet sześć miesięcy wcześniej.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 4 · Ferie zimowe 2027</div>
+  <div class="ow-ttl">Ferie za granicą: o ile wzrosły rezerwacje rok do roku</div>
+  <div class="ow-sub">Najczęściej wybierane kierunki: Malta, Egipt, Hiszpania (w tym Wyspy Kanaryjskie), Włochy i Cypr. Maroko podwoiło wynik, więc słupek pokazuje +100%.</div>
+  
+  <div class="ow-row"><div class="ow-name">Stany Zjednoczone</div><div class="ow-bar"><i class="g-coral" style="--w:95.0%;--dl:0.00s"></i></div><div class="ow-val">blisko +190%</div></div><div class="ow-row"><div class="ow-name">Ogółem</div><div class="ow-bar"><i class="g-teal" style="--w:74.0%;--dl:0.07s"></i></div><div class="ow-val">+148%</div></div><div class="ow-row"><div class="ow-name">Malta<small>nr 1 w rankingu</small></div><div class="ow-bar"><i class="g-teal" style="--w:73.0%;--dl:0.14s"></i></div><div class="ow-val">+146%</div></div><div class="ow-row"><div class="ow-name">Maroko<small>dwa razy więcej</small></div><div class="ow-bar"><i class="g-sand" style="--w:50.0%;--dl:0.21s"></i></div><div class="ow-val">×2</div></div><div class="ow-tiles t4">
+<div class="ow-tile"><b>55%+</b><span>rezerwacji na ferie to podróże rodzinne</span></div>
+<div class="ow-tile"><b>70%+</b><span>wybranych obiektów to hotele 4★ i 5★</span></div>
+<div class="ow-tile"><b>33%+</b><span>rezerwacji powstało ok. 3 miesiące przed wyjazdem</span></div>
+<div class="ow-tile"><b>~20%</b><span>rezerwacji nawet 6 miesięcy przed wyjazdem</span></div></div>
+  <div class="ow-src">Źródło: eSky.pl (za ESKA.pl, 27 października 2026). Komunikat nie podaje okresu, z którego policzono dane. Skala paska 0–200%.</div>
+</figure>
+        <p>Polacy, którzy wybierają ferie w kraju, jeszcze mocniej niż rok temu stawiają na góry. Travelist.pl podawał we wrześniu, że góry to 70 proc. rezerwacji na ferie 2027, wobec 58 proc. przed rokiem, a udział Bałtyku spadł z 37 do 25 proc. Ogólny popyt na ferie wzrósł o 5 proc., ale w górach o 30 proc. Pobyty w górach są przy tym średnio o 8 proc. tańsze niż rok temu, nad jeziorami o 6 proc. tańsze, a nad Bałtykiem o 2 proc. droższe. Doba kosztuje od 310 zł w Polanicy-Zdroju i w Mielnie, od 320 zł w Kołobrzegu, od 380 zł w Wiśle (pokój 2+1) i od 420 zł w Szklarskiej Porębie w pierwszym terminie. Ferie w trzech turnusach trwają od 18 stycznia do 28 lutego.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 5 · Ferie w kraju</div>
+  <div class="ow-ttl">Góry wygrywają z morzem, i to tańsze niż rok temu</div>
+  
+  
+  <div class="ow-two"><div><div class="ow-sub"><b>Udział w rezerwacjach na ferie 2027</b> (szary: rok temu)</div><div class="ow-pair"><div class="ow-name">Góry</div><div class="ow-bars"><div class="ow-bar"><i class="g-grey" style="--w:72.5%;--dl:0.00s"></i></div><div class="ow-bar"><i class="g-teal" style="--w:87.5%;--dl:0.05s"></i></div></div><div class="ow-vals"><span class="o">58%</span><span>70%</span></div></div><div class="ow-pair"><div class="ow-name">Bałtyk</div><div class="ow-bars"><div class="ow-bar"><i class="g-grey" style="--w:46.2%;--dl:0.10s"></i></div><div class="ow-bar"><i class="g-coral" style="--w:31.2%;--dl:0.15s"></i></div></div><div class="ow-vals"><span class="o">37%</span><span>25%</span></div></div><div class="ow-tiles t2"><div class="ow-tile"><b>+30%</b><span>popyt na ferie w górach, rok do roku</span></div><div class="ow-tile"><b>+5%</b><span>popyt na ferie w kraju ogółem</span></div></div></div><div><div class="ow-sub"><b>Zmiana cen zarezerwowanych pobytów</b>, rok do roku</div><div class="ow-row"><div class="ow-name">Góry</div><div class="ow-bar"><i class="g-teal" style="--w:80.0%;--dl:0.00s"></i></div><div class="ow-val">−8%</div></div><div class="ow-row"><div class="ow-name">Jeziora</div><div class="ow-bar"><i class="g-teal" style="--w:60.0%;--dl:0.07s"></i></div><div class="ow-val">−6%</div></div><div class="ow-row"><div class="ow-name">Bałtyk</div><div class="ow-bar"><i class="g-coral" style="--w:20.0%;--dl:0.14s"></i></div><div class="ow-val">+2%</div></div><div class="ow-note" style="margin-top:.6rem">Przykładowe ceny za dobę od: Polanica-Zdrój 310 zł, Mielno 310 zł, Kołobrzeg 320 zł, Wisła 380 zł (pokój 2+1), Szklarska Poręba 420 zł.</div></div></div>
+  <div class="ow-src">Źródło: Travelist.pl (za Super Biznes, 18 września 2026), porównanie z tym samym okresem 2025. Dotyczy rezerwacji tego portalu, nie całego rynku. Skala pasków 0–80% oraz 0–10%.</div>
+</figure>
+        <p>Także krajowe lato rozchodzi się szybko: w rezerwacjach Travelist.pl około 60 proc. dotyczy Bałtyku, a 34 proc. gór. To dane jednego portalu, więc nie opisują całego rynku, ale morze i góry mają w nich razem 94 proc. rezerwacji.</p>
+        <figure class="ow-fig ow-wide">
+  <div class="ow-lab">Wykres 6 · Lato 2027 w kraju i w Wakacje.pl</div>
+  <div class="ow-ttl">Polskie lato: Bałtyk na czele</div>
+  <div class="ow-sub">Struktura rezerwacji wyjazdów krajowych na lato 2027 w Travelist.pl. Wartość „pozostałe” to różnica do 100%.</div>
+  
+  <div class="ow-donut"><div><svg viewBox="0 0 180 180" role="img" aria-label="60 procent rezerwacji na lato 2027 w Travelist dotyczy Bałtyku, 34 procent gór"><circle r="62" cx="90" cy="90" fill="none" stroke="#0f6b7a" stroke-width="26" stroke-dasharray="233.73 155.82" stroke-dashoffset="0.00" transform="rotate(-90 90 90)"/><circle r="62" cx="90" cy="90" fill="none" stroke="#f2c879" stroke-width="26" stroke-dasharray="132.45 257.11" stroke-dashoffset="-233.73" transform="rotate(-90 90 90)"/><circle r="62" cx="90" cy="90" fill="none" stroke="#e3e6ea" stroke-width="26" stroke-dasharray="23.37 366.18" stroke-dashoffset="-366.18" transform="rotate(-90 90 90)"/>
+<text x="90" y="88" text-anchor="middle" font-size="30" font-weight="800" fill="#0c4a59" font-family="Plus Jakarta Sans,sans-serif">60%</text>
+<text x="90" y="108" text-anchor="middle" font-size="11" fill="#7a7364">Bałtyk</text></svg></div><div><div class="ow-legend"><span><i style="background:#0f6b7a"></i>Bałtyk (60%)</span><span><i style="background:#f2c879"></i>góry (34%)</span><span><i style="background:#e3e6ea"></i>pozostałe (6%)</span></div><div class="ow-tiles t2"><div class="ow-tile"><b>+50%</b><span>rezerwacji na lato 2027 w kraju do października, rok do roku (Travelist.pl)</span></div>
+<div class="ow-tile"><b>1 na 3</b><span>rezerwacji w Wakacje.pl dotyczy wyjazdu z dziećmi; Majorka ma dwa razy więcej rezerwacji niż rok temu</span></div></div></div></div>
+  <div class="ow-src">Źródło: Travelist.pl i Wakacje.pl (za Super Biznes i ESKA.pl, 20 października 2026). W Wakacje.pl w czołówce kierunków są Turcja, Egipt i Grecja.</div>
+</figure>
+        <p>Kto kupuje wakacje z tak dużym wyprzedzeniem, dostaje wybór terminów i pokoi, ale zostawia sobie też mnóstwo czasu na zmianę planów, więc przed wpłatą sprawdź wysokość zaliczki, termin dopłaty i warunki zmiany albo odstąpienia od umowy. Porównuj ten sam hotel w kilku terminach, bo komunikaty pokazują ceny „od”, a nie typowe. W OgarnijWakacje.pl możesz wpisać koszt lotu, noclegu i dojazdu do wspólnego budżetu wyjazdu i śledzić, ile naprawdę wydajesz. A jeśli interesuje Cię, ile można zaoszczędzić na terminie, zajrzyj do tekstu <a class="ow-link" href="ceny-wakacji-poza-sezonem-grudzien-2026-wylot-przed-swietami-taniej.html">o cenach poza sezonem</a>, a na koniec roku do <a class="ow-link" href="boze-narodzenie-w-podrozy-2026-najpiekniejsze-miejsca-na-swieta.html">najpiękniejszych miejsc na święta</a>.</p>
+        <p><span class="ow-note">Źródła danych: eSky.pl (dane do połowy października 2026; komunikat o feriach z 27 października), Travelist.pl (ferie: 18 września 2026; lato: do października 2026), Wakacje.pl. Liczby za relacjami mediów: ESKA.pl (20, 21 i 27 października 2026), Super Biznes (18 września i 20 października 2026), National Geographic Traveler (24 października 2026), SE.pl (20 października 2026). Dane pochodzą od biur i dotyczą ich własnych rezerwacji, nie całego rynku. Ceny to oferty „od” i mogły się zmienić, więc przed rezerwacją sprawdź aktualne.</span></p>
+      </div>
+
+      <div id="partnersStrip" class="mt-12 pt-8 border-t border-ink-900/[0.08]">
+  <p class="text-[11.5px] font-bold uppercase tracking-wide text-ink-400 mb-4">Nasi partnerzy</p>
+  <div id="partnersLogos" class="flex flex-wrap items-center gap-x-8 gap-y-5"></div>
+</div>
+<script>
+  fetch('../data/partners.json').then(function (r) { return r.ok ? r.json() : []; }).then(function (partners) {
+    var el = document.getElementById('partnersLogos');
+    var strip = document.getElementById('partnersStrip');
+    if (!el || !partners || !partners.length) { if (strip) strip.remove(); return; }
+    el.innerHTML = partners.map(function (p) {
+      return '<a href="' + p.link + '" target="_blank" rel="sponsored noopener" title="' + p.name + '" class="opacity-70 hover:opacity-100 transition-opacity duration-160">' +
+        '<img src="../' + p.logo + '" alt="' + (p.alt || p.name) + '" loading="lazy" class="h-7 sm:h-8 w-auto grayscale hover:grayscale-0 transition-all duration-160" /></a>';
+    }).join('');
+  }).catch(function () { var strip = document.getElementById('partnersStrip'); if (strip) strip.remove(); });
+</script>
+
+      <div class="mt-14 pt-8 border-t border-ink-900/[0.08] flex flex-wrap items-center justify-between gap-4">
+        <a href="../newsy.html" class="pressable inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white font-semibold text-[13.5px] px-5 py-3 rounded-full transition-colors duration-160">
+          Zobacz więcej newsów
+        </a>
+        <a href="../index.html#pobierz" class="pressable inline-flex items-center gap-2 bg-white hover:bg-ink-50 border border-ink-900/12 text-ink-900 font-semibold text-[13.5px] px-5 py-3 rounded-full transition-colors duration-160">
+          Pobierz aplikację
+        </a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="border-t border-ink-900/[0.07] py-12">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-wrap items-center justify-between gap-6 mb-8">
+      <a href="../index.html" class="flex items-center gap-2.5">
+        <img src="../logo.svg" alt="OgarnijWakacje.pl" class="h-11 w-auto" />
+      </a>
+      <div class="flex flex-wrap gap-x-7 gap-y-2 text-[12.5px] font-medium text-ink-500">
+        <a href="../newsy.html" class="hover:text-ink-900 transition-colors duration-160">Newsy</a>
+        <a href="../miejsca.html" class="hover:text-ink-900 transition-colors duration-160">Miejsca</a>
+        <a href="../ciekawostki.html" class="hover:text-ink-900 transition-colors duration-160">Ciekawostki</a>
+        <a href="../poradniki.html" class="hover:text-ink-900 transition-colors duration-160">Poradniki</a>
+        <a href="../poznaj-aplikacje.html" class="hover:text-ink-900 transition-colors duration-160">Poznaj aplikację</a>
+        <a href="../index.html#pobierz" class="hover:text-ink-900 transition-colors duration-160">Beta</a>
+      </div>
+    </div>
+    <div class="pt-6 border-t border-ink-900/[0.07] flex flex-wrap justify-between gap-3 text-[12px] text-ink-400">
+      <span>© 2026 OgarnijWakacje.pl. Wszelkie prawa zastrzeżone.</span>
+      <span class="flex gap-4"><a href="#" class="hover:text-ink-700 transition-colors duration-160">Redakcja</a><a href="#" class="hover:text-ink-700 transition-colors duration-160">Reklama</a><a href="#" class="hover:text-ink-700 transition-colors duration-160">Regulamin</a><a href="#" id="cookieSettingsLink" class="hover:text-ink-700 transition-colors duration-160">Ustawienia cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });
+  window.addEventListener('load', () => { if (window.lucide) lucide.createIcons(); });
+  (function () {
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    if (!btn || !menu) return;
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.innerHTML = open ? '<i data-lucide="x" class="w-4.5 h-4.5"></i>' : '<i data-lucide="menu" class="w-4.5 h-4.5"></i>';
+      if (window.lucide) lucide.createIcons();
+    });
+  })();
+  document.querySelectorAll('.pressable').forEach(function (el) {
+    el.classList.add('transition-transform');
+  });
+</script>
+</body>
+</html>
