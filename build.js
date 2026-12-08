@@ -56,10 +56,10 @@ const STATIC_PAGES = [
 function readMeta(filePath) {
   const html = fs.readFileSync(filePath, "utf-8");
   const match = html.match(
-    /<script type="application\/json" id="article-meta">([\s\S]*?)<\/script>/
+    /<script type="application\/json" id="(?:article|poradnik)-meta">([\s\S]*?)<\/script>/
   );
   if (!match) {
-    console.warn(`  ! pominięto ${path.basename(filePath)} — brak bloku #article-meta`);
+    console.warn(`  ! pominięto ${path.basename(filePath)} — brak bloku #article-meta / #poradnik-meta`);
     return null;
   }
   try {

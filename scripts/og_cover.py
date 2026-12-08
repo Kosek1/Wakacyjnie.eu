@@ -72,7 +72,7 @@ def load_logo():
 
 def read_meta(path):
     text = Path(path).read_text(encoding="utf-8")
-    m = re.search(r'<script type="application/json" id="article-meta">(.*?)</script>', text, re.S)
+    m = re.search(r'<script type="application/json" id="(?:article|poradnik)-meta">(.*?)</script>', text, re.S)
     if not m:
         return None
     meta = json.loads(m.group(1))
