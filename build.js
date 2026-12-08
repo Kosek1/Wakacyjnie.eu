@@ -16,6 +16,14 @@
  * z tego samego powodu: żeby nowa strona/artykuł/poradnik trafiał do
  * mapy strony automatycznie, bez ręcznej edycji.
  *
+ * Trzeci krok: dopisuje do <head> każdego artykułu i poradnika tagi
+ * Open Graph (og:image, og:title, og:description, og:url...), żeby link
+ * udostępniony na Facebooku pokazywał okładkę og/<slug>.jpg. Okładki
+ * tworzy scripts/og_cover.py razem z artykułem; gdy okładki brak, og:image
+ * wskazuje zdjęcie z artykułu. Tagi lądują tylko w kopii budowanej przez
+ * Netlify (między znacznikami og:start/og:end, więc ponowny build ich nie
+ * dubluje) — plików w repozytorium nikt nie musi edytować ręcznie.
+ *
  * Ten skrypt nie ma żadnych zależności zewnętrznych (czysty Node.js),
  * więc Netlify nie musi nic instalować, żeby go uruchomić.
  */
@@ -28,6 +36,9 @@ const GUIDES_DIR = path.join(ROOT, "poradniki");
 const OUTPUT_FILE = path.join(ROOT, "data", "articles.json");
 const SITEMAP_FILE = path.join(ROOT, "sitemap.xml");
 const SITE_URL = "https://ogarnijwakacje.pl";
+const OG_DIR = path.join(ROOT, "og");
+const OG_START = "<!-- og:start (build.js) -->";
+const OG_END = "<!-- og:end -->";
 
 // Statyczne podstrony, które nie mają własnych metadanych do wyciągnięcia —
 // dopisz tu nową pozycję, jeśli w repo pojawi się kolejna samodzielna strona.
@@ -138,11 +149,71 @@ function writeSitemap(articles, guideUrls) {
   console.log(`Zapisano sitemap.xml z ${urls.length} adresami URL.`);
 }
 
+function attrEscape(s) {
+  return String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+function ogBlock(meta, relUrl) {
+  const slug = meta.slug || path.basename(relUrl, ".html");
+  const hasCover = fs.existsSync(path.join(OG_DIR, `${slug}.jpg`));
+  const image = hasCover ? `${SITE_URL}/og/${slug}.jpg` : meta.image;
+  const tags = [
+    ["og:type", "article"],
+    ["og:site_name", "OgarnijWakacje.pl"],
+    ["og:locale", "pl_PL"],
+    ["og:url", `${SITE_URL}/${relUrl}`],
+    ["og:title", meta.title],
+    ["og:description", meta.excerpt || ""],
+    ["og:image", image],
+    ...(hasCover
+      ? [["og:image:width", "1200"], ["og:image:height", "630"], ["og:image:type", "image/jpeg"]]
+      : []),
+    ["og:image:alt", meta.title],
+    ...(meta.date ? [["article:published_time", meta.date]] : []),
+  ];
+  const lines = tags
+    .filter(([, v]) => v)
+    .map(([k, v]) => `<meta property="${k}" content="${attrEscape(v)}" />`);
+  lines.push(`<meta name="twitter:card" content="summary_large_image" />`);
+  lines.push(`<meta name="twitter:image" content="${attrEscape(image)}" />`);
+  return `${OG_START}\n${lines.join("\n")}\n${OG_END}`;
+}
+
+function injectOpenGraph(dir, prefix) {
+  if (!fs.existsSync(dir)) return 0;
+  let count = 0;
+  for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".html"))) {
+    const filePath = path.join(dir, file);
+    const meta = readMeta(filePath);
+    if (!meta || !meta.title) continue;
+    let html = fs.readFileSync(filePath, "utf-8");
+    // usuń blok z poprzedniego builda i ewentualne stare, ręczne tagi og:/twitter:
+    const s = html.indexOf(OG_START);
+    const e = s === -1 ? -1 : html.indexOf(OG_END, s);
+    if (s !== -1 && e !== -1) {
+      html = html.slice(0, s) + html.slice(e + OG_END.length).replace(/^\r?\n/, "");
+    }
+    html = html.replace(/^[ \t]*<meta (?:property="og:[^"]*"|name="twitter:[^"]*")[^>]*>\r?\n?/gm, "");
+    const block = ogBlock(meta, `${prefix}/${file}`);
+    if (!html.includes("</head>")) continue;
+    html = html.replace("</head>", `${block}\n</head>`);
+    fs.writeFileSync(filePath, html, "utf-8");
+    count++;
+  }
+  return count;
+}
+
 function main() {
   const articles = collectArticles();
   const guideUrls = collectGuideUrls();
   writeArticlesJson(articles);
   writeSitemap(articles, guideUrls);
+  const og = injectOpenGraph(ARTICLES_DIR, "artykuly") + injectOpenGraph(GUIDES_DIR, "poradniki");
+  console.log(`Dopisano tagi Open Graph do ${og} stron(y).`);
 }
 
 main();
