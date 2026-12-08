@@ -16,6 +16,9 @@
  * z tego samego powodu: żeby nowa strona/artykuł/poradnik trafiał do
  * mapy strony automatycznie, bez ręcznej edycji.
  *
+ * Przy wdrożeniu na Netlify dopisuje też tagi Open Graph do artykułów
+ * (podgląd linku na Facebooku) — patrz injectOgTags().
+ *
  * Ten skrypt nie ma żadnych zależności zewnętrznych (czysty Node.js),
  * więc Netlify nie musi nic instalować, żeby go uruchomić.
  */
@@ -138,11 +141,87 @@ function writeSitemap(articles, guideUrls) {
   console.log(`Zapisano sitemap.xml z ${urls.length} adresami URL.`);
 }
 
+// ---------------------------------------------------------------------------
+// Tagi Open Graph (podgląd linku na Facebooku i w komunikatorach).
+// Dopisywane do KOPII wdrażanej przez Netlify (zmienna NETLIFY=true), więc
+// lokalne `node build.js` nie zmienia plików artykułów w repozytorium.
+// Do testu lokalnego: OG_TAGS=1 node build.js (potem cofnij zmiany w artykuly/).
+// Obrazek: og/<slug>.jpg, jeśli istnieje (okładka 1200x630), w przeciwnym
+// razie zdjęcie główne artykułu (pole image), a w ostateczności logo-facebook.png.
+// Artykuły, które mają już własne og:image, są pomijane.
+// ---------------------------------------------------------------------------
+const OG_DIR = path.join(ROOT, "og");
+
+function attrEscape(s) {
+  return String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+function injectOgTags() {
+  const enabled = process.env.NETLIFY === "true" || process.env.OG_TAGS === "1";
+  if (!enabled || !fs.existsSync(ARTICLES_DIR)) return;
+  const files = fs.readdirSync(ARTICLES_DIR).filter((f) => f.endsWith(".html"));
+  let added = 0;
+  for (const file of files) {
+    const filePath = path.join(ARTICLES_DIR, file);
+    let html = fs.readFileSync(filePath, "utf-8");
+    if (/property="og:image"/.test(html)) continue;
+    const meta = readMeta(filePath);
+    if (!meta) continue;
+    const slug = meta.slug || file.replace(/\.html$/, "");
+    const pageUrl = `${SITE_URL}/${meta.url || `artykuly/${file}`}`;
+    const cover = path.join(OG_DIR, `${slug}.jpg`);
+    let image;
+    let isCover = false;
+    if (fs.existsSync(cover)) {
+      image = `${SITE_URL}/og/${slug}.jpg`;
+      isCover = true;
+    } else if (meta.image && /^https?:\/\//.test(meta.image)) {
+      image = meta.image;
+    } else {
+      image = `${SITE_URL}/logo-facebook.png`;
+    }
+    const tags = [
+      /rel="canonical"/.test(html) ? null : `<link rel="canonical" href="${attrEscape(pageUrl)}" />`,
+      `<meta property="og:type" content="article" />`,
+      `<meta property="og:site_name" content="OgarnijWakacje.pl" />`,
+      `<meta property="og:locale" content="pl_PL" />`,
+      `<meta property="og:url" content="${attrEscape(pageUrl)}" />`,
+      `<meta property="og:title" content="${attrEscape(meta.title || "")}" />`,
+      `<meta property="og:description" content="${attrEscape(meta.excerpt || "")}" />`,
+      `<meta property="og:image" content="${attrEscape(image)}" />`,
+      `<meta property="og:image:secure_url" content="${attrEscape(image)}" />`,
+      isCover ? `<meta property="og:image:width" content="1200" />` : null,
+      isCover ? `<meta property="og:image:height" content="630" />` : null,
+      `<meta name="twitter:card" content="summary_large_image" />`,
+      `<meta name="twitter:image" content="${attrEscape(image)}" />`,
+    ]
+      .filter(Boolean)
+      .join("\n");
+    const descMatch = html.match(/<meta name="description"[^>]*>\n?/);
+    if (descMatch) {
+      const at = descMatch.index + descMatch[0].length;
+      html = html.slice(0, at) + (descMatch[0].endsWith("\n") ? "" : "\n") + tags + "\n" + html.slice(at);
+    } else if (html.includes("</head>")) {
+      html = html.replace("</head>", `${tags}\n</head>`);
+    } else {
+      continue;
+    }
+    fs.writeFileSync(filePath, html, "utf-8");
+    added++;
+  }
+  console.log(`Dopisano tagi Open Graph do ${added} artykuł(ów).`);
+}
+
 function main() {
   const articles = collectArticles();
   const guideUrls = collectGuideUrls();
   writeArticlesJson(articles);
   writeSitemap(articles, guideUrls);
+  injectOgTags();
 }
 
 main();
