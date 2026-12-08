@@ -147,5 +147,27 @@
     ],
     "zdjecie": "Pexels 41311300, Angus Duncan",
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-08",
+    "slug": "fly-geyser-nevada-gejzer-z-pomylki-przy-wierceniu",
+    "temat": "Fly Geyser (Nevada): gejzer powstały przez odwierty z 1916 i 1964 roku; Crystal Geyser (Utah)",
+    "tag": "Natura",
+    "kategoria": "ciekawostki",
+    "forma": "mit kontra fakt",
+    "otwarcie": "Kolorowe, parujące kopce na pustyni",
+    "ciekawostka": "Fly Geyser to skutek wierceń z 1964 roku (Burning Man Project, 2016); we wnętrzu kwarc typowy dla gejzerów liczących ok. 10 tys. lat (KUNR, 2018)",
+    "zrodla": [
+      "https://journal.burningman.org/2016/06/news/official-announcements/we-bought-fly-ranch/",
+      "https://travelnevada.com/nevada-magazine/only-in-your-state-fly-geyser/",
+      "https://en.wikipedia.org/wiki/Fly_Geyser",
+      "https://www.kunr.org/energy-and-environment/2018-04-06/fly-geyser-opens-to-public-for-first-time-in-two-decades",
+      "https://www.snopes.com/fact-check/fly-geyser/",
+      "https://www.visitrenotahoe.com/articles/fly-geyser-one-of-nevadas-little-surprises",
+      "https://geology.utah.gov/map-pub/survey-notes/geosights/crystal-geyser/",
+      "https://travelnevada.com/event/fly-ranch-nature-walks/"
+    ],
+    "zdjecie": "Pexels 9857650, Michael Herren; 20861561 Robert Schrader",
+    "tryb": "AUTO"
   }
 ]
