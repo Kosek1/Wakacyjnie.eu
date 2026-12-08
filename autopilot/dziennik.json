@@ -73,5 +73,61 @@
       "https://blog.wego.com/sapporo-snow-festival/"
     ],
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-08",
+    "slug": "etias-nie-ruszy-w-2026-komisja-liczy-na-2027-oplata-20-euro",
+    "temat": "ETIAS nie ruszy w 2026: Komisja Europejska liczy na 2027, opłata 20 euro",
+    "tag": "Formalności",
+    "kategoria": "newsy",
+    "zrodla": [
+      "https://www.euronews.com/2026/11/30/planning-a-european-holiday-in-2027-these-are-the-new-travel-rules-and-taxes-to-know-about",
+      "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
+      "https://www.government.nl/topics/holidays-and-travels/etias",
+      "https://rynek-turystyczny.pl/artykul/58702/nowe-granice-europy-ees-juz-dziala-etias-nadchodzi/"
+    ],
+    "zdjecie": "Pexels 29402986, Marta Branco",
+    "tryb": "TEST-RĘCZNY"
+  },
+  {
+    "data": "2026-12-08",
+    "slug": "islandia-komary-pierwszy-raz-w-historii-wstazka-z-winem",
+    "temat": "Islandia i pierwsze komary w historii (Culiseta annulata, Kjós, październik 2025)",
+    "tag": "Natura",
+    "kategoria": "ciekawostki",
+    "forma": "scena",
+    "otwarcie": "Wyobraź sobie kraj z jeziorami",
+    "ciekawostka": "Komary złapano na wstążce nasączonej winem; wcześniej tylko jeden okaz w samolocie w 1986 roku",
+    "zrodla": [
+      "https://www.sciencenews.org/article/mosquitoes-iceland-survive-winter",
+      "https://www.opb.org/article/2025/10/23/mosquitoes-appear-in-iceland-for-the-first-time/",
+      "https://www.livescience.com/animals/mosquitos/are-there-any-countries-with-no-mosquitoes",
+      "https://www.snopes.com/fact-check/no-mosquitoes-in-iceland/",
+      "https://unric.org/en/the-last-mosquito-free-bastion-has-fallen/",
+      "https://en.wikipedia.org/wiki/M%C3%BDvatn"
+    ],
+    "zdjecie": "Pexels 32806186, Oliver Wagenblatt",
+    "tryb": "TEST-RĘCZNY"
+  },
+  {
+    "data": "2026-12-08",
+    "slug": "gasadalur-wyspy-owcze-wies-wodospad-do-oceanu-tunel",
+    "temat": "Gásadalur (Wyspy Owcze): wieś, tunel, wodospad Múlafossur i okolica Vágar",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "oś czasu",
+    "otwarcie": "Listonosz szedł górą",
+    "ciekawostka": "Nazwa 'dolina gęsi', schody w skale z 1940, jezioro Sørvágsvatn jak nad oceanem",
+    "zrodla": [
+      "https://en.wikipedia.org/wiki/G%C3%A1sadalur",
+      "https://atlasobscura.com/places/gasadalur-village-2",
+      "https://visitfaroeislands.com/en/whatson/places/place/gasadalur0",
+      "https://en.wikipedia.org/wiki/G%C3%A1sadalstunnilin",
+      "https://en.wikipedia.org/wiki/V%C3%A1gar",
+      "https://en.wikipedia.org/wiki/V%C3%A1gar_Airport",
+      "https://en.wikipedia.org/wiki/Mykines,_Faroe_Islands"
+    ],
+    "zdjecie": "Pexels 15773846 Marco Casella; 14481699 Marco Casella; 38755609 Rino Adamo; 2581847 Tomáš Malík",
+    "tryb": "TEST-RĘCZNY"
   }
 ]
