@@ -73,6 +73,12 @@
   force = true
 
 [[redirects]]
+  from = "/siam-park-teneryfa-jesien-zima-2026.html"
+  to = "/artykuly/siam-park-teneryfa-jesien-zima-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/podatek-turystyczny-barcelona-hiszpania-2026.html"
   to = "/artykuly/podatek-turystyczny-barcelona-hiszpania-2026.html"
   status = 301
