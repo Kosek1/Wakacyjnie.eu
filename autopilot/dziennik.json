@@ -383,5 +383,24 @@
     ],
     "zdjecie": "Pexels 3903948 Xavier Mestdag (główne); 8738531 Marek Piwnicki",
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-12",
+    "slug": "slonica-tuffi-wyskoczyla-z-kolejki-wiszacej-wuppertal",
+    "temat": "Słonica Tuffi skacze z kolejki wiszącej w Wuppertalu 21.07.1950; fotomontaż, grzywna, Kaiserwagen, ślady Tuffi w mieście",
+    "tag": "Trendy",
+    "kategoria": "ciekawostki",
+    "forma": "scena",
+    "otwarcie": "Wagon rusza, pod podłogą płynie rzeka Wupper, a między ławkami stoi słonica.",
+    "ciekawostka": "Tuffi wyskoczyła z jadącego wagonu do rzeki i skończyła z zadrapaniem; słynne zdjęcie skoku to fotomontaż (zdfheute.de, news.de/dpa).",
+    "zdjecie": "Pexels 20674720 Jakub Zerdzicki (główne); 20677429 Jakub Zerdzicki",
+    "zrodla": [
+      "https://www.zdfheute.de/panorama/tuffi-elefant-wuppertaler-schwebebahn-100.html",
+      "https://www.news.de/reisen-und-leben/858794692/wuppertal-erhaelt-von-zirkusfamilie-album-zum-tuffi-sturz-tourismus-news-der-dpa-aktuell-zu-kommune-verkehr-und-reise/1/",
+      "https://schwebebahn.de/en/neuigkeiten/75-years-of-the-tuffi-jump",
+      "https://www.ingenieur.de/tuffi-wie-der-sprung-des-elefanten-aus-der-schwebebahn-zur-legende-wurde-cf1dc6b5-bd90-4ef7-9967-a34d95f60531/",
+      "https://www.smithsonianmag.com/travel/when-germany-built-a-flying-train-125-years-ago-a-city-coalesced-beneath-it-it-has-moved-royalty-commuters-and-touristsand-one-elephantever-since-180989072/"
+    ],
+    "tryb": "AUTO"
   }
 ]
