@@ -41,9 +41,46 @@ const STATIC_PAGES = [
   { path: "ciekawostki.html", priority: "0.6", changefreq: "weekly" },
   { path: "poradniki.html", priority: "0.7", changefreq: "weekly" },
   { path: "poznaj-aplikacje.html", priority: "0.6", changefreq: "monthly" },
-  { path: "polityka-prywatnosci.html", priority: "0.2", changefreq: "yearly" },
-  { path: "regulamin.html", priority: "0.2", changefreq: "yearly" },
+  { path: "czytaj-offline.html", priority: "0.5", changefreq: "monthly" },
+  { path: "o-nas.html", priority: "0.4", changefreq: "yearly" },
+  { path: "kontakt.html", priority: "0.3", changefreq: "yearly" },
+  // polityka-prywatnosci.html i regulamin.html mają noindex — celowo poza sitemapą.
 ];
+
+// ---------------------------------------------------------------------------
+// Archiwum artykułów w newsy.html — zwykłe linki <a href> do wszystkich
+// artykułów, wpisywane między znaczniki ARCHIWUM:START/END. Karty newsów są
+// renderowane JavaScriptem z data/articles.json, więc bez tej listy Google
+// widzi w surowym HTML zero linków do artykułów. Operacja jest idempotentna.
+// ---------------------------------------------------------------------------
+const ARCHIVE_PAGE = path.join(ROOT, "newsy.html");
+
+function htmlEscape(s) {
+  return String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function writeArchive(articles) {
+  if (!fs.existsSync(ARCHIVE_PAGE)) return;
+  const html = fs.readFileSync(ARCHIVE_PAGE, "utf-8");
+  const re = /(<!-- ARCHIWUM:START -->)[\s\S]*?(<!-- ARCHIWUM:END -->)/;
+  if (!re.test(html)) {
+    console.warn("  ! newsy.html nie ma znaczników ARCHIWUM — pominięto archiwum.");
+    return;
+  }
+  const items = articles
+    .filter((a) => a.url && a.title)
+    .map((a) => {
+      const date = a.date ? `<time datetime="${htmlEscape(a.date)}">${htmlEscape(a.date)}</time>` : "";
+      return `        <li>${date}<a href="${htmlEscape(a.url)}">${htmlEscape(a.title)}</a></li>`;
+    })
+    .join("\n");
+  fs.writeFileSync(ARCHIVE_PAGE, html.replace(re, `$1\n${items}\n$2`), "utf-8");
+  console.log(`Wpisano ${articles.length} link(ów) do archiwum w newsy.html.`);
+}
 
 function readMeta(filePath) {
   const html = fs.readFileSync(filePath, "utf-8");
@@ -221,6 +258,7 @@ function main() {
   const guideUrls = collectGuideUrls();
   writeArticlesJson(articles);
   writeSitemap(articles, guideUrls);
+  writeArchive(articles);
   injectOgTags();
 }
 
