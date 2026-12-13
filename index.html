@@ -338,22 +338,31 @@
   @media (hover:hover) and (pointer:fine){ .stamp:hover{ opacity:1; transform: rotate(0deg) translateY(-3px); } }
   @media (max-width:639px){ .stamp{ width:76px; } [data-p-stamps]{ overflow-x:auto; padding:6px 2px 10px; margin:-6px -2px -10px; } }
 
-  /* Ciekawostki: latarka odsłaniająca zdjęcie */
-  .dc-stage{ background:#0b1017; cursor: crosshair; touch-action: pan-y; --x:50%; --y:45%; }
-  .dc-dim, .dc-lit{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; user-select:none; -webkit-user-drag:none; }
-  .dc-dim{ filter: grayscale(.9) brightness(.2) contrast(1.05); }
-  .dc-lit{
-    -webkit-mask-image: radial-gradient(circle 210px at var(--x) var(--y), #000 0%, #000 38%, rgba(0,0,0,.6) 62%, transparent 100%);
-            mask-image: radial-gradient(circle 210px at var(--x) var(--y), #000 0%, #000 38%, rgba(0,0,0,.6) 62%, transparent 100%);
+  /* Ciekawostki: jasny, ciepły panel + stosik polaroidów z podróży */
+  .dc{ background:
+      radial-gradient(90% 120% at 100% 0%, rgba(246,196,160,.45) 0%, rgba(246,196,160,0) 60%),
+      radial-gradient(70% 90% at 0% 100%, rgba(207,220,233,.55) 0%, rgba(207,220,233,0) 60%),
+      #fbf4ec; }
+  .pol-stage{ position:relative; height:440px; margin:0 8px 28px; }
+  @media (min-width:1024px){ .pol-stage{ height:520px; margin:0; } }
+  .pol{
+    position:absolute; left:50%; top:50%; width:min(300px, 72%); margin:0; padding:12px 12px 0; background:#fff; border-radius:4px;
+    box-shadow: 0 1px 2px rgba(29,39,53,.08), 0 18px 40px -16px rgba(29,39,53,.35);
+    transform: translate(-50%,-50%) rotate(var(--r)) translate(var(--dx), var(--dy)) scale(var(--sc));
+    transition: transform 520ms cubic-bezier(0.23,1,0.32,1), opacity 320ms ease, box-shadow 320ms ease;
   }
-  .dc-glow{ position:absolute; inset:0; pointer-events:none; mix-blend-mode: soft-light;
-    background: radial-gradient(circle 240px at var(--x) var(--y), rgba(255,214,170,.6), rgba(255,214,170,0) 70%); }
-  .dc-hint{ position:absolute; left:16px; bottom:14px; display:inline-flex; align-items:center; gap:7px; padding:7px 12px; border-radius:999px;
-    font-size:12px; color:rgba(255,255,255,.8); background:rgba(11,16,23,.55); border:1px solid rgba(255,255,255,.12);
-    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: opacity 400ms ease; pointer-events:none; }
-  .dc-stage.is-touched .dc-hint{ opacity:0; }
-  .dc-stage.dc-static .dc-lit{ -webkit-mask-image:none; mask-image:none; }
-  .dc-stage.dc-static .dc-glow, .dc-stage.dc-static .dc-hint{ display:none; }
+  .pol[data-pos="0"]{ --r:-3deg; --dx:0px;  --dy:0px;  --sc:1;   z-index:3; }
+  .pol[data-pos="1"]{ --r:5deg;  --dx:34px; --dy:-14px; --sc:.97; z-index:2; }
+  .pol[data-pos="2"]{ --r:-9deg; --dx:-38px; --dy:10px; --sc:.94; z-index:1; }
+  .pol.is-leaving{ --r:14deg; --dx:120%; --dy:-6%; opacity:0; z-index:4; }
+  .pol.is-entering{ opacity:0; }
+  .pol-photo{ display:block; aspect-ratio: 1 / 1; overflow:hidden; background:#e8edf3; }
+  .pol-photo img{ width:100%; height:100%; object-fit:cover; display:block; user-select:none; -webkit-user-drag:none; }
+  .pol-cap{ display:block; padding:12px 4px 16px; font:600 13.5px/1.3 'Plus Jakarta Sans',sans-serif; color:#1d2735; text-align:center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  @media (hover:hover) and (pointer:fine){
+    .dc:hover .pol[data-pos="0"]{ --r:-1.5deg; --dy:-6px; box-shadow: 0 1px 2px rgba(29,39,53,.08), 0 26px 50px -16px rgba(29,39,53,.4); }
+  }
+  @media (prefers-reduced-motion: reduce){ .pol{ transition:none; } }
 
   /* Poradniki: warstwice jak na mapie + spis z podglądem */
   .dp-contours{ position:absolute; inset:0; width:100%; height:100%; opacity:.13; pointer-events:none; }
@@ -1101,36 +1110,31 @@
   <!-- ODKRYWAJ: CIEKAWOSTKI -->
   <section id="odkryj-ciekawostki" class="py-14 sm:py-20">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <div class="reveal dc relative overflow-hidden rounded-[28px] bg-[#121821] text-white grid lg:grid-cols-[1fr_1.08fr]" data-facts>
+      <div class="reveal dc relative overflow-hidden rounded-[28px] grid lg:grid-cols-[1fr_1fr] items-center border border-[#b8673a]/[0.10]" data-facts>
         <div class="relative z-10 flex flex-col p-7 sm:p-12 lg:p-14">
-          <p class="inline-flex items-center gap-2 text-[13px] font-medium text-[#f6c4a0] mb-6">
+          <p class="inline-flex items-center gap-2 text-[13px] font-medium text-[#b8673a] mb-6">
             <i data-lucide="lightbulb" class="w-4 h-4"></i>
             Ciekawostki z podróży
           </p>
-          <p class="font-display font-semibold text-[16px] text-white/60 mb-3">Czy wiesz, że&hellip;</p>
-          <h2 data-f-title data-swap class="font-display font-extrabold text-[clamp(1.6rem,3vw,2.35rem)] leading-[1.12] tracking-[-0.02em] text-white mb-5">W 1950 roku słonica wyskoczyła z wiszącej kolejki do rzeki. Skończyła z zadrapaniem</h2>
-          <p data-f-excerpt data-swap class="text-white/70 text-[15.5px] leading-[1.65] max-w-[34rem] mb-9">W 1950 roku czteroletnia Tuffi przebiła bok wagonu Schwebebahn i skoczyła do rzeki Wupper. Skończyło się zadrapaniem, grzywną i pocztówką, która udaje zdjęcie.</p>
+          <p class="font-display font-semibold text-[16px] text-[#5d6b7e] mb-3">Czy wiesz, że&hellip;</p>
+          <h2 data-f-title data-swap class="font-display font-extrabold text-[clamp(1.6rem,3vw,2.35rem)] leading-[1.12] tracking-[-0.02em] text-[#1d2735] mb-5">W 1950 roku słonica wyskoczyła z wiszącej kolejki do rzeki. Skończyła z zadrapaniem</h2>
+          <p data-f-excerpt data-swap class="text-[#5d6b7e] text-[15.5px] leading-[1.65] max-w-[34rem] mb-9">W 1950 roku czteroletnia Tuffi przebiła bok wagonu Schwebebahn i skoczyła do rzeki Wupper. Skończyło się zadrapaniem, grzywną i pocztówką, która udaje zdjęcie.</p>
           <div class="flex flex-wrap items-center gap-3 mb-10">
-            <a data-f-link href="/artykuly/slonica-tuffi-wyskoczyla-z-kolejki-wiszacej-wuppertal.html" class="inline-flex items-center btn-sig">
+            <a data-f-link href="/artykuly/slonica-tuffi-wyskoczyla-z-kolejki-wiszacej-wuppertal.html" class="btn-sig">
               Czytaj całość
               <i data-lucide="arrow-right" class="w-4 h-4"></i>
             </a>
-            <button type="button" data-f-shuffle class="pressable inline-flex items-center gap-2 border border-white/20 hover:border-white/40 hover:bg-white/[0.06] text-white font-semibold text-[14.5px] px-5 py-3.5 rounded-full transition-colors duration-200">
+            <button type="button" data-f-shuffle class="pressable inline-flex items-center gap-2 min-h-[50px] px-5 rounded-full border border-[#1d2735]/15 hover:border-[#1d2735]/30 hover:bg-white/60 text-[#1d2735] font-semibold text-[14.5px] transition-colors duration-200">
               <i data-lucide="shuffle" class="w-4 h-4"></i>
               Losuj kolejną
             </button>
           </div>
-          <a href="/ciekawostki.html" class="group mt-auto inline-flex items-center gap-1.5 text-[14px] font-semibold text-white/75 hover:text-white transition-colors duration-200">
-            <span>Wszystkie ciekawostki (<span data-count="ciekawostki">28</span>)</span>
+          <a href="/ciekawostki.html" class="group mt-auto inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#1d2735] hover:text-[#2f3f56] transition-colors duration-200">
+            <span>Wszystkie ciekawostki (<span data-count="ciekawostki">10</span>)</span>
             <i data-lucide="chevron-right" class="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5"></i>
           </a>
         </div>
-        <div class="dc-stage relative m-2.5 sm:m-3 rounded-[22px] overflow-hidden min-h-[320px] sm:min-h-[400px]" data-swap>
-          <img class="dc-dim" src="https://images.pexels.com/photos/20674720/pexels-photo-20674720.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="" loading="lazy" decoding="async" draggable="false" />
-          <img class="dc-lit" src="https://images.pexels.com/photos/20674720/pexels-photo-20674720.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="" loading="lazy" decoding="async" draggable="false" />
-          <span class="dc-glow" aria-hidden="true"></span>
-          <span class="dc-hint" aria-hidden="true"><i data-lucide="flashlight" class="w-3.5 h-3.5"></i>Poświeć latarką, żeby odkryć zdjęcie</span>
-        </div>
+        <div class="pol-stage" data-f-stack data-swap aria-hidden="true"><figure class="pol" data-pos="2"><span class="pol-photo"><img src="https://images.pexels.com/photos/9857650/pexels-photo-9857650.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="" loading="lazy" decoding="async" draggable="false" /></span><figcaption class="pol-cap">Kolorowy gejzer w Nevadzie to nie cud natury, tylko pamiątka po wierceniu z 1964 roku</figcaption></figure><figure class="pol" data-pos="1"><span class="pol-photo"><img src="https://images.pexels.com/photos/12909463/pexels-photo-12909463.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="" loading="lazy" decoding="async" draggable="false" /></span><figcaption class="pol-cap">Poczta na Antarktydzie</figcaption></figure><figure class="pol" data-pos="0"><span class="pol-photo"><img src="https://images.pexels.com/photos/20674720/pexels-photo-20674720.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="" loading="lazy" decoding="async" draggable="false" /></span><figcaption class="pol-cap">W 1950 roku słonica wyskoczyła z wiszącej kolejki do rzeki</figcaption></figure></div>
       </div>
     </div>
   </section>
@@ -2485,54 +2489,58 @@
       return { render };
     })();
 
-    // --- Ciekawostki
+    // --- Ciekawostki: stosik polaroidów; "Losuj kolejną" odsuwa wierzchnie zdjęcie
     const F = document.querySelector('[data-facts]');
     const facts = F && (function () {
       const title = F.querySelector('[data-f-title]'), ex = F.querySelector('[data-f-excerpt]'), link = F.querySelector('[data-f-link]');
-      const stage = F.querySelector('.dc-stage'), dim = F.querySelector('.dc-dim'), lit = F.querySelector('.dc-lit');
-      let pool = [], idx = 0;
-      function show(i, instant) {
-        idx = i;
-        const a = pool[i];
-        const set = () => { title.textContent = a.title; ex.textContent = a.excerpt; link.href = href(a); const src = sized(a.image, 1200); dim.src = src; lit.src = src; };
-        if (instant) set(); else swap([title, ex, stage], set);
+      const stack = F.querySelector('[data-f-stack]');
+      let pool = [], idx = 0, busy = false;
+      const caption = (t) => String(t).split(/[:—–.]/)[0].trim();
+      function card(a, pos) {
+        const fig = document.createElement('figure'); fig.className = 'pol'; fig.dataset.pos = pos;
+        const ph = document.createElement('span'); ph.className = 'pol-photo';
+        const im = document.createElement('img'); im.src = sized(a.image, 700); im.alt = ''; im.loading = 'lazy'; im.decoding = 'async'; im.draggable = false;
+        ph.append(im);
+        const cap = document.createElement('figcaption'); cap.className = 'pol-cap'; cap.textContent = caption(a.title);
+        fig.append(ph, cap);
+        return fig;
       }
-      F.querySelector('[data-f-shuffle]').addEventListener('click', () => {
-        if (pool.length < 2) return;
-        let n; do { n = Math.floor(Math.random() * pool.length); } while (n === idx);
-        show(n, false);
-      });
-      // latarka: kursor/palec prowadzi światło; bez ruchu światło samo powoli wędruje
-      let tx = 0.5, ty = 0.45, x = tx, y = ty, lastMove = -1e9, running = false, visible = false;
-      const t0 = performance.now();
-      function aim(e) {
-        const r = stage.getBoundingClientRect();
-        tx = (e.clientX - r.left) / r.width; ty = (e.clientY - r.top) / r.height;
-        lastMove = performance.now(); stage.classList.add('is-touched');
+      function at(k) { return pool[(idx + k) % pool.length]; }
+      function paintStack() {
+        stack.textContent = '';
+        const n = Math.min(3, pool.length);
+        for (let k = n - 1; k >= 0; k--) stack.append(card(at(k), k));
       }
-      stage.addEventListener('pointermove', aim);
-      stage.addEventListener('pointerdown', aim);
-      function frame(now) {
-        if (!visible) { running = false; return; }
-        if (now - lastMove > 2600) {
-          const t = (now - t0) / 1000;
-          tx = 0.5 + 0.3 * Math.sin(t * 0.42); ty = 0.48 + 0.26 * Math.sin(t * 0.67 + 1.1);
-        }
-        x += (tx - x) * 0.1; y += (ty - y) * 0.1;
-        stage.style.setProperty('--x', (x * 100).toFixed(2) + '%');
-        stage.style.setProperty('--y', (y * 100).toFixed(2) + '%');
-        requestAnimationFrame(frame);
+      function setText() { const a = at(0); title.textContent = a.title; ex.textContent = a.excerpt; link.href = href(a); }
+      function next() {
+        if (busy || pool.length < 2) return;
+        if (reducedMotion) { idx = (idx + 1) % pool.length; setText(); paintStack(); return; }
+        busy = true;
+        const cards = Array.from(stack.querySelectorAll('.pol'));
+        const top = cards.find((c) => c.dataset.pos === '0');
+        if (top) top.classList.add('is-leaving');
+        cards.forEach((c) => { if (c !== top) c.dataset.pos = String(Number(c.dataset.pos) - 1); });
+        idx = (idx + 1) % pool.length;
+        swap([title, ex], setText);
+        setTimeout(() => {
+          if (top) top.remove();
+          if (pool.length >= 3) {
+            const nc = card(at(2), 2); nc.classList.add('is-entering');
+            stack.prepend(nc);
+            requestAnimationFrame(() => requestAnimationFrame(() => nc.classList.remove('is-entering')));
+          }
+          busy = false;
+        }, 420);
       }
-      if (reducedMotion) stage.classList.add('dc-static');
-      else if ('IntersectionObserver' in window) {
-        new IntersectionObserver((en) => {
-          visible = en[0].isIntersecting;
-          if (visible && !running) { running = true; requestAnimationFrame(frame); }
-        }).observe(stage);
+      F.querySelector('[data-f-shuffle]').addEventListener('click', next);
+      function shuffled(list) {
+        const first = list[0], rest = list.slice(1);
+        for (let k = rest.length - 1; k > 0; k--) { const r = Math.floor(Math.random() * (k + 1)); [rest[k], rest[r]] = [rest[r], rest[k]]; }
+        return [first].concat(rest);
       }
       return {
-        render(list, instant) { pool = list; show(0, instant); },
-        setPool(list) { const cur = pool[idx]; pool = list; const k = list.findIndex((a) => cur && a.slug === cur.slug); idx = k > -1 ? k : 0; },
+        render(list, instant) { pool = shuffled(list); idx = 0; if (instant) { setText(); paintStack(); } else swap([title, ex, stack], () => { setText(); paintStack(); }); },
+        setPool(list) { const cur = at(0); const k = list.findIndex((a) => cur && a.slug === cur.slug); const arr = list.slice(); if (k > 0) arr.unshift(arr.splice(k, 1)[0]); pool = shuffled(arr); idx = 0; paintStack(); },
       };
     })();
 
