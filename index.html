@@ -233,74 +233,31 @@
      promień panelu 28px, wewnętrzny 20px, obramowania 1px, liczby tabular
      ===================================================================== */
   .num-display{ font-family:'Plus Jakarta Sans', sans-serif; font-weight:800; letter-spacing:-0.04em; font-variant-numeric: tabular-nums; line-height:1; }
-  .num-unit{ font-weight:600; letter-spacing:-0.01em; color:#a39c8c; font-size:.42em; margin-left:.12em; }
+  .num-unit{ font-weight:600; letter-spacing:-0.01em; color:#8a97a8; font-size:.42em; margin-left:.12em; }
 
-  /* --- baner "Pobierz przed wyjazdem, czytaj offline" --- */
-  .offline-panel{
+  /* paleta 3 sekcji, wzięta ze zdjęcia w banerze (skrzydło nad chmurami o zachodzie):
+     łupek #1d2735 / #4a5a70, mgła #e8edf3 / #f3f6f9, brzoskwinia #f2a77a */
+  .sky-slate{ color:#1d2735; }
+
+  /* --- baner "Pobierz przed wyjazdem, czytaj offline": zdjęcie z Pexels --- */
+  .offline-photo{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:62% 50%; }
+  .offline-scrim{
+    position:absolute; inset:0;
     background:
-      radial-gradient(120% 90% at 0% 0%, rgba(232,117,46,.13) 0%, rgba(232,117,46,0) 55%),
-      #161410;
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 30px 70px -28px rgba(20,19,16,.55);
+      linear-gradient(180deg, rgba(18,24,34,.35) 0%, rgba(18,24,34,.80) 100%);
   }
-  /* okno samolotu: ścianka kabiny, okno z roletą do przeciągnięcia, zachód słońca nad chmurami */
-  .cabin{ position:relative; width:300px; height:392px; margin:0 auto; }
-  .cabin-wall{
-    position:absolute; inset:0 0 26px 0; border-radius:44px;
-    background:
-      radial-gradient(140% 70% at 50% 0%, rgba(255,255,255,.55), rgba(255,255,255,0) 60%),
-      linear-gradient(180deg,#f1ede4 0%,#e4ded0 100%);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.8), inset 0 -18px 30px -12px rgba(60,48,30,.18), 0 30px 60px -24px rgba(0,0,0,.7);
+  @media (min-width:1024px){
+    .offline-scrim{
+      background:
+        linear-gradient(90deg, rgba(18,24,34,.88) 0%, rgba(18,24,34,.70) 38%, rgba(18,24,34,.15) 66%, rgba(18,24,34,0) 80%),
+        linear-gradient(0deg, rgba(18,24,34,.35) 0%, rgba(18,24,34,0) 35%);
+    }
   }
-  .cabin-seat{ position:absolute; top:22px; right:26px; font:700 10px/1 'Plus Jakarta Sans',sans-serif; letter-spacing:.04em; color:#a39c8c; padding:5px 7px; border-radius:6px; background:rgba(20,19,16,.04); box-shadow: inset 0 1px 1px rgba(20,19,16,.08); }
-  .cabin-bezel{
-    position:absolute; left:50%; top:40px; width:204px; height:278px; margin-left:-102px; border-radius:102px;
-    background: linear-gradient(165deg,#f7f4ee 0%,#ddd6c7 100%);
-    box-shadow: inset 0 2px 3px rgba(255,255,255,.9), inset 0 -10px 22px rgba(60,48,30,.16), 0 1px 0 rgba(255,255,255,.7), 0 10px 22px -10px rgba(60,48,30,.35);
-  }
-  .cabin-glass{
-    position:absolute; inset:15px; border-radius:88px; overflow:hidden; isolation:isolate;
-    background:#1b2340; cursor:grab; touch-action:none; outline:none;
-  }
-  .cabin-glass:active{ cursor:grabbing; }
-  .cabin-glass:focus-visible{ box-shadow: 0 0 0 3px #e8752e; }
-  .cabin-glass::after{ /* głębia wnęki + odblask szyby */
-    content:''; position:absolute; inset:0; border-radius:inherit; pointer-events:none; z-index:5;
-    box-shadow: inset 0 8px 18px rgba(0,0,0,.55), inset 0 0 0 1px rgba(0,0,0,.25);
-    background: linear-gradient(125deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.10) 42%, rgba(255,255,255,0) 52%);
-  }
-  .cabin-sky{ position:absolute; inset:0; width:100%; height:100%; }
-  .cabin-clouds{ position:absolute; left:0; width:200%; pointer-events:none; animation: cabinDrift linear infinite; }
-  .cabin-clouds svg{ display:block; width:100%; height:auto; }
-  .cabin-clouds--far{ bottom:4px; animation-duration:90s; opacity:.92; }
-  .cabin-clouds--near{ bottom:-34px; animation-duration:48s; }
-  @keyframes cabinDrift{ from{ transform: translateX(0); } to{ transform: translateX(-50%); } }
-  .cabin-wing{ position:absolute; right:-4px; bottom:13%; width:150px; pointer-events:none; z-index:2; }
-  .cabin-light{ animation: cabinBlink 2.4s steps(1,end) infinite; }
-  @keyframes cabinBlink{ 0%,86%{ opacity:.25; } 88%,94%{ opacity:1; } }
-  .cabin-shade{
-    --shade: 78%;
-    position:absolute; left:0; right:0; top:0; height:100%; z-index:4;
-    transform: translateY(calc(-100% + var(--shade)));
-    transition: transform 1400ms var(--ease-out);
-    background: repeating-linear-gradient(180deg,#f4f0e7 0 10px,#e9e3d6 10px 11px);
-    box-shadow: 0 6px 12px -4px rgba(0,0,0,.45);
-  }
-  .cabin-shade.dragging{ transition:none; }
-  .cabin-shade::after{ /* krawędź rolety z uchwytem */
-    content:''; position:absolute; left:0; right:0; bottom:0; height:16px;
-    background: linear-gradient(180deg,#e2dccd,#cfc7b6);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.7);
-  }
-  .cabin-shade::before{
-    content:''; position:absolute; left:50%; bottom:5px; width:34px; height:5px; margin-left:-17px; z-index:1;
-    border-radius:3px; background:#b9b09c; box-shadow: inset 0 1px 1px rgba(0,0,0,.25);
-  }
-  .cabin-hint{ position:absolute; left:28px; top:25px; font-size:11px; font-weight:500; color:#a39c8c; letter-spacing:.01em; }
   .offline-status{
-    position:absolute; left:-18px; bottom:0; z-index:6; display:flex; align-items:center; gap:12px;
-    padding:10px 16px 10px 10px; border-radius:16px; background:rgba(28,26,22,.92);
-    border:1px solid rgba(255,255,255,.09); box-shadow: 0 18px 40px -14px rgba(0,0,0,.6);
-    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    display:flex; align-items:center; gap:12px;
+    padding:10px 16px 10px 10px; border-radius:16px; background:rgba(18,24,34,.55);
+    border:1px solid rgba(255,255,255,.14); box-shadow: 0 18px 40px -14px rgba(0,0,0,.5);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
   }
 
   /* --- statystyki "Podczas gdy Ty to czytasz" --- */
@@ -310,7 +267,7 @@
   input[type="range"].calc-range{
     --p: 50%;
     height:6px; cursor:pointer;
-    background: linear-gradient(to right, #e8752e 0 var(--p), #e2ddd0 var(--p) 100%);
+    background: linear-gradient(to right, #2f3f56 0 var(--p), #dde3ea var(--p) 100%);
   }
   input[type="range"].calc-range::-webkit-slider-thumb{
     width:22px; height:22px; background:#fff; border:0;
@@ -324,21 +281,20 @@
   .calc-seg{ --i:0; }
   .calc-seg-thumb{
     position:absolute; top:4px; bottom:4px; left:4px; width:calc((100% - 8px) / 3);
-    border-radius:13px; background:#1c1a16; box-shadow: 0 4px 12px -4px rgba(20,19,16,.4);
+    border-radius:13px; background:#1d2735; box-shadow: 0 4px 12px -4px rgba(29,39,53,.45);
     transform: translateX(calc(var(--i) * 100%));
     transition: transform 300ms var(--ease-in-out);
   }
-  .calc-seg button{ position:relative; z-index:1; color:#5c5648; transition: color 200ms ease; }
-  .calc-seg button .calc-rate{ color:#a39c8c; transition: color 200ms ease; }
+  .calc-seg button{ position:relative; z-index:1; color:#4a5a70; transition: color 200ms ease; }
+  .calc-seg button .calc-rate{ color:#8a97a8; transition: color 200ms ease; }
   .calc-seg button[aria-checked="true"]{ color:#fff; }
   .calc-seg button[aria-checked="true"] .calc-rate{ color:rgba(255,255,255,.6); }
   @media (hover: hover) and (pointer: fine){
-    .calc-seg button[aria-checked="false"]:hover{ color:#1c1a16; }
+    .calc-seg button[aria-checked="false"]:hover{ color:#1d2735; }
   }
 
   @media (prefers-reduced-motion: reduce){
     .calc-seg-thumb{ transition:none; }
-    .cabin-clouds, .cabin-light{ animation:none; }
     .stat-fill{ transform: scaleX(1); }
   }
 
@@ -914,23 +870,33 @@
   <!-- OFFLINE READING FEATURE BANNER -->
   <section id="czytaj-offline-banner" class="py-10 sm:py-14">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <div class="reveal offline-panel relative overflow-hidden rounded-[28px] text-white">
-        <div class="relative grid lg:grid-cols-[1.1fr_0.9fr] gap-12 items-center p-7 sm:p-12 lg:px-16 lg:py-14">
-          <div class="max-w-xl">
-            <p class="inline-flex items-center gap-2 text-[13px] font-medium text-accent-300 mb-5">
+      <div class="reveal relative overflow-hidden rounded-[28px] bg-[#2b3442] text-white shadow-[0_30px_70px_-28px_rgba(18,24,34,.6)]">
+        <img class="offline-photo"
+             src="https://images.pexels.com/photos/2007401/pexels-photo-2007401.jpeg?auto=compress&cs=tinysrgb&w=1280"
+             srcset="https://images.pexels.com/photos/2007401/pexels-photo-2007401.jpeg?auto=compress&cs=tinysrgb&w=800 800w,
+                     https://images.pexels.com/photos/2007401/pexels-photo-2007401.jpeg?auto=compress&cs=tinysrgb&w=1280 1280w,
+                     https://images.pexels.com/photos/2007401/pexels-photo-2007401.jpeg?auto=compress&cs=tinysrgb&w=1920 1920w"
+             sizes="(min-width: 1280px) 1216px, 100vw"
+             alt="" loading="lazy" decoding="async"
+             onerror="this.remove()" />
+        <div class="offline-scrim" aria-hidden="true"></div>
+
+        <div class="relative grid lg:grid-cols-[1.1fr_0.9fr] gap-10 items-end p-7 pt-24 sm:p-12 sm:pt-32 lg:px-16 lg:py-16 min-h-[460px]">
+          <div class="max-w-xl self-center">
+            <p class="inline-flex items-center gap-2 text-[13px] font-medium text-[#f6c4a0] mb-5">
               <i data-lucide="file-down" class="w-4 h-4"></i>
               Nowość na stronie
             </p>
-            <h2 class="font-display font-extrabold text-[clamp(1.75rem,3.4vw,2.6rem)] leading-[1.08] tracking-[-0.025em] text-ink-50 mb-5">
+            <h2 class="font-display font-extrabold text-[clamp(1.75rem,3.4vw,2.6rem)] leading-[1.08] tracking-[-0.025em] text-white mb-5">
               Pobierz przed wyjazdem,<br class="hidden sm:block" /> czytaj będąc offline
             </h2>
-            <p class="text-ink-300 text-[15.5px] leading-[1.65] max-w-[34rem] mb-8">
+            <p class="text-white/80 text-[15.5px] leading-[1.65] max-w-[34rem] mb-8">
               Checklisty pakowania, dokumentów i lotniska w gotowych plikach PDF — pobierz je jeszcze w domu i miej pod ręką w trybie samolotowym, bez zasięgu w górach czy z wyłączonym roamingiem.
             </p>
-            <ul class="grid sm:grid-cols-3 gap-x-6 gap-y-3 border-t border-white/10 pt-6 mb-9 text-[13.5px] text-ink-200">
-              <li class="flex items-center gap-2.5"><i data-lucide="wifi-off" class="w-4 h-4 text-accent-300 shrink-0"></i>Zero internetu</li>
-              <li class="flex items-center gap-2.5"><i data-lucide="file-text" class="w-4 h-4 text-accent-300 shrink-0"></i>Gotowe pliki PDF</li>
-              <li class="flex items-center gap-2.5"><i data-lucide="plane" class="w-4 h-4 text-accent-300 shrink-0"></i>Idealne na długi lot</li>
+            <ul class="grid sm:grid-cols-3 gap-x-6 gap-y-3 border-t border-white/15 pt-6 mb-9 text-[13.5px] text-white/85">
+              <li class="flex items-center gap-2.5"><i data-lucide="wifi-off" class="w-4 h-4 text-[#f6c4a0] shrink-0"></i>Zero internetu</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="file-text" class="w-4 h-4 text-[#f6c4a0] shrink-0"></i>Gotowe pliki PDF</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="plane" class="w-4 h-4 text-[#f6c4a0] shrink-0"></i>Idealne na długi lot</li>
             </ul>
             <a class='pressable inline-flex items-center gap-2 bg-accent-500 hover:bg-accent-600 text-white font-semibold text-[14.5px] px-6 py-3.5 rounded-full transition-colors duration-200' href='/czytaj-offline.html'>
               Zobacz pliki do pobrania
@@ -938,60 +904,15 @@
             </a>
           </div>
 
-          <div class="relative hidden lg:block">
-            <div class="cabin" data-cabin>
-              <div class="cabin-wall"></div>
-              <span class="cabin-seat" aria-hidden="true">14A</span>
-              <div class="cabin-bezel">
-                <div class="cabin-glass" role="slider" tabindex="0" aria-label="Roleta okna samolotu" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78" aria-valuetext="Roleta zasłania 78% okna">
-                  <svg class="cabin-sky" viewBox="0 0 174 248" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-                    <defs>
-                      <linearGradient id="cabSky" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0" stop-color="#151b36"/>
-                        <stop offset=".38" stop-color="#3b3f6e"/>
-                        <stop offset=".58" stop-color="#9b5a63"/>
-                        <stop offset=".7" stop-color="#ea8a4f"/>
-                        <stop offset=".78" stop-color="#ffc57d"/>
-                        <stop offset="1" stop-color="#f3b67c"/>
-                      </linearGradient>
-                      <radialGradient id="cabSun" cx=".32" cy=".72" r=".42">
-                        <stop offset="0" stop-color="#fff1c9" stop-opacity=".95"/>
-                        <stop offset=".25" stop-color="#ffc57d" stop-opacity=".55"/>
-                        <stop offset="1" stop-color="#ffc57d" stop-opacity="0"/>
-                      </radialGradient>
-                    </defs>
-                    <rect width="174" height="248" fill="url(#cabSky)"/>
-                    <rect width="174" height="248" fill="url(#cabSun)"/>
-                    <g fill="#fff"><circle cx="34" cy="30" r=".9" opacity=".8"/><circle cx="118" cy="22" r="1.1" opacity=".9"/><circle cx="142" cy="58" r=".7" opacity=".6"/><circle cx="70" cy="52" r=".7" opacity=".55"/><circle cx="96" cy="88" r=".6" opacity=".4"/></g>
-                  </svg>
-                  <div class="cabin-clouds cabin-clouds--far" aria-hidden="true"><svg viewBox="0 0 400 140" preserveAspectRatio="none"><g fill="#e9a77f">
-<ellipse cx="20" cy="40" rx="34" ry="14"/><ellipse cx="62" cy="34" rx="30" ry="16"/><ellipse cx="104" cy="42" rx="38" ry="13"/><ellipse cx="150" cy="36" rx="26" ry="15"/><ellipse cx="190" cy="42" rx="34" ry="12"/>
-<ellipse cx="220" cy="40" rx="34" ry="14"/><ellipse cx="262" cy="34" rx="30" ry="16"/><ellipse cx="304" cy="42" rx="38" ry="13"/><ellipse cx="350" cy="36" rx="26" ry="15"/><ellipse cx="390" cy="42" rx="34" ry="12"/>
-<rect x="0" y="44" width="400" height="96"/></g></svg></div>
-                  <div class="cabin-clouds cabin-clouds--near" aria-hidden="true"><svg viewBox="0 0 400 140" preserveAspectRatio="none"><g fill="#f6d2b1">
-<ellipse cx="20" cy="40" rx="34" ry="14"/><ellipse cx="62" cy="34" rx="30" ry="16"/><ellipse cx="104" cy="42" rx="38" ry="13"/><ellipse cx="150" cy="36" rx="26" ry="15"/><ellipse cx="190" cy="42" rx="34" ry="12"/>
-<ellipse cx="220" cy="40" rx="34" ry="14"/><ellipse cx="262" cy="34" rx="30" ry="16"/><ellipse cx="304" cy="42" rx="38" ry="13"/><ellipse cx="350" cy="36" rx="26" ry="15"/><ellipse cx="390" cy="42" rx="34" ry="12"/>
-<rect x="0" y="44" width="400" height="96"/></g></svg></div>
-                  <svg class="cabin-wing" viewBox="0 0 150 96" aria-hidden="true">
-                    <path d="M150 30 L34 64 Q28 66 30 70 L150 92 Z" fill="#26231e"/>
-                    <path d="M150 30 L34 64 Q30 65.5 30.5 67.5 L150 44 Z" fill="#7a7364" opacity=".55"/>
-                    <path d="M36 64 L27 36 Q26 32 30 34 L44 61 Z" fill="#33302a"/>
-                    <path d="M36 64 L27 36 Q26 32 30 34 L31 37 Z" fill="#a39c8c" opacity=".5"/>
-                    <circle class="cabin-light" cx="28" cy="35" r="2.6" fill="#ff4d4d"/>
-                  </svg>
-                  <div class="cabin-shade" aria-hidden="true"></div>
-                </div>
-              </div>
-              <p class="cabin-hint" aria-hidden="true">Przeciągnij roletę</p>
-              <div class="offline-status" aria-hidden="true">
-                <span class="grid place-items-center w-9 h-9 rounded-[11px] bg-accent-500 text-white">
-                  <i data-lucide="plane" class="w-4 h-4"></i>
-                </span>
-                <span class="leading-tight">
-                  <span class="block text-[12.5px] font-semibold text-white">Tryb samolotowy</span>
-                  <span class="flex items-center gap-1 text-[11.5px] text-ink-300 mt-0.5"><i data-lucide="check" class="w-3 h-3 text-teal-500"></i>Plik dostępny offline</span>
-                </span>
-              </div>
+          <div class="hidden lg:flex justify-end" aria-hidden="true">
+            <div class="offline-status">
+              <span class="grid place-items-center w-9 h-9 rounded-[11px] bg-white/15 text-white">
+                <i data-lucide="plane" class="w-4 h-4"></i>
+              </span>
+              <span class="leading-tight">
+                <span class="block text-[12.5px] font-semibold text-white">Tryb samolotowy</span>
+                <span class="flex items-center gap-1 text-[11.5px] text-white/70 mt-0.5"><i data-lucide="check" class="w-3 h-3 text-[#f6c4a0]"></i>Plik dostępny offline</span>
+              </span>
             </div>
           </div>
         </div>
@@ -1207,7 +1128,7 @@
 
 
   <!-- CIEKAWOSTKA -->
-  <section id="ciekawostka-wakacje" class="py-20 sm:py-28 bg-ink-100/50">
+  <section id="ciekawostka-wakacje" class="py-20 sm:py-28 bg-[#edf1f5]">
     <!-- XMAS: bałwan z piasku -->
     <div class="xmas-deco xmas-deco--snowman xmas-bob-slow hidden xl:block" aria-hidden="true">
       <svg viewBox="0 0 130 176">
@@ -1237,47 +1158,47 @@
     </div>
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <div class="reveal text-center max-w-2xl mx-auto mb-12">
-        <p class="text-[13px] font-medium text-accent-600 mb-3">Ciekawostka</p>
-        <h2 class="font-display font-extrabold text-[clamp(1.75rem,3.4vw,2.6rem)] leading-[1.08] text-ink-950 tracking-[-0.025em]">Podczas gdy Ty to czytasz&hellip;</h2>
-        <p class="text-[15.5px] text-ink-500 leading-[1.65] mt-4">Co roku badacze pytają Polaków o wakacyjne plany. Odpowiedzi dzielą nas na dwie grupy.</p>
+        <p class="text-[13px] font-medium text-[#4a5a70] mb-3">Ciekawostka</p>
+        <h2 class="font-display font-extrabold text-[clamp(1.75rem,3.4vw,2.6rem)] leading-[1.08] text-[#1d2735] tracking-[-0.025em]">Podczas gdy Ty to czytasz&hellip;</h2>
+        <p class="text-[15.5px] text-[#5d6b7e] leading-[1.65] mt-4">Co roku badacze pytają Polaków o wakacyjne plany. Odpowiedzi dzielą nas na dwie grupy.</p>
       </div>
 
-      <div class="reveal max-w-4xl mx-auto grid sm:grid-cols-2 bg-white rounded-[28px] border border-ink-900/[0.07] shadow-soft overflow-hidden">
+      <div class="reveal max-w-4xl mx-auto grid sm:grid-cols-2 bg-white rounded-[28px] border border-[#1d2735]/[0.07] shadow-[0_1px_2px_rgba(29,39,53,.04),0_16px_36px_-12px_rgba(29,39,53,.14)] overflow-hidden">
         <div class="p-8 sm:p-11">
-          <div class="flex items-center gap-2.5 text-[13.5px] font-medium text-ink-600 mb-7">
-            <span class="grid place-items-center w-8 h-8 rounded-full bg-accent-50 text-accent-600"><i data-lucide="plane-takeoff" class="w-4 h-4"></i></span>
+          <div class="flex items-center gap-2.5 text-[13.5px] font-medium text-[#4a5a70] mb-7">
+            <span class="grid place-items-center w-8 h-8 rounded-full bg-[#e8edf3] text-[#2f3f56]"><i data-lucide="plane-takeoff" class="w-4 h-4"></i></span>
             Wyjeżdżają na wakacje
           </div>
-          <div class="num-display text-[clamp(3.25rem,7vw,4.5rem)] text-ink-950">
+          <div class="num-display text-[clamp(3.25rem,7vw,4.5rem)] text-[#1d2735]">
             <span class="stat-count" data-target="76">0</span><span class="num-unit">%</span>
           </div>
-          <div class="mt-6 h-1.5 rounded-full bg-ink-100 overflow-hidden" role="presentation">
-            <div class="stat-fill bg-accent-500" style="width:76%"></div>
+          <div class="mt-6 h-1.5 rounded-full bg-[#e8edf3] overflow-hidden" role="presentation">
+            <div class="stat-fill bg-[#2f3f56]" style="width:76%"></div>
           </div>
-          <p class="text-[14.5px] text-ink-600 leading-relaxed mt-5">Polaków wyjedzie w tym roku na wakacje — najczęściej nad polskie morze albo w góry.</p>
+          <p class="text-[14.5px] text-[#5d6b7e] leading-relaxed mt-5">Polaków wyjedzie w tym roku na wakacje — najczęściej nad polskie morze albo w góry.</p>
         </div>
-        <div class="p-8 sm:p-11 border-t sm:border-t-0 sm:border-l border-ink-900/[0.07]">
-          <div class="flex items-center gap-2.5 text-[13.5px] font-medium text-ink-600 mb-7">
-            <span class="grid place-items-center w-8 h-8 rounded-full bg-ink-100 text-ink-700"><i data-lucide="clock" class="w-4 h-4"></i></span>
+        <div class="p-8 sm:p-11 border-t sm:border-t-0 sm:border-l border-[#1d2735]/[0.07]">
+          <div class="flex items-center gap-2.5 text-[13.5px] font-medium text-[#4a5a70] mb-7">
+            <span class="grid place-items-center w-8 h-8 rounded-full bg-[#fbeadf] text-[#b8673a]"><i data-lucide="clock" class="w-4 h-4"></i></span>
             Decydują w ostatniej chwili
           </div>
-          <div class="num-display text-[clamp(3.25rem,7vw,4.5rem)] text-ink-950">
+          <div class="num-display text-[clamp(3.25rem,7vw,4.5rem)] text-[#1d2735]">
             <span class="stat-count" data-target="17">0</span><span class="num-unit">%</span>
           </div>
-          <div class="mt-6 h-1.5 rounded-full bg-ink-100 overflow-hidden" role="presentation">
-            <div class="stat-fill bg-ink-900" style="width:17%"></div>
+          <div class="mt-6 h-1.5 rounded-full bg-[#e8edf3] overflow-hidden" role="presentation">
+            <div class="stat-fill bg-[#f2a77a]" style="width:17%"></div>
           </div>
-          <p class="text-[14.5px] text-ink-600 leading-relaxed mt-5">planuje wakacje last minute — bez wcześniejszego planu, na ostatnią chwilę.</p>
+          <p class="text-[14.5px] text-[#5d6b7e] leading-relaxed mt-5">planuje wakacje last minute — bez wcześniejszego planu, na ostatnią chwilę.</p>
         </div>
       </div>
 
       <div class="reveal text-center mt-12">
-        <p class="text-ink-900 text-[16px] font-display font-semibold tracking-[-0.01em] mb-6">Nie zostawiaj wyjazdu na ostatnią chwilę — zaplanuj go spokojnie, bez chaosu.</p>
+        <p class="text-[#1d2735] text-[16px] font-display font-semibold tracking-[-0.01em] mb-6">Nie zostawiaj wyjazdu na ostatnią chwilę — zaplanuj go spokojnie, bez chaosu.</p>
         <a class='pressable inline-flex items-center gap-2 bg-accent-500 hover:bg-accent-600 text-white font-semibold text-[14.5px] px-6 py-3.5 rounded-full transition-colors duration-200' href='/poradniki.html'>
           Przejdź do poradników, jeśli to Twój pierwszy raz
           <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </a>
-        <p class="text-[12px] leading-relaxed text-ink-400 mt-8 max-w-2xl mx-auto">Źródła: badanie „Polacy na wakacjach 2026" (Allianz Partners); raport „Wakacyjne plany Polaków 2026" (Grupa Pingwina, Triverna.pl, Małopolska Organizacja Turystyczna).</p>
+        <p class="text-[12px] leading-relaxed text-[#8a97a8] mt-8 max-w-2xl mx-auto">Źródła: badanie „Polacy na wakacjach 2026" (Allianz Partners); raport „Wakacyjne plany Polaków 2026" (Grupa Pingwina, Triverna.pl, Małopolska Organizacja Turystyczna).</p>
       </div>
     </div>
   </section>
@@ -1447,30 +1368,30 @@
       </div>
 
       <!-- CALCULATOR -->
-      <div id="kalkulator" class="reveal mt-16 max-w-4xl mx-auto bg-white border border-ink-900/[0.07] rounded-[28px] shadow-soft p-2.5 sm:p-3 grid md:grid-cols-[1.12fr_1fr] gap-2.5 sm:gap-3">
+      <div id="kalkulator" class="reveal mt-16 max-w-4xl mx-auto bg-white border border-[#1d2735]/[0.07] rounded-[28px] shadow-[0_1px_2px_rgba(29,39,53,.04),0_16px_36px_-12px_rgba(29,39,53,.14)] p-2.5 sm:p-3 grid md:grid-cols-[1.12fr_1fr] gap-2.5 sm:gap-3">
         <div class="p-5 sm:p-8">
-          <h3 class="font-display font-bold text-[20px] tracking-[-0.015em] text-ink-950">Kalkulator budżetu podróży</h3>
-          <p class="text-[14px] text-ink-500 leading-relaxed mt-1.5 mb-8">Interaktywna szacunkowa wycena — dopasuj parametry pod swój wyjazd.</p>
+          <h3 class="font-display font-bold text-[20px] tracking-[-0.015em] text-[#1d2735]">Kalkulator budżetu podróży</h3>
+          <p class="text-[14px] text-[#5d6b7e] leading-relaxed mt-1.5 mb-8">Interaktywna szacunkowa wycena — dopasuj parametry pod swój wyjazd.</p>
 
           <div class="mb-7">
             <div class="flex items-baseline justify-between mb-3">
-              <label for="calcDays" class="text-[13.5px] font-medium text-ink-700">Liczba dni</label>
-              <output id="calcDaysVal" for="calcDays" class="font-display font-bold text-[15px] text-ink-950 tabular-nums">7</output>
+              <label for="calcDays" class="text-[13.5px] font-medium text-[#2f3f56]">Liczba dni</label>
+              <output id="calcDaysVal" for="calcDays" class="font-display font-bold text-[15px] text-[#1d2735] tabular-nums">7</output>
             </div>
             <input type="range" id="calcDays" class="calc-range" min="2" max="21" value="7">
-            <div class="flex justify-between text-[11.5px] text-ink-400 mt-2 tabular-nums" aria-hidden="true"><span>2</span><span>21</span></div>
+            <div class="flex justify-between text-[11.5px] text-[#8a97a8] mt-2 tabular-nums" aria-hidden="true"><span>2</span><span>21</span></div>
           </div>
           <div class="mb-7">
             <div class="flex items-baseline justify-between mb-3">
-              <label for="calcPeople" class="text-[13.5px] font-medium text-ink-700">Liczba osób</label>
-              <output id="calcPeopleVal" for="calcPeople" class="font-display font-bold text-[15px] text-ink-950 tabular-nums">2</output>
+              <label for="calcPeople" class="text-[13.5px] font-medium text-[#2f3f56]">Liczba osób</label>
+              <output id="calcPeopleVal" for="calcPeople" class="font-display font-bold text-[15px] text-[#1d2735] tabular-nums">2</output>
             </div>
             <input type="range" id="calcPeople" class="calc-range" min="1" max="6" value="2">
-            <div class="flex justify-between text-[11.5px] text-ink-400 mt-2 tabular-nums" aria-hidden="true"><span>1</span><span>6</span></div>
+            <div class="flex justify-between text-[11.5px] text-[#8a97a8] mt-2 tabular-nums" aria-hidden="true"><span>1</span><span>6</span></div>
           </div>
           <div>
-            <span id="calcStyleLabel" class="block text-[13.5px] font-medium text-ink-700 mb-3">Styl podróży</span>
-            <div id="calcStyle" role="radiogroup" aria-labelledby="calcStyleLabel" class="calc-seg relative grid grid-cols-3 bg-ink-100/80 rounded-2xl p-1">
+            <span id="calcStyleLabel" class="block text-[13.5px] font-medium text-[#2f3f56] mb-3">Styl podróży</span>
+            <div id="calcStyle" role="radiogroup" aria-labelledby="calcStyleLabel" class="calc-seg relative grid grid-cols-3 bg-[#e8edf3] rounded-2xl p-1">
               <span class="calc-seg-thumb" aria-hidden="true"></span>
               <button type="button" role="radio" aria-checked="true" data-mult="150" data-label="budżetowo" class="pressable px-2 py-2.5 rounded-[13px] text-center">
                 <span class="block text-[12px] min-[380px]:text-[13px] font-semibold">Budżetowo</span>
@@ -1488,28 +1409,28 @@
           </div>
         </div>
 
-        <div class="rounded-[20px] bg-ink-50 border border-ink-900/[0.05] p-6 sm:p-8 flex flex-col">
-          <p class="text-[13.5px] font-medium text-ink-500">Szacunkowy koszt całkowity</p>
-          <div class="num-display text-[clamp(2.9rem,6.4vw,3.9rem)] text-ink-950 mt-3" aria-live="polite">
+        <div class="rounded-[20px] bg-[#f3f6f9] border border-[#1d2735]/[0.05] p-6 sm:p-8 flex flex-col">
+          <p class="text-[13.5px] font-medium text-[#5d6b7e]">Szacunkowy koszt całkowity</p>
+          <div class="num-display text-[clamp(2.9rem,6.4vw,3.9rem)] text-[#1d2735] mt-3" aria-live="polite">
             <span id="calcAmount">2100</span><span class="num-unit">zł</span>
           </div>
-          <p id="calcSub" class="text-[13.5px] text-ink-500 mt-3">7 dni, 2 osoby, budżetowo</p>
+          <p id="calcSub" class="text-[13.5px] text-[#5d6b7e] mt-3">7 dni, 2 osoby, budżetowo</p>
 
-          <dl class="grid grid-cols-2 gap-4 border-t border-ink-900/[0.08] mt-7 pt-6">
+          <dl class="grid grid-cols-2 gap-4 border-t border-[#1d2735]/[0.08] mt-7 pt-6">
             <div>
-              <dt class="text-[12.5px] text-ink-500">Na osobę</dt>
-              <dd class="font-display font-bold text-[17px] text-ink-950 tabular-nums mt-1"><span id="calcPerPerson">1050</span> zł</dd>
+              <dt class="text-[12.5px] text-[#5d6b7e]">Na osobę</dt>
+              <dd class="font-display font-bold text-[17px] text-[#1d2735] tabular-nums mt-1"><span id="calcPerPerson">1050</span> zł</dd>
             </div>
             <div>
-              <dt class="text-[12.5px] text-ink-500">Dziennie dla grupy</dt>
-              <dd class="font-display font-bold text-[17px] text-ink-950 tabular-nums mt-1"><span id="calcPerDay">300</span> zł</dd>
+              <dt class="text-[12.5px] text-[#5d6b7e]">Dziennie dla grupy</dt>
+              <dd class="font-display font-bold text-[17px] text-[#1d2735] tabular-nums mt-1"><span id="calcPerDay">300</span> zł</dd>
             </div>
           </dl>
-          <a href="/poznaj-aplikacje.html" class="group mt-auto pt-7 flex items-center justify-between gap-3 text-[13.5px] font-semibold text-ink-900">
+          <a href="/poznaj-aplikacje.html" class="group mt-auto pt-7 flex items-center justify-between gap-3 text-[13.5px] font-semibold text-[#1d2735]">
             <span>Wspólny budżet grupy prowadzisz w aplikacji</span>
-            <i data-lucide="arrow-right" class="w-4 h-4 text-accent-600 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"></i>
+            <i data-lucide="arrow-right" class="w-4 h-4 text-[#2f3f56] shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"></i>
           </a>
-          <p class="text-[12px] leading-relaxed text-ink-400 mt-3">Wycena orientacyjna, liczona ze średniej stawki dziennej na osobę dla wybranego stylu podróży.</p>
+          <p class="text-[12px] leading-relaxed text-[#8a97a8] mt-3">Wycena orientacyjna, liczona ze średniej stawki dziennej na osobę dla wybranego stylu podróży.</p>
         </div>
       </div>
     </div>
@@ -2512,46 +2433,6 @@
     tabs.forEach((tab) => tab.addEventListener('click', () => { show(Number(tab.dataset.index)); restart(); }));
     show(0);
     restart();
-  })();
-
-  // okno samolotu w banerze offline: roleta podnosi się raz przy wejściu w widok, potem można ją przeciągać
-  (function () {
-    const cabin = document.querySelector('[data-cabin]');
-    if (!cabin) return;
-    const glass = cabin.querySelector('.cabin-glass');
-    const shade = cabin.querySelector('.cabin-shade');
-    const MIN = 10, MAX = 92;
-    let value = 78;
-    function set(v) {
-      value = Math.max(MIN, Math.min(MAX, v));
-      shade.style.setProperty('--shade', value + '%');
-      glass.setAttribute('aria-valuenow', Math.round(value));
-      glass.setAttribute('aria-valuetext', `Roleta zasłania ${Math.round(value)}% okna`);
-    }
-    function fromPointer(e) {
-      const r = glass.getBoundingClientRect();
-      set(((e.clientY - r.top) / r.height) * 100);
-    }
-    glass.addEventListener('pointerdown', (e) => {
-      glass.setPointerCapture(e.pointerId);
-      shade.classList.add('dragging');
-      fromPointer(e);
-    });
-    glass.addEventListener('pointermove', (e) => { if (glass.hasPointerCapture(e.pointerId)) fromPointer(e); });
-    const end = (e) => { if (glass.hasPointerCapture(e.pointerId)) glass.releasePointerCapture(e.pointerId); shade.classList.remove('dragging'); };
-    glass.addEventListener('pointerup', end);
-    glass.addEventListener('pointercancel', end);
-    glass.addEventListener('keydown', (e) => {
-      const step = { ArrowUp: -8, ArrowDown: 8, PageUp: -25, PageDown: 25 }[e.key];
-      if (e.key === 'Home') { e.preventDefault(); set(MIN); return; }
-      if (e.key === 'End') { e.preventDefault(); set(MAX); return; }
-      if (step) { e.preventDefault(); set(value + step); }
-    });
-    if (reducedMotion || !('IntersectionObserver' in window)) { set(34); return; }
-    const io = new IntersectionObserver((entries) => {
-      if (entries.some(en => en.isIntersecting)) { io.disconnect(); setTimeout(() => set(34), 350); }
-    }, { threshold: 0.5 });
-    io.observe(cabin);
   })();
 
   // interactive budget calculator
