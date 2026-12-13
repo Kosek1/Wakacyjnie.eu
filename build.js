@@ -41,8 +41,11 @@ const STATIC_PAGES = [
   { path: "ciekawostki.html", priority: "0.6", changefreq: "weekly" },
   { path: "poradniki.html", priority: "0.7", changefreq: "weekly" },
   { path: "poznaj-aplikacje.html", priority: "0.6", changefreq: "monthly" },
-  { path: "polityka-prywatnosci.html", priority: "0.2", changefreq: "yearly" },
-  { path: "regulamin.html", priority: "0.2", changefreq: "yearly" },
+  { path: "czytaj-offline.html", priority: "0.5", changefreq: "monthly" },
+  { path: "o-nas.html", priority: "0.4", changefreq: "monthly" },
+  { path: "kontakt.html", priority: "0.3", changefreq: "yearly" },
+  // polityka-prywatnosci.html i regulamin.html mają <meta name="robots" content="noindex">,
+  // więc celowo nie ma ich w mapie strony (Google zgłasza taką sprzeczność jako błąd).
 ];
 
 function readMeta(filePath) {
@@ -216,12 +219,85 @@ function injectOgTags() {
   console.log(`Dopisano tagi Open Graph do ${added} artykuł(ów).`);
 }
 
+
+// ---------------------------------------------------------------------------
+// Prerender kart artykułów (SEO).
+// Listy na stronie głównej i w zakładkach Newsy/Miejsca/Ciekawostki/Poradniki
+// są rysowane w przeglądarce z data/articles.json. Google czyta najpierw
+// surowy HTML, w którym nie było ani jednego linku do artykułu — dlatego
+// artykuły nie trafiały do indeksu. Tu wpisujemy te same karty prosto do
+// HTML-a (w kopii wdrażanej przez Netlify, jak przy tagach OG). Skrypt na
+// stronie i tak podmienia zawartość siatki, więc odwiedzający widzi to samo.
+// Lokalny test: PRERENDER=1 node build.js (potem cofnij zmiany w plikach .html).
+// ---------------------------------------------------------------------------
+const TAG_COLORS = {
+  Kierunki: "#3454c7", "Bezpieczeństwo": "#a02f2f", Loty: "#345a44",
+  "Formalności": "#6d3fc9", Pogoda: "#c85f1e", Trendy: "#33455e",
+  Natura: "#2f7d4f", Aplikacja: "#0f766e",
+};
+const TAG_TO_CATEGORY = {
+  Kierunki: "miejsca", Aplikacja: "newsy", "Bezpieczeństwo": "newsy",
+  Loty: "newsy", "Formalności": "poradniki", Pogoda: "ciekawostki",
+  Trendy: "ciekawostki", Natura: "ciekawostki",
+};
+const categoryOf = (a) => a.category || TAG_TO_CATEGORY[a.tag] || "newsy";
+const textEscape = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+function cardHtml(a, i, mobileLimit) {
+  const color = a.tagColor || TAG_COLORS[a.tag] || "#e8752e";
+  const gradient = a.gradient || "linear-gradient(160deg,#8c9db3,#d8d2c4 60%,#f3f1ec)";
+  const featured = i === 0;
+  const desktopOnly = mobileLimit && i >= mobileLimit ? "hidden lg:block" : "";
+  return `
+          <article class="group bg-white border border-ink-900/[0.07] rounded-3xl overflow-hidden hover:shadow-soft hover:-translate-y-1 transition-all duration-300 ease-out ${featured ? "sm:col-span-2 lg:col-span-2" : ""} ${desktopOnly}">
+            <a href="${attrEscape(a.url)}" class="${featured ? "grid sm:grid-cols-2 h-full" : "block"}">
+              <div class="relative ${featured ? "aspect-[16/10] sm:aspect-auto sm:h-full sm:min-h-[220px]" : "aspect-[16/10]"} overflow-hidden" style="background-image:${attrEscape(gradient)};background-size:cover;">
+                ${featured ? `<span class="absolute top-3.5 left-3.5 z-10 bg-white/95 text-ink-900 text-[10.5px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full shadow-softer">Najnowsze</span>` : ""}
+                ${a.image ? `<img src="${attrEscape(a.image)}" alt="" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out">` : ""}
+              </div>
+              <div class="${featured ? "p-6 sm:p-7 flex flex-col justify-center" : "p-5"}">
+                <span class="inline-flex w-fit items-center text-[11px] font-bold uppercase tracking-wide mb-2.5 px-2.5 py-1 rounded-full" style="color:${color};background-color:${color}17;">${textEscape(a.tag)}</span>
+                <h3 class="font-display font-bold ${featured ? "text-[19px] sm:text-[21px]" : "text-[15.5px]"} leading-snug text-ink-950 mb-2">${textEscape(a.title)}</h3>
+                <p class="${featured ? "text-[14.5px]" : "text-[13px]"} text-ink-500 leading-relaxed mb-3">${textEscape(a.excerpt)}</p>
+                <div class="text-[11px] text-ink-400 uppercase tracking-wide">${textEscape(a.readTime)} · ${textEscape(a.dateLabel)}</div>
+              </div>
+            </a>
+          </article>`;
+}
+
+function fillGrid(file, gridId, cards) {
+  const filePath = path.join(ROOT, file);
+  if (!fs.existsSync(filePath)) return false;
+  let html = fs.readFileSync(filePath, "utf-8");
+  const re = new RegExp(`(<div id="${gridId}"[^>]*>)([\\s\\S]*?)(</div>)`);
+  const m = html.match(re);
+  if (!m || /<article/.test(m[2])) return false; // brak siatki albo już wypełniona
+  html = html.replace(re, `$1<!-- karty wpisane przez build.js (SEO) -->${cards}\n      $3`);
+  fs.writeFileSync(filePath, html, "utf-8");
+  return true;
+}
+
+function prerenderLists(articles) {
+  const enabled = process.env.NETLIFY === "true" || process.env.PRERENDER === "1";
+  if (!enabled) return;
+  const sorted = [...articles].sort((a, b) => new Date(b.date) - new Date(a.date));
+  let done = 0;
+  for (const cat of ["newsy", "miejsca", "ciekawostki", "poradniki"]) {
+    const list = sorted.filter((a) => categoryOf(a) === cat);
+    if (list.length && fillGrid(`${cat}.html`, "catGrid", list.map((a, i) => cardHtml(a, i)).join(""))) done++;
+  }
+  const home = sorted.filter((a) => categoryOf(a) === "newsy").slice(0, 5);
+  if (home.length && fillGrid("index.html", "newsGrid", home.map((a, i) => cardHtml(a, i, 3)).join(""))) done++;
+  console.log(`Wpisano karty artykułów do HTML-a na ${done} stronach (SEO).`);
+}
+
 function main() {
   const articles = collectArticles();
   const guideUrls = collectGuideUrls();
   writeArticlesJson(articles);
   writeSitemap(articles, guideUrls);
   injectOgTags();
+  prerenderLists(articles);
 }
 
 main();

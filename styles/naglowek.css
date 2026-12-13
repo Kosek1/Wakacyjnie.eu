@@ -1,0 +1,29 @@
+/* Wspólny nagłówek strony (ten sam co na stronie głównej) — podpięty na wszystkich podstronach i artykułach. */
+.app-nav-icons{ transform-origin: bottom left; }
+.app-nav-phone, .app-nav-palm{
+  transition: transform 200ms var(--ease-out, cubic-bezier(0.23,1,0.32,1)), box-shadow 200ms var(--ease-out, cubic-bezier(0.23,1,0.32,1));
+}
+@media (hover: hover) and (pointer: fine){
+  .app-nav-link:hover .app-nav-phone{ transform: translateY(-3px) rotate(-8deg); box-shadow: 0 3px 8px rgba(232,117,46,0.22); }
+  .app-nav-link:hover .app-nav-palm{ transform: translateY(-4px) rotate(10deg); }
+  .app-nav-link:active .app-nav-phone{ transform: translateY(-1px) rotate(-4deg) scale(0.95); }
+  .app-nav-link:active .app-nav-palm{ transform: translateY(-2px) rotate(6deg) scale(0.95); }
+}
+
+/* girlanda lampek pod nagłówkiem (sezonowa — usuń blok .xmas-garland z nagłówków po świętach) */
+.xmas-garland{ position:absolute; left:0; right:0; top:100%; height:26px; overflow:hidden; pointer-events:none; display:flex; justify-content:center; white-space:nowrap; }
+.xmas-garland span{ position:relative; flex:0 0 46px; height:26px; }
+.xmas-garland span::before{ content:''; position:absolute; left:-1px; right:-1px; top:-12px; height:18px; border-bottom:1.5px solid rgba(47,72,52,.75); border-radius:0 0 50% 50%; }
+.xmas-garland span::after{
+  content:''; position:absolute; left:calc(50% - 4px); top:8px; width:8px; height:12px;
+  border-radius:50% 50% 50% 50% / 60% 60% 42% 42%;
+  background:var(--bulb); box-shadow:0 0 8px 2px var(--glow);
+  animation: xmasBulb 2.4s ease-in-out infinite; animation-delay: var(--d, 0s);
+}
+.xmas-garland span:nth-child(5n+1){ --bulb:#e23b45; --glow:rgba(226,59,69,.55); --d:0s; }
+.xmas-garland span:nth-child(5n+2){ --bulb:#f3c34e; --glow:rgba(243,195,78,.6);  --d:.5s; }
+.xmas-garland span:nth-child(5n+3){ --bulb:#3fbfb6; --glow:rgba(63,191,182,.55); --d:1s; }
+.xmas-garland span:nth-child(5n+4){ --bulb:#ff8a3d; --glow:rgba(255,138,61,.55); --d:1.5s; }
+.xmas-garland span:nth-child(5n+5){ --bulb:#3d9a5c; --glow:rgba(61,154,92,.55);  --d:2s; }
+@keyframes xmasBulb{ 0%,100%{ opacity:1; filter:brightness(1.05); } 50%{ opacity:.45; filter:brightness(.8); box-shadow:none; } }
+@media (prefers-reduced-motion: reduce){ .xmas-garland span::after{ animation:none; } }

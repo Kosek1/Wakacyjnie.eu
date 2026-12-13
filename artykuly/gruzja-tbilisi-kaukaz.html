@@ -226,22 +226,25 @@
   .winter-cta{ transition: transform 280ms var(--ease-out); }
   .winter-card:hover .winter-cta{ transform: translateX(3px); }
 </style>
+  <link rel="stylesheet" href="/styles/naglowek.css" />
 </head>
 <body class="text-ink-900 antialiased bg-[#faf8f3]">
 <script type="application/json" id="article-meta">{"slug": "gruzja-tbilisi-kaukaz", "title": "Tbilisi — gruzińskie wino, siarkowe łaźnie i widoki na Kaukaz", "excerpt": "Gruzja bywa nazywana kolebką wina — a Tbilisi to miasto, gdzie starożytna tradycja winiarska spotyka się z bujnym, alternatywnym życiem nocnym.", "tag": "Kierunki", "tagColor": "#3454c7", "category": "miejsca", "image": "https://images.pexels.com/photos/9223235/pexels-photo-9223235.jpeg?auto=compress&cs=tinysrgb&w=700", "gradient": "linear-gradient(160deg,#3a5c2e,#a08c4a 55%,#e8dcc0)", "date": "2026-09-03", "dateLabel": "3 września 2026", "readTime": "5 min", "url": "artykuly/gruzja-tbilisi-kaukaz.html"}</script>
 <header id="site-header" class="sticky top-0 z-50 bg-[#faf8f3]/80 backdrop-blur-md border-b border-ink-900/[0.06]">
   <div class="max-w-7xl mx-auto px-5 sm:px-8">
     <nav class="flex items-center justify-between h-16 sm:h-[72px]">
-      <a href="../index.html" class="flex items-center gap-2.5 shrink-0">
-        <img src="../logo.svg" alt="OgarnijWakacje.pl" class="h-12 sm:h-14 w-auto" />
+      <a href="/" class="flex items-center gap-2.5 shrink-0">
+        <img src="logo.svg" alt="OgarnijWakacje.pl" class="h-12 sm:h-14 w-auto" />
       </a>
 
       <div class="hidden md:flex items-center gap-8 text-[13.5px] font-medium text-ink-600">
-        <a href="../newsy.html" class="hover:text-ink-900 transition-colors duration-160">Newsy</a>
-        <a href="../miejsca.html" class="hover:text-ink-900 transition-colors duration-160">Miejsca</a>
-        <a href="../ciekawostki.html" class="hover:text-ink-900 transition-colors duration-160">Ciekawostki</a>
-        <a href="../poradniki.html" class="hover:text-ink-900 transition-colors duration-160">Poradniki</a>
-        <a href="../poznaj-aplikacje.html" class="app-nav-link group relative inline-flex items-center gap-2 hover:text-ink-900 transition-colors duration-160">
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/newsy.html'>Newsy</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/miejsca.html'>Miejsca</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/ciekawostki.html'>Ciekawostki</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/poradniki.html'>Poradniki</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/o-nas.html'>O nas</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/kontakt.html'>Kontakt</a>
+        <a class='app-nav-link group relative inline-flex items-center gap-2 hover:text-ink-900 transition-colors duration-160' href='/poznaj-aplikacje.html'>
           Poznaj aplikację
           <span class="app-nav-icons relative inline-flex items-center w-[30px] h-[20px] shrink-0" aria-hidden="true">
             <span class="app-nav-phone absolute left-0 top-0 grid place-items-center w-[18px] h-[18px] rounded-[6px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15">
@@ -255,7 +258,7 @@
       </div>
 
       <div class="flex items-center gap-2">
-        <a href="../index.html#pobierz" class="pressable hidden sm:inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white text-[13.5px] font-semibold px-4 py-2.5 rounded-full shadow-softer transition-colors duration-160">
+        <a href="/#pobierz" class="pressable hidden sm:inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white text-[13.5px] font-semibold px-4 py-2.5 rounded-full shadow-softer transition-colors duration-160">
           Zapisz się do beta
           <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
         </a>
@@ -268,11 +271,13 @@
 
   <div id="mobileMenu" class="md:hidden absolute inset-x-0 top-full bg-[#faf8f3]/95 backdrop-blur-md border-b border-ink-900/[0.06] shadow-soft">
     <div class="max-w-7xl mx-auto px-5 py-5 flex flex-col gap-1 text-[15px] font-medium">
-      <a href="../newsy.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Newsy</a>
-      <a href="../miejsca.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Miejsca</a>
-      <a href="../ciekawostki.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Ciekawostki</a>
-      <a href="../poradniki.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5">Poradniki</a>
-      <a href="../poznaj-aplikacje.html" class="px-3 py-2.5 rounded-lg hover:bg-ink-900/5 flex items-center gap-2">
+      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/newsy.html'>Newsy</a>
+      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/miejsca.html'>Miejsca</a>
+      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/ciekawostki.html'>Ciekawostki</a>
+      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/poradniki.html'>Poradniki</a>
+      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/o-nas.html'>O nas</a>
+      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/kontakt.html'>Kontakt</a>
+      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5 flex items-center gap-2' href='/poznaj-aplikacje.html'>
         Poznaj aplikację
         <span class="relative inline-flex items-center w-[26px] h-[18px] shrink-0" aria-hidden="true">
           <span class="absolute left-0 top-0 grid place-items-center w-4 h-4 rounded-[5px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15">
@@ -283,9 +288,10 @@
           </span>
         </span>
       </a>
-      <a href="../index.html#pobierz" class="mt-2 text-center bg-ink-900 text-white px-3 py-3 rounded-full font-semibold">Zapisz się do beta</a>
+      <a href="/#pobierz" class="mt-2 text-center bg-ink-900 text-white px-3 py-3 rounded-full font-semibold">Zapisz się do beta</a>
     </div>
   </div>
+  <div class="xmas-garland" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
 </header>
 
 <main>
