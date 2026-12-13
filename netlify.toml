@@ -82,6 +82,12 @@
 # w ustawieniach Netlify, ta reguła jest nieużywana; zostawiona jako
 # siatka bezpieczeństwa, gdyby wakacyjnie.netlify.app nadal trafiał na ten sam projekt.
 [[redirects]]
+  from = "/siam-park-teneryfa-jesien-zima-2026.html"
+  to = "/artykuly/siam-park-teneryfa-jesien-zima-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "https://wakacyjnie.netlify.app/*"
   to = "https://ogarnijwakacje.pl/:splat"
   status = 301
