@@ -242,26 +242,62 @@
       #161410;
     box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 30px 70px -28px rgba(20,19,16,.55);
   }
-  .offline-stack{ position:relative; width:300px; height:392px; margin:0 auto; }
-  .offline-sheet{
-    position:absolute; left:30px; top:10px; width:240px; height:340px; border-radius:10px;
-    transition: transform 520ms var(--ease-out);
+  /* okno samolotu: ścianka kabiny, okno z roletą do przeciągnięcia, zachód słońca nad chmurami */
+  .cabin{ position:relative; width:300px; height:392px; margin:0 auto; }
+  .cabin-wall{
+    position:absolute; inset:0 0 26px 0; border-radius:44px;
+    background:
+      radial-gradient(140% 70% at 50% 0%, rgba(255,255,255,.55), rgba(255,255,255,0) 60%),
+      linear-gradient(180deg,#f1ede4 0%,#e4ded0 100%);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.8), inset 0 -18px 30px -12px rgba(60,48,30,.18), 0 30px 60px -24px rgba(0,0,0,.7);
   }
-  .offline-sheet--3{ background:#cfc8b8; transform: rotate(-7deg) translate(-26px, 10px); }
-  .offline-sheet--2{ background:#e2ddd0; transform: rotate(4deg) translate(22px, 4px); }
-  .offline-sheet--1{
-    background:#faf8f3; padding:22px 22px 18px; display:flex; flex-direction:column;
-    box-shadow: 0 1px 0 rgba(255,255,255,.6) inset, 0 24px 50px -18px rgba(0,0,0,.55);
+  .cabin-seat{ position:absolute; top:22px; right:26px; font:700 10px/1 'Plus Jakarta Sans',sans-serif; letter-spacing:.04em; color:#a39c8c; padding:5px 7px; border-radius:6px; background:rgba(20,19,16,.04); box-shadow: inset 0 1px 1px rgba(20,19,16,.08); }
+  .cabin-bezel{
+    position:absolute; left:50%; top:40px; width:204px; height:278px; margin-left:-102px; border-radius:102px;
+    background: linear-gradient(165deg,#f7f4ee 0%,#ddd6c7 100%);
+    box-shadow: inset 0 2px 3px rgba(255,255,255,.9), inset 0 -10px 22px rgba(60,48,30,.16), 0 1px 0 rgba(255,255,255,.7), 0 10px 22px -10px rgba(60,48,30,.35);
   }
-  @media (hover: hover) and (pointer: fine){
-    .offline-panel:hover .offline-sheet--3{ transform: rotate(-10deg) translate(-40px, 14px); }
-    .offline-panel:hover .offline-sheet--2{ transform: rotate(6.5deg) translate(34px, 6px); }
-    .offline-panel:hover .offline-sheet--1{ transform: translateY(-4px); }
+  .cabin-glass{
+    position:absolute; inset:15px; border-radius:88px; overflow:hidden; isolation:isolate;
+    background:#1b2340; cursor:grab; touch-action:none; outline:none;
   }
-  .offline-lines{ -webkit-mask-image: linear-gradient(180deg,#000 40%,transparent); mask-image: linear-gradient(180deg,#000 40%,transparent); }
-  .offline-lines span{ display:block; height:5px; border-radius:3px; background:#e2ddd0; margin-top:7px; }
+  .cabin-glass:active{ cursor:grabbing; }
+  .cabin-glass:focus-visible{ box-shadow: 0 0 0 3px #e8752e; }
+  .cabin-glass::after{ /* głębia wnęki + odblask szyby */
+    content:''; position:absolute; inset:0; border-radius:inherit; pointer-events:none; z-index:5;
+    box-shadow: inset 0 8px 18px rgba(0,0,0,.55), inset 0 0 0 1px rgba(0,0,0,.25);
+    background: linear-gradient(125deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.10) 42%, rgba(255,255,255,0) 52%);
+  }
+  .cabin-sky{ position:absolute; inset:0; width:100%; height:100%; }
+  .cabin-clouds{ position:absolute; left:0; width:200%; pointer-events:none; animation: cabinDrift linear infinite; }
+  .cabin-clouds svg{ display:block; width:100%; height:auto; }
+  .cabin-clouds--far{ bottom:4px; animation-duration:90s; opacity:.92; }
+  .cabin-clouds--near{ bottom:-34px; animation-duration:48s; }
+  @keyframes cabinDrift{ from{ transform: translateX(0); } to{ transform: translateX(-50%); } }
+  .cabin-wing{ position:absolute; right:-4px; bottom:13%; width:150px; pointer-events:none; z-index:2; }
+  .cabin-light{ animation: cabinBlink 2.4s steps(1,end) infinite; }
+  @keyframes cabinBlink{ 0%,86%{ opacity:.25; } 88%,94%{ opacity:1; } }
+  .cabin-shade{
+    --shade: 78%;
+    position:absolute; left:0; right:0; top:0; height:100%; z-index:4;
+    transform: translateY(calc(-100% + var(--shade)));
+    transition: transform 1400ms var(--ease-out);
+    background: repeating-linear-gradient(180deg,#f4f0e7 0 10px,#e9e3d6 10px 11px);
+    box-shadow: 0 6px 12px -4px rgba(0,0,0,.45);
+  }
+  .cabin-shade.dragging{ transition:none; }
+  .cabin-shade::after{ /* krawędź rolety z uchwytem */
+    content:''; position:absolute; left:0; right:0; bottom:0; height:16px;
+    background: linear-gradient(180deg,#e2dccd,#cfc7b6);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.7);
+  }
+  .cabin-shade::before{
+    content:''; position:absolute; left:50%; bottom:5px; width:34px; height:5px; margin-left:-17px; z-index:1;
+    border-radius:3px; background:#b9b09c; box-shadow: inset 0 1px 1px rgba(0,0,0,.25);
+  }
+  .cabin-hint{ position:absolute; left:28px; top:25px; font-size:11px; font-weight:500; color:#a39c8c; letter-spacing:.01em; }
   .offline-status{
-    position:absolute; left:-6px; bottom:0; display:flex; align-items:center; gap:12px;
+    position:absolute; left:-18px; bottom:0; z-index:6; display:flex; align-items:center; gap:12px;
     padding:10px 16px 10px 10px; border-radius:16px; background:rgba(28,26,22,.92);
     border:1px solid rgba(255,255,255,.09); box-shadow: 0 18px 40px -14px rgba(0,0,0,.6);
     backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
@@ -301,7 +337,8 @@
   }
 
   @media (prefers-reduced-motion: reduce){
-    .offline-sheet, .calc-seg-thumb{ transition:none; }
+    .calc-seg-thumb{ transition:none; }
+    .cabin-clouds, .cabin-light{ animation:none; }
     .stat-fill{ transform: scaleX(1); }
   }
 
@@ -901,31 +938,52 @@
             </a>
           </div>
 
-          <div class="relative hidden lg:block" aria-hidden="true">
-            <div class="offline-stack">
-              <div class="offline-sheet offline-sheet--3"></div>
-              <div class="offline-sheet offline-sheet--2"></div>
-              <div class="offline-sheet offline-sheet--1">
-                <div class="flex items-center justify-between text-[10px] font-medium text-ink-400">
-                  <span>OgarnijWakacje.pl</span>
-                  <span class="px-1.5 py-0.5 rounded bg-accent-500/10 text-accent-600 font-semibold">PDF</span>
-                </div>
-                <div class="mt-7 flex items-center justify-between text-[10.5px] text-ink-500">
-                  <span class="font-semibold text-accent-600">Ciekawostki</span>
-                  <span>15 min czytania</span>
-                </div>
-                <p class="font-display font-extrabold text-[18px] leading-[1.18] tracking-[-0.015em] text-ink-950 mt-2.5">Spać w celi, na dnie oceanu albo w Boeingu</p>
-                <span class="block w-7 h-[2px] bg-accent-500 rounded mt-3.5"></span>
-                <p class="text-[9.5px] leading-[1.55] text-ink-600 mt-3.5">Od lodowego apartamentu w Szwecji po prawdziwą celę w Holandii i kabinę Boeinga 727 w Kostaryce — osiem hoteli, w których można się realnie zameldować.</p>
-                <div class="offline-lines mt-1.5">
-                  <span style="width:100%"></span><span style="width:94%"></span><span style="width:98%"></span><span style="width:71%"></span>
-                </div>
-                <div class="mt-auto flex items-center justify-between text-[9.5px] text-ink-400 tabular-nums">
-                  <span>Strona 1 z 5</span>
-                  <span>96 KB</span>
+          <div class="relative hidden lg:block">
+            <div class="cabin" data-cabin>
+              <div class="cabin-wall"></div>
+              <span class="cabin-seat" aria-hidden="true">14A</span>
+              <div class="cabin-bezel">
+                <div class="cabin-glass" role="slider" tabindex="0" aria-label="Roleta okna samolotu" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78" aria-valuetext="Roleta zasłania 78% okna">
+                  <svg class="cabin-sky" viewBox="0 0 174 248" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="cabSky" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#151b36"/>
+                        <stop offset=".38" stop-color="#3b3f6e"/>
+                        <stop offset=".58" stop-color="#9b5a63"/>
+                        <stop offset=".7" stop-color="#ea8a4f"/>
+                        <stop offset=".78" stop-color="#ffc57d"/>
+                        <stop offset="1" stop-color="#f3b67c"/>
+                      </linearGradient>
+                      <radialGradient id="cabSun" cx=".32" cy=".72" r=".42">
+                        <stop offset="0" stop-color="#fff1c9" stop-opacity=".95"/>
+                        <stop offset=".25" stop-color="#ffc57d" stop-opacity=".55"/>
+                        <stop offset="1" stop-color="#ffc57d" stop-opacity="0"/>
+                      </radialGradient>
+                    </defs>
+                    <rect width="174" height="248" fill="url(#cabSky)"/>
+                    <rect width="174" height="248" fill="url(#cabSun)"/>
+                    <g fill="#fff"><circle cx="34" cy="30" r=".9" opacity=".8"/><circle cx="118" cy="22" r="1.1" opacity=".9"/><circle cx="142" cy="58" r=".7" opacity=".6"/><circle cx="70" cy="52" r=".7" opacity=".55"/><circle cx="96" cy="88" r=".6" opacity=".4"/></g>
+                  </svg>
+                  <div class="cabin-clouds cabin-clouds--far" aria-hidden="true"><svg viewBox="0 0 400 140" preserveAspectRatio="none"><g fill="#e9a77f">
+<ellipse cx="20" cy="40" rx="34" ry="14"/><ellipse cx="62" cy="34" rx="30" ry="16"/><ellipse cx="104" cy="42" rx="38" ry="13"/><ellipse cx="150" cy="36" rx="26" ry="15"/><ellipse cx="190" cy="42" rx="34" ry="12"/>
+<ellipse cx="220" cy="40" rx="34" ry="14"/><ellipse cx="262" cy="34" rx="30" ry="16"/><ellipse cx="304" cy="42" rx="38" ry="13"/><ellipse cx="350" cy="36" rx="26" ry="15"/><ellipse cx="390" cy="42" rx="34" ry="12"/>
+<rect x="0" y="44" width="400" height="96"/></g></svg></div>
+                  <div class="cabin-clouds cabin-clouds--near" aria-hidden="true"><svg viewBox="0 0 400 140" preserveAspectRatio="none"><g fill="#f6d2b1">
+<ellipse cx="20" cy="40" rx="34" ry="14"/><ellipse cx="62" cy="34" rx="30" ry="16"/><ellipse cx="104" cy="42" rx="38" ry="13"/><ellipse cx="150" cy="36" rx="26" ry="15"/><ellipse cx="190" cy="42" rx="34" ry="12"/>
+<ellipse cx="220" cy="40" rx="34" ry="14"/><ellipse cx="262" cy="34" rx="30" ry="16"/><ellipse cx="304" cy="42" rx="38" ry="13"/><ellipse cx="350" cy="36" rx="26" ry="15"/><ellipse cx="390" cy="42" rx="34" ry="12"/>
+<rect x="0" y="44" width="400" height="96"/></g></svg></div>
+                  <svg class="cabin-wing" viewBox="0 0 150 96" aria-hidden="true">
+                    <path d="M150 30 L34 64 Q28 66 30 70 L150 92 Z" fill="#26231e"/>
+                    <path d="M150 30 L34 64 Q30 65.5 30.5 67.5 L150 44 Z" fill="#7a7364" opacity=".55"/>
+                    <path d="M36 64 L27 36 Q26 32 30 34 L44 61 Z" fill="#33302a"/>
+                    <path d="M36 64 L27 36 Q26 32 30 34 L31 37 Z" fill="#a39c8c" opacity=".5"/>
+                    <circle class="cabin-light" cx="28" cy="35" r="2.6" fill="#ff4d4d"/>
+                  </svg>
+                  <div class="cabin-shade" aria-hidden="true"></div>
                 </div>
               </div>
-              <div class="offline-status">
+              <p class="cabin-hint" aria-hidden="true">Przeciągnij roletę</p>
+              <div class="offline-status" aria-hidden="true">
                 <span class="grid place-items-center w-9 h-9 rounded-[11px] bg-accent-500 text-white">
                   <i data-lucide="plane" class="w-4 h-4"></i>
                 </span>
@@ -2454,6 +2512,46 @@
     tabs.forEach((tab) => tab.addEventListener('click', () => { show(Number(tab.dataset.index)); restart(); }));
     show(0);
     restart();
+  })();
+
+  // okno samolotu w banerze offline: roleta podnosi się raz przy wejściu w widok, potem można ją przeciągać
+  (function () {
+    const cabin = document.querySelector('[data-cabin]');
+    if (!cabin) return;
+    const glass = cabin.querySelector('.cabin-glass');
+    const shade = cabin.querySelector('.cabin-shade');
+    const MIN = 10, MAX = 92;
+    let value = 78;
+    function set(v) {
+      value = Math.max(MIN, Math.min(MAX, v));
+      shade.style.setProperty('--shade', value + '%');
+      glass.setAttribute('aria-valuenow', Math.round(value));
+      glass.setAttribute('aria-valuetext', `Roleta zasłania ${Math.round(value)}% okna`);
+    }
+    function fromPointer(e) {
+      const r = glass.getBoundingClientRect();
+      set(((e.clientY - r.top) / r.height) * 100);
+    }
+    glass.addEventListener('pointerdown', (e) => {
+      glass.setPointerCapture(e.pointerId);
+      shade.classList.add('dragging');
+      fromPointer(e);
+    });
+    glass.addEventListener('pointermove', (e) => { if (glass.hasPointerCapture(e.pointerId)) fromPointer(e); });
+    const end = (e) => { if (glass.hasPointerCapture(e.pointerId)) glass.releasePointerCapture(e.pointerId); shade.classList.remove('dragging'); };
+    glass.addEventListener('pointerup', end);
+    glass.addEventListener('pointercancel', end);
+    glass.addEventListener('keydown', (e) => {
+      const step = { ArrowUp: -8, ArrowDown: 8, PageUp: -25, PageDown: 25 }[e.key];
+      if (e.key === 'Home') { e.preventDefault(); set(MIN); return; }
+      if (e.key === 'End') { e.preventDefault(); set(MAX); return; }
+      if (step) { e.preventDefault(); set(value + step); }
+    });
+    if (reducedMotion || !('IntersectionObserver' in window)) { set(34); return; }
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some(en => en.isIntersecting)) { io.disconnect(); setTimeout(() => set(34), 350); }
+    }, { threshold: 0.5 });
+    io.observe(cabin);
   })();
 
   // interactive budget calculator
