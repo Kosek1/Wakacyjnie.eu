@@ -497,5 +497,28 @@
       "cmp": "www_teide_teneryfa_park_narodowy_wulkan_gwiazdy_kolejka"
     },
     "tryb": "PR"
+  },
+  {
+    "data": "2026-12-14",
+    "slug": "disneyland-paris-czy-tropical-islands-dwa-parki-dla-polakow",
+    "temat": "Porównanie: Disneyland Paris (Disney Adventure World, World of Frozen) i Tropical Islands pod Berlinem",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "porównanie",
+    "otwarcie": "Zamek Śpiącej Królewny pod Paryżem i plaża z palmami pod dachem",
+    "ciekawostka": "Tropical Islands mieści się w hangarze zbudowanym dla sterowca CL160, który nigdy nie powstał (tropical-islands.de, Designing Buildings Wiki).",
+    "zrodla": [
+      "https://thewaltdisneycompany.com/news/disneyland-paris-adventure-world-opening/",
+      "https://www.nbcnewyork.com/news/national-international/disney-world-of-frozen-paris-park/6482932/",
+      "https://www.bonjour-ratp.fr/en/gares/marne-la-vallee-chessy/",
+      "https://www.tropical-islands.de/en/press/company-profile/",
+      "https://tropical-islands.de/en/planen-sie-ihren-besuch/relevante-informationen/anfahrt"
+    ],
+    "afiliacja": {
+      "partner": "getyourguide",
+      "q": "Disneyland Paris tickets",
+      "cmp": "www_disneyland_paris_czy_tropical_islands_dwa_parki_dla_polakow"
+    },
+    "tryb": "PR"
   }
 ]
