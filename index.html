@@ -542,7 +542,14 @@
   .wx--photo{ align-items:flex-end !important; }
 
   .wx--photo .wx-row b{ color:#fff; }
-  @media (max-width:639px){ .cover{ height:148px; border-radius:14px; margin-left:-.25rem; margin-right:-.25rem; } .wx--photo{ flex-direction:column; align-items:flex-start !important; gap:.35rem !important; } .wx--photo .wx-row{ max-width:100%; } }
+  @media (max-width:639px){
+    .cover{ height:auto; border-radius:0; overflow:visible; background:none; }
+    .cover picture, .cover-shade{ display:none; }
+    .wx--photo{ position:static; flex-direction:column; align-items:flex-start !important; gap:.35rem !important; padding:.6rem 0 !important; border-top:2px solid #1c1a16 !important; border-bottom:1px solid rgba(28,26,22,.12) !important; color:#5c5648 !important; }
+    .wx--photo .wx-date{ color:#141310; text-shadow:none; }
+    .wx--photo .wx-row b{ color:#1c1a16; }
+    .wx--photo .wx-row{ max-width:100%; }
+  }
   /* pasek pogody: jedna linijka */
   .wx{ display:flex; align-items:center; gap:1.5rem; border-top:2px solid #1c1a16; border-bottom:1px solid rgba(28,26,22,.12); padding:.6rem 0; font-size:12.5px; color:#5c5648; }
   .wx-date{ font-weight:600; white-space:nowrap; }
@@ -678,7 +685,10 @@
     <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
       <h1 class="sr-only">OgarnijWakacje.pl — newsy, ciekawostki, miejsca i poradniki dla podróżujących</h1>
       <div class="cover">
-        <img src="/plazahero.jpg" alt="Plaża z palmami i turkusową wodą" width="1600" height="900" decoding="async" fetchpriority="high" />
+        <picture>
+          <source media="(max-width: 639px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />
+          <img src="/plazahero.jpg" alt="Plaża z palmami i turkusową wodą" width="1600" height="900" decoding="async" fetchpriority="high" />
+        </picture>
         <div class="cover-shade" aria-hidden="true"></div>
         <div class="wx wx--photo">
           <p id="todayLabel" class="wx-date">Dziś</p>
