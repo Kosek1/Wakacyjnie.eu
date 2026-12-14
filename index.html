@@ -143,6 +143,23 @@
   #mobileMenu{ transform: translateY(-8px); opacity:0; pointer-events:none; transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out); }
   #mobileMenu.open{ transform: translateY(0); opacity:1; pointer-events:auto; }
 
+  /* pasek działów — tylko telefon (strona główna) */
+  .ow-sub{ display:grid; grid-template-rows:1fr; margin:0 -20px; transition: grid-template-rows 240ms var(--ease-out), opacity 200ms var(--ease-out); }
+  .ow-sub.ow-sub--hidden{ grid-template-rows:0fr; opacity:0; pointer-events:none; }
+  .ow-sub__clip{ overflow:hidden; min-height:0; }
+  .ow-sub__row{ display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; padding:2px 20px 10px; -webkit-overflow-scrolling:touch; scroll-snap-type:x proximity;
+    -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent); mask-image:linear-gradient(90deg,#000 86%,transparent); }
+  .ow-sub__row::-webkit-scrollbar{ display:none; }
+  .ow-sub__row a{ flex:none; scroll-snap-align:start; display:inline-flex; align-items:center; gap:6px; height:36px; padding:0 14px; border-radius:999px;
+    font-size:13.5px; font-weight:600; color:#3d3a33; background:#fff; border:1px solid rgba(28,26,22,.09); box-shadow:0 1px 2px rgba(28,26,22,.04);
+    transition: background-color 160ms, color 160ms, transform 120ms; -webkit-tap-highlight-color:transparent; }
+  .ow-sub__row a:active{ transform:scale(.96); background:#f3efe6; }
+  .ow-sub__row a:focus-visible{ outline:2px solid #1c1a16; outline-offset:2px; }
+  .ow-sub__row a svg{ width:14px; height:14px; color:#5c5648; }
+  .ow-sub__row a:last-child{ margin-right:24px; }
+  @media (min-width:768px){ .ow-sub{ display:none; } }
+  @media (prefers-reduced-motion:reduce){ .ow-sub, .ow-sub__row a{ transition:none; } }
+
   .trip-card{ background-size:cover; background-position:center; }
   .glass-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 
@@ -575,6 +592,15 @@
           <i data-lucide="menu" class="w-4.5 h-4.5"></i>
         </button>
       </div>
+    </nav>
+    <nav id="owSub" class="ow-sub md:hidden" aria-label="Działy">
+      <div class="ow-sub__clip"><div class="ow-sub__row">
+        <a href="/newsy.html"><i data-lucide="newspaper"></i>Newsy</a>
+        <a href="/miejsca.html"><i data-lucide="map-pin"></i>Miejsca</a>
+        <a href="/ciekawostki.html"><i data-lucide="sparkles"></i>Ciekawostki</a>
+        <a href="/poradniki.html"><i data-lucide="book-open"></i>Poradniki</a>
+        <a href="/poznaj-aplikacje.html"><i data-lucide="smartphone"></i>Aplikacja</a>
+      </div></div>
     </nav>
   </div>
 
@@ -1607,6 +1633,23 @@
   // lucide icons
   window.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });
   window.addEventListener('load', () => { if (window.lucide) lucide.createIcons(); });
+
+  // pasek działów (telefon): chowa się przy przewijaniu w dół, wraca przy przewijaniu w górę
+  (function () {
+    const bar = document.getElementById('owSub');
+    if (!bar) return;
+    let last = window.scrollY, ticking = false;
+    window.addEventListener('scroll', () => {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(() => {
+        const y = window.scrollY, d = y - last;
+        if (y < 120 || d < -6) bar.classList.remove('ow-sub--hidden');
+        else if (d > 6) bar.classList.add('ow-sub--hidden');
+        if (Math.abs(d) > 6) last = y;
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
 
   // mobile menu
   (function () {
