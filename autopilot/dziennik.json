@@ -474,5 +474,28 @@
       "38488599 Sruthik Koneti"
     ],
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-14",
+    "slug": "teide-teneryfa-park-narodowy-wulkan-gwiazdy-kolejka",
+    "temat": "Park Narodowy Teide na Teneryfie: wulkan, legenda Guanczów, gwiazdy, kolejka, dojazd z Polski",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "liczba-szok",
+    "otwarcie": "Siedem i pół kilometra.",
+    "ciekawostka": "Od dna oceanu Teide mierzy ok. 7500 m i uchodzi za trzecią najwyższą budowlę wulkaniczną na Ziemi (UNESCO).",
+    "zrodla": [
+      "https://whc.unesco.org/en/list/1258",
+      "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/teide/historia.html",
+      "https://www.webtenerife.co.uk/tenerife/the-island/geology/erupciones-históricas/",
+      "https://www.tenerifeon.es/en/routes/hiking/sa-pnt-03-sendero-accesible-roques-de-garcia",
+      "https://www.pasazer.com/news/470913/lot,mniej,lotow,na,teneryfe,polaczenie,wystartuje,dopiero,na,swieta.html"
+    ],
+    "afiliacja": {
+      "partner": "getyourguide",
+      "q": "Mount Teide sunset stargazing",
+      "cmp": "www_teide_teneryfa_park_narodowy_wulkan_gwiazdy_kolejka"
+    },
+    "tryb": "PR"
   }
 ]
