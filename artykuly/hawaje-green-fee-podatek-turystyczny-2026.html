@@ -233,67 +233,85 @@
      wdrożeniu, żeby automatycznie zbudować data/articles.json (karty na
      stronie głównej). Nie edytuj tego bloku ręcznie. -->
 <script type="application/json" id="article-meta">{"slug": "hawaje-green-fee-podatek-turystyczny-2026", "title": "Hawaje wprowadziły \"Green Fee\". Tydzień w Waikiki kosztuje teraz prawie 500 dolarów podatków", "excerpt": "Od 1 stycznia 2026 roku hawajski podatek hotelowy wzrósł do 11 procent, a razem z pozostałymi opłatami łączne obciążenie rachunku za nocleg sięga niemal 19 procent — to efekt nowego \"Green Fee\" na ochronę klimatu.", "tag": "Kierunki", "tagColor": "#3454c7", "image": "https://images.pexels.com/photos/36072131/pexels-photo-36072131.jpeg?auto=compress&cs=tinysrgb&w=1200", "gradient": "linear-gradient(160deg,#0f7d8a,#f2c14e 55%,#fdf6e8)", "date": "2026-08-26", "dateLabel": "26 sierpnia 2026", "readTime": "7 min", "url": "artykuly/hawaje-green-fee-podatek-turystyczny-2026.html", "category": "newsy"}</script>
-<header id="site-header" class="sticky top-0 z-50 bg-[#faf8f3]/80 backdrop-blur-md border-b border-ink-900/[0.06]">
+<header id="site-header" class="sticky top-0 z-50 bg-[#faf8f3]/85 backdrop-blur-md border-b border-ink-900/[0.07]">
+  <style>
+    .sn-link{ position:relative; font-size:14px; font-weight:600; color:#3e3a32; padding:.4rem 0; transition:color .2s; }
+    .sn-link::after{ content:""; position:absolute; left:0; right:0; bottom:-1px; height:2px; background:#c85f1e; transform:scaleX(0); transform-origin:left; transition:transform .25s cubic-bezier(.23,1,.32,1); }
+    .sn-link:hover{ color:#141310; }
+    .sn-link:hover::after, .sn-link[aria-current="page"]::after{ transform:scaleX(1); }
+    .sn-link[aria-current="page"]{ color:#141310; }
+    .sn-more{ position:relative; }
+    .sn-more-btn{ display:inline-flex; align-items:center; gap:.3rem; font-size:14px; font-weight:600; color:#3e3a32; padding:.4rem 0; }
+    .sn-more-btn:hover{ color:#141310; }
+    .sn-more-btn svg{ transition:transform .2s; }
+    .sn-more-panel{ position:absolute; right:-.75rem; top:calc(100% + .6rem); width:17rem; background:#fff; border:1px solid rgba(28,26,22,.08); border-radius:14px; box-shadow:0 18px 40px -16px rgba(20,19,16,.25); padding:.4rem; opacity:0; transform:translateY(-4px); pointer-events:none; transition:opacity .18s, transform .18s; }
+    .sn-more:hover .sn-more-panel, .sn-more:focus-within .sn-more-panel{ opacity:1; transform:none; pointer-events:auto; }
+    .sn-more:hover .sn-more-btn svg, .sn-more:focus-within .sn-more-btn svg{ transform:rotate(180deg); }
+    .sn-more-panel a{ display:block; padding:.6rem .75rem; border-radius:10px; }
+    .sn-more-panel a:hover{ background:#faf8f3; }
+    .sn-more-panel strong{ display:block; font-size:14px; font-weight:600; color:#141310; }
+    .sn-more-panel span{ display:block; font-size:12.5px; color:#7a7364; margin-top:1px; }
+    .sn-more-panel::before{ content:""; position:absolute; left:0; right:0; top:-.7rem; height:.7rem; }
+    .sn-m-main{ display:flex; justify-content:space-between; align-items:center; padding:.95rem 0; border-bottom:1px solid rgba(28,26,22,.08); font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-size:20px; font-weight:700; color:#141310; letter-spacing:-.01em; }
+    .sn-m-main span{ color:#c7c0b1; font-weight:400; }
+    .sn-m-main[aria-current="page"]{ color:#c85f1e; }
+    .sn-m-sec{ display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; margin-top:1.1rem; }
+    .sn-m-sec a{ font-size:14.5px; font-weight:500; color:#5c5648; }
+  </style>
   <div class="max-w-7xl mx-auto px-5 sm:px-8">
-    <nav class="flex items-center justify-between h-16 sm:h-[72px]">
-      <a href="/" class="flex items-center gap-2.5 shrink-0">
+    <nav class="flex items-center justify-between gap-6 h-16 sm:h-[72px]" aria-label="Główna nawigacja">
+      <a href="/" class="flex items-center shrink-0" aria-label="OgarnijWakacje.pl — strona główna">
         <img src="/logo.svg" alt="OgarnijWakacje.pl" class="h-12 sm:h-14 w-auto" />
       </a>
 
-      <div class="hidden md:flex items-center gap-8 text-[13.5px] font-medium text-ink-600">
-        <a class='hover:text-ink-900 transition-colors duration-160' href='/newsy.html'>Newsy</a>
-        <a class='hover:text-ink-900 transition-colors duration-160' href='/miejsca.html'>Miejsca</a>
-        <a class='hover:text-ink-900 transition-colors duration-160' href='/ciekawostki.html'>Ciekawostki</a>
-        <a class='hover:text-ink-900 transition-colors duration-160' href='/poradniki.html'>Poradniki</a>
-        <a class='hover:text-ink-900 transition-colors duration-160' href='/o-nas.html'>O nas</a>
-        <a class='hover:text-ink-900 transition-colors duration-160' href='/kontakt.html'>Kontakt</a>
-        <a class='app-nav-link group relative inline-flex items-center gap-2 hover:text-ink-900 transition-colors duration-160' href='/poznaj-aplikacje.html'>
-          Poznaj aplikację
-          <span class="app-nav-icons relative inline-flex items-center w-[30px] h-[20px] shrink-0" aria-hidden="true">
-            <span class="app-nav-phone absolute left-0 top-0 grid place-items-center w-[18px] h-[18px] rounded-[6px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15">
-              <i data-lucide="smartphone" class="w-2.5 h-2.5"></i>
-            </span>
-            <span class="app-nav-palm absolute left-[13px] top-[2px] grid place-items-center w-[15px] h-[15px] rounded-full bg-leaf-500/10 text-leaf-500">
-              <i data-lucide="palmtree" class="w-2.5 h-2.5"></i>
-            </span>
-          </span>
-        </a>
+      <div class="hidden lg:flex items-center gap-7">
+        <a class="sn-link" href="/newsy.html">Newsy</a>
+        <a class="sn-link" href="/miejsca.html">Miejsca</a>
+        <a class="sn-link" href="/ciekawostki.html">Ciekawostki</a>
+        <a class="sn-link" href="/poradniki.html">Poradniki</a>
+        <a class="sn-link" href="/czytaj-offline.html">Czytaj offline</a>
       </div>
 
-      <div class="flex items-center gap-2">
-        <a href="/#pobierz" class="pressable hidden sm:inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white text-[13.5px] font-semibold px-4 py-2.5 rounded-full shadow-softer transition-colors duration-160">
-          Zapisz się do beta
-          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+      <div class="flex items-center gap-5">
+        <div class="sn-more hidden lg:block">
+          <button type="button" class="sn-more-btn" aria-haspopup="true">Więcej
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="sn-more-panel">
+            <a href="/poznaj-aplikacje.html"><strong>Aplikacja</strong><span>Jak działa OgarnijWakacje w telefonie</span></a>
+            <a href="/o-nas.html"><strong>O nas</strong><span>Kto stoi za stroną</span></a>
+            <a href="/kontakt.html"><strong>Kontakt</strong><span>Napisz do redakcji</span></a>
+          </div>
+        </div>
+        <a href="/#pobierz" class="pressable hidden sm:inline-flex items-center bg-ink-900 hover:bg-ink-950 text-white text-[13.5px] font-semibold px-4 py-2.5 rounded-full transition-colors duration-160">
+          Zapisz się do bety
         </a>
-        <button id="menuBtn" aria-label="Otwórz menu" aria-expanded="false" class="pressable md:hidden grid place-items-center w-10 h-10 rounded-full border border-ink-900/10">
+        <button id="menuBtn" aria-label="Otwórz menu" aria-expanded="false" class="pressable lg:hidden grid place-items-center w-10 h-10 rounded-full border border-ink-900/10">
           <i data-lucide="menu" class="w-4.5 h-4.5"></i>
         </button>
       </div>
     </nav>
   </div>
 
-  <div id="mobileMenu" class="md:hidden absolute inset-x-0 top-full bg-[#faf8f3]/95 backdrop-blur-md border-b border-ink-900/[0.06] shadow-soft">
-    <div class="max-w-7xl mx-auto px-5 py-5 flex flex-col gap-1 text-[15px] font-medium">
-      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/newsy.html'>Newsy</a>
-      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/miejsca.html'>Miejsca</a>
-      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/ciekawostki.html'>Ciekawostki</a>
-      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/poradniki.html'>Poradniki</a>
-      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/o-nas.html'>O nas</a>
-      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5' href='/kontakt.html'>Kontakt</a>
-      <a class='px-3 py-2.5 rounded-lg hover:bg-ink-900/5 flex items-center gap-2' href='/poznaj-aplikacje.html'>
-        Poznaj aplikację
-        <span class="relative inline-flex items-center w-[26px] h-[18px] shrink-0" aria-hidden="true">
-          <span class="absolute left-0 top-0 grid place-items-center w-4 h-4 rounded-[5px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15">
-            <i data-lucide="smartphone" class="w-2.5 h-2.5"></i>
-          </span>
-          <span class="absolute left-[11px] top-[1px] grid place-items-center w-3.5 h-3.5 rounded-full bg-leaf-500/10 text-leaf-500">
-            <i data-lucide="palmtree" class="w-2.5 h-2.5"></i>
-          </span>
-        </span>
-      </a>
-      <a href="/#pobierz" class="mt-2 text-center bg-ink-900 text-white px-3 py-3 rounded-full font-semibold">Zapisz się do beta</a>
+  <div id="mobileMenu" class="lg:hidden absolute inset-x-0 top-full bg-[#faf8f3] border-b border-ink-900/[0.08] shadow-soft">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-2 pb-6">
+      <a class="sn-m-main" href="/newsy.html">Newsy<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/miejsca.html">Miejsca<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/ciekawostki.html">Ciekawostki<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/poradniki.html">Poradniki<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/czytaj-offline.html">Czytaj offline<span aria-hidden="true">→</span></a>
+      <div class="sn-m-sec">
+        <a href="/poznaj-aplikacje.html">Aplikacja</a>
+        <a href="/o-nas.html">O nas</a>
+        <a href="/kontakt.html">Kontakt</a>
+      </div>
+      <a href="/#pobierz" class="mt-6 block text-center bg-ink-900 text-white px-3 py-3.5 rounded-full font-semibold">Zapisz się do bety</a>
     </div>
   </div>
+  <script>
+    (function(){ var p=location.pathname.replace(/\/$/,'').replace(/\.html$/,''); if(!p) return;
+      document.querySelectorAll('#site-header a.sn-link, #site-header a.sn-m-main').forEach(function(a){ if(a.getAttribute('href').replace(/\.html$/,'')===p) a.setAttribute('aria-current','page'); }); })();
+  </script>
   <div class="xmas-garland" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
 </header>
 
