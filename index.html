@@ -143,11 +143,14 @@
   #mobileMenu{ transform: translateY(-8px); opacity:0; pointer-events:none; transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out); }
   #mobileMenu.open{ transform: translateY(0); opacity:1; pointer-events:auto; }
 
-  /* pasek działów — tylko telefon (strona główna) */
-  .ow-sub{ display:grid; grid-template-rows:1fr; margin:0 -20px; transition: grid-template-rows 240ms var(--ease-out), opacity 200ms var(--ease-out); }
-  .ow-sub.ow-sub--hidden{ grid-template-rows:0fr; opacity:0; pointer-events:none; }
-  .ow-sub__clip{ overflow:hidden; min-height:0; }
-  .ow-sub__row{ display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; padding:2px 20px 10px; -webkit-overflow-scrolling:touch; scroll-padding-inline:20px; scroll-snap-type:x proximity;
+  /* pasek działów — tylko telefon (strona główna).
+     Warstwa pod nagłówkiem: wysokość nagłówka się nie zmienia, więc strona nie skacze przy chowaniu. */
+  .ow-sub{ position:absolute; left:0; right:0; top:100%; background:rgba(250,248,243,.94); border-bottom:1px solid rgba(28,26,22,.06);
+    transition: opacity 200ms var(--ease-out), transform 240ms var(--ease-out), visibility 0s linear 0s; }
+  .ow-sub.ow-sub--hidden{ opacity:0; transform:translateY(-10px); visibility:hidden; pointer-events:none;
+    transition: opacity 200ms var(--ease-out), transform 240ms var(--ease-out), visibility 0s linear 240ms; }
+  .ow-sub__row{ display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; padding:8px 20px 10px; -webkit-overflow-scrolling:touch;
+    scroll-padding-inline:20px; scroll-snap-type:x proximity;
     -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent); mask-image:linear-gradient(90deg,#000 86%,transparent); }
   .ow-sub__row::-webkit-scrollbar{ display:none; }
   .ow-sub__row a{ flex:none; scroll-snap-align:start; display:inline-flex; align-items:center; gap:6px; height:36px; padding:0 14px; border-radius:999px;
@@ -157,8 +160,9 @@
   .ow-sub__row a:focus-visible{ outline:2px solid #1c1a16; outline-offset:2px; }
   .ow-sub__row a svg{ width:14px; height:14px; color:#5c5648; }
   .ow-sub__row a:last-child{ margin-right:24px; }
+  @media (max-width:767px){ #site-header.has-sub{ margin-bottom:55px; } }
   @media (min-width:768px){ .ow-sub{ display:none; } }
-  @media (prefers-reduced-motion:reduce){ .ow-sub, .ow-sub__row a{ transition:none; } }
+  @media (prefers-reduced-motion:reduce){ .ow-sub, .ow-sub.ow-sub--hidden, .ow-sub__row a{ transition:none; } }
 
   .trip-card{ background-size:cover; background-position:center; }
   .glass-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
@@ -556,7 +560,7 @@
 <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-ink-900 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Przejdź do treści</a>
 
 <!-- NAV -->
-<header id="site-header" class="sticky top-0 z-50 bg-[#faf8f3]/80 backdrop-blur-md border-b border-ink-900/[0.06]">
+<header id="site-header" class="has-sub sticky top-0 z-50 bg-[#faf8f3]/80 backdrop-blur-md border-b border-ink-900/[0.06]">
   <div class="max-w-7xl mx-auto px-5 sm:px-8">
     <nav class="flex items-center justify-between h-16 sm:h-[72px]">
       <a href="#top" class="flex items-center gap-2.5 shrink-0">
