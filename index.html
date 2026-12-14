@@ -540,9 +540,7 @@
   .wx--photo{ position:absolute; left:0; right:0; bottom:0; border:0 !important; padding:.75rem 1.1rem !important; color:rgba(255,255,255,.85) !important; }
   .wx--photo .wx-date{ color:#fff; font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:800; font-size:clamp(15px,1.35vw,19px); letter-spacing:-.01em; text-shadow:0 1px 10px rgba(0,0,0,.35); }
   .wx--photo{ align-items:flex-end !important; }
-  .wx-item{ flex-direction:column; align-items:flex-start !important; gap:3px; }
-  .wx-line{ display:inline-flex; align-items:center; }
-  .wx-flag{ width:18px; height:12px; border-radius:2px; box-shadow:0 0 0 1px rgba(255,255,255,.55), 0 1px 3px rgba(0,0,0,.3); }
+
   .wx--photo .wx-row b{ color:#fff; }
   @media (max-width:639px){ .cover{ height:148px; border-radius:14px; margin-left:-.25rem; margin-right:-.25rem; } .wx--photo{ flex-direction:column; align-items:flex-start !important; gap:.35rem !important; } .wx--photo .wx-row{ max-width:100%; } }
   /* pasek pogody: jedna linijka */
@@ -1675,7 +1673,7 @@
       const l = Array.isArray(d) ? d : [d];
       row.innerHTML = P.map((p, i) => {
         const c = l[i].current, k = kind(c.weather_code, c.is_day === 1);
-        return `<span class="wx-item" data-k="${k}">${flag(p[3])}<span class="wx-line">${p[0]}${ICON[k]}<b>${Math.round(c.temperature_2m)}°</b></span></span>`;
+        return `<span class="wx-item" data-k="${k}">${p[0]}${ICON[k]}<b>${Math.round(c.temperature_2m)}°</b></span>`;
       }).join('');
     }).catch(() => row.remove());
   })();
