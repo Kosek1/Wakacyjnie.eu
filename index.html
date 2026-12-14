@@ -2643,7 +2643,7 @@
   }
 })();
 </script>
-<!-- XMAS: śnieg w pustych marginesach po bokach strony (tylko szerokie ekrany; do usunięcia po sezonie) -->
+<!-- XMAS: śnieg i świąteczne drobiazgi w pustych marginesach po bokach strony (tylko szerokie ekrany; do usunięcia po sezonie) -->
 <canvas id="sideSnow" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40"></canvas>
 <script>
 (function(){
@@ -2663,7 +2663,20 @@
   function make(side, anyY){
     var r=Math.random()*2.4+1;
     var x=Math.random()*(gutter-24)+12; if(side) x=W-x;
-    return {side:side, x:x, y:anyY?Math.random()*H:-10, r:r, vy:r*.28+.25, ph:Math.random()*6.28, sw:Math.random()*.6+.25, a:Math.random()*.45+.35};
+    var kinds=['star','bauble','crystal','gift','holly','cane'];
+    var k=Math.random()<.22 ? kinds[Math.floor(Math.random()*kinds.length)] : 'dot';
+    if(k!=='dot') r=Math.random()*3+6;
+    return {side:side, k:k, x:x, y:anyY?Math.random()*H:-14, r:r, vy:k==='dot'?r*.28+.25:.45+Math.random()*.3, ph:Math.random()*6.28, sw:Math.random()*.6+.25, a:k==='dot'?Math.random()*.45+.35:.9, rot:Math.random()*6.28, vr:(Math.random()-.5)*.02, c:['#d7303b','#2f7d4f','#e0a526'][Math.floor(Math.random()*3)]};
+  }
+  function draw(f,x){
+    var r=f.r; ctx.save(); ctx.translate(x,f.y); ctx.rotate(f.rot); ctx.globalAlpha=f.a; ctx.lineCap='round'; ctx.lineJoin='round';
+    if(f.k==='star'){ ctx.beginPath(); for(var i=0;i<10;i++){ var rr=i%2?r*.45:r, t=i*Math.PI/5-Math.PI/2; ctx.lineTo(Math.cos(t)*rr,Math.sin(t)*rr);} ctx.closePath(); ctx.fillStyle='#e9b23a'; ctx.fill(); }
+    else if(f.k==='bauble'){ ctx.beginPath(); ctx.arc(0,r*.15,r*.8,0,6.283); ctx.fillStyle=f.c==='#e0a526'?'#d7303b':f.c; ctx.fill(); ctx.fillStyle='#c9a24a'; ctx.fillRect(-r*.25,-r*.85,r*.5,r*.3); ctx.beginPath(); ctx.arc(-r*.28,-r*.1,r*.18,0,6.283); ctx.fillStyle='rgba(255,255,255,.55)'; ctx.fill(); }
+    else if(f.k==='crystal'){ ctx.strokeStyle='#9eb6cf'; ctx.lineWidth=1.3; for(var j=0;j<3;j++){ ctx.rotate(Math.PI/3); ctx.beginPath(); ctx.moveTo(-r,0); ctx.lineTo(r,0); ctx.moveTo(r*.55,0); ctx.lineTo(r*.8,-r*.22); ctx.moveTo(r*.55,0); ctx.lineTo(r*.8,r*.22); ctx.moveTo(-r*.55,0); ctx.lineTo(-r*.8,-r*.22); ctx.moveTo(-r*.55,0); ctx.lineTo(-r*.8,r*.22); ctx.stroke(); } }
+    else if(f.k==='gift'){ var g=r*.8; ctx.fillStyle=f.c==='#d7303b'?'#2f7d4f':'#d7303b'; ctx.fillRect(-g,-g*.7,g*2,g*1.6); ctx.fillStyle='#e9b23a'; ctx.fillRect(-g*.18,-g*.7,g*.36,g*1.6); ctx.fillRect(-g,-g*.05,g*2,g*.3); ctx.strokeStyle='#e9b23a'; ctx.lineWidth=1.4; ctx.beginPath(); ctx.ellipse(-g*.3,-g*.85,g*.3,g*.18,0,0,6.283); ctx.ellipse(g*.3,-g*.85,g*.3,g*.18,0,0,6.283); ctx.stroke(); }
+    else if(f.k==='holly'){ ctx.fillStyle='#2f7d4f'; ctx.beginPath(); ctx.ellipse(-r*.45,0,r*.55,r*.25,-.5,0,6.283); ctx.ellipse(r*.45,0,r*.55,r*.25,.5,0,6.283); ctx.fill(); ctx.fillStyle='#d7303b'; ctx.beginPath(); ctx.arc(-r*.12,-r*.2,r*.2,0,6.283); ctx.arc(r*.15,-r*.12,r*.2,0,6.283); ctx.fill(); }
+    else if(f.k==='cane'){ ctx.lineWidth=r*.32; ctx.strokeStyle='#ffffff'; ctx.beginPath(); ctx.moveTo(r*.3,r); ctx.lineTo(r*.3,-r*.3); ctx.arc(0,-r*.3,r*.3,0,Math.PI,true); ctx.stroke(); ctx.strokeStyle='#d7303b'; ctx.setLineDash([r*.25,r*.25]); ctx.stroke(); ctx.setLineDash([]); }
+    ctx.restore();
   }
   function tick(){
     ctx.clearRect(0,0,W,H);
@@ -2671,8 +2684,8 @@
       var f=flakes[i]; f.y+=f.vy; f.ph+=.012;
       var x=f.x+Math.sin(f.ph)*f.sw*8;
       if(f.y>H+10){ flakes[i]=make(f.side,false); continue; }
-      ctx.beginPath(); ctx.arc(x,f.y,f.r,0,6.283);
-      ctx.fillStyle='rgba(158,182,207,'+f.a+')'; ctx.fill();
+      if(f.k==='dot'){ ctx.beginPath(); ctx.arc(x,f.y,f.r,0,6.283); ctx.fillStyle='rgba(158,182,207,'+f.a+')'; ctx.fill(); }
+      else { f.rot+=f.vr; draw(f,x); }
     }
     raf=requestAnimationFrame(tick);
   }
