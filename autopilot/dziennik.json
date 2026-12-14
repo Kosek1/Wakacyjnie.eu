@@ -441,7 +441,13 @@
       "https://dzieje.pl/dziedzictwo-kulturowe/kolejna-czesc-swiatyni-hatszepsut-udostepniona-dla-turystow"
     ],
     "zdjecie": "Pexels 18934706 AXP Photography (główne); 29487501 hayriyenur",
-    "tryb": "AUTO"
+    "tryb": "AUTO",
+    "afiliacja": {
+      "partner": "getyourguide",
+      "q": "Luxor Hatshepsut Temple",
+      "cmp": "www_luksor_grobowiec_teti_nefera_obok_swiatyni_hatszepsut"
+    },
+    "aktualizacja": "2026-12-14: przepisany według kroku 2a (źródła poza narracją, 600+ słów), karta partnerska GetYourGuide"
   },
   {
     "data": "2026-12-14",
