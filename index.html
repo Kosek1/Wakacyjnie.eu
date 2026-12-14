@@ -160,9 +160,14 @@
   .ow-sub__row a:focus-visible{ outline:2px solid #1c1a16; outline-offset:2px; }
   .ow-sub__row a svg{ width:14px; height:14px; color:#5c5648; }
   .ow-sub__row a:last-child{ margin-right:24px; }
-  @media (max-width:767px){ #site-header.has-sub{ margin-bottom:55px; } }
+  @media (max-width:767px){
+    #site-header.has-sub{ margin-bottom:55px; }
+    /* sezonowa girlanda wisi pod paskiem, a gdy pasek się chowa, wraca pod logo */
+    #site-header.has-sub .xmas-garland{ transform:translateY(55px); transition:transform 240ms var(--ease-out); }
+    #site-header.has-sub.sub-off .xmas-garland{ transform:translateY(0); }
+  }
   @media (min-width:768px){ .ow-sub{ display:none; } }
-  @media (prefers-reduced-motion:reduce){ .ow-sub, .ow-sub.ow-sub--hidden, .ow-sub__row a{ transition:none; } }
+  @media (prefers-reduced-motion:reduce){ .ow-sub, .ow-sub.ow-sub--hidden, .ow-sub__row a, #site-header.has-sub .xmas-garland{ transition:none; } }
 
   .trip-card{ background-size:cover; background-position:center; }
   .glass-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
@@ -1647,8 +1652,9 @@
       if (ticking) return; ticking = true;
       requestAnimationFrame(() => {
         const y = window.scrollY, d = y - last;
-        if (y < 120 || d < -6) bar.classList.remove('ow-sub--hidden');
-        else if (d > 6) bar.classList.add('ow-sub--hidden');
+        const head = document.getElementById('site-header');
+        if (y < 120 || d < -6) { bar.classList.remove('ow-sub--hidden'); head && head.classList.remove('sub-off'); }
+        else if (d > 6) { bar.classList.add('ow-sub--hidden'); head && head.classList.add('sub-off'); }
         if (Math.abs(d) > 6) last = y;
         ticking = false;
       });
