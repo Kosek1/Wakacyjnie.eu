@@ -532,6 +532,11 @@
   }
 
 
+  /* rozmyte, wakacyjne tło na górze strony głównej */
+  .top-blur{ position:absolute; inset:0 0 auto 0; height:min(920px,100%); overflow:hidden; pointer-events:none;
+    -webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.85) 40%,transparent 100%); mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.85) 40%,transparent 100%); }
+  .top-blur img{ width:100%; height:100%; object-fit:cover; filter:blur(48px) saturate(1.15); transform:scale(1.25); opacity:.42; }
+  .top-blur::after{ content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(250,248,243,.35),rgba(250,248,243,.55)); }
   /* pasek pogody: jedna linijka */
   .wx{ display:flex; align-items:center; gap:1.5rem; border-top:2px solid #1c1a16; border-bottom:1px solid rgba(28,26,22,.12); padding:.6rem 0; font-size:12.5px; color:#5c5648; }
   .wx-date{ font-weight:600; white-space:nowrap; }
@@ -664,7 +669,9 @@
 
   <!-- NA GÓRZE: NEWSY (front strony) -->
   <section id="top" class="relative pt-5 sm:pt-8 pb-12 sm:pb-16">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <!-- rozmyte, wakacyjne tło górnej części strony -->
+    <div class="top-blur" aria-hidden="true"><img src="/plazahero.jpg" alt="" decoding="async" fetchpriority="low" /></div>
+    <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
       <h1 class="sr-only">OgarnijWakacje.pl — newsy, ciekawostki, miejsca i poradniki dla podróżujących</h1>
       <div class="wx">
         <p id="todayLabel" class="wx-date">Dziś</p>
