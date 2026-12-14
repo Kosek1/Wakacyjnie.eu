@@ -3,6 +3,14 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>
+  // telefon: wersja mobilna strony głównej (pełną wersję wymusza ?pelna=1, zapamiętane w tej sesji)
+  (function(){ try{
+    if (/[?&]pelna=1/.test(location.search)) { sessionStorage.setItem('pelna','1'); return; }
+    if (sessionStorage.getItem('pelna') === '1') return;
+    if (window.matchMedia('(max-width: 639px)').matches) location.replace('/mobile.html');
+  }catch(e){} })();
+</script>
 <title>OgarnijWakacje.pl — Zaplanuj wyjazd bez chaosu</title>
 <meta name="description" content="Newsy, ciekawostki i wszystko przed Twoim wyjazdem — a gdy już wiesz dokąd, OgarnijWakacje.pl pomoże Ci to poukładać: plan podróży, listy pakowania i wspólny budżet w jednej aplikacji." />
 <link rel="canonical" href="https://ogarnijwakacje.pl/" />
