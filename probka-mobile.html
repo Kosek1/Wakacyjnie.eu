@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Próbka wersji mobilnej — OgarnijWakacje.pl</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+          display: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui'],
+        },
+        colors: {
+          ink: {
+            950: '#141310',
+            900: '#1c1a16',
+            800: '#2a2722',
+            700: '#3e3a32',
+            600: '#5c5648',
+            500: '#7a7364',
+            400: '#a39c8c',
+            300: '#c7c0b1',
+            200: '#e2ddd0',
+            100: '#efebe1',
+            50: '#faf8f3',
+          },
+          accent: {
+            50: '#fff4e9',
+            100: '#ffe2c4',
+            300: '#ffb570',
+            500: '#e8752e',
+            600: '#c85f1e',
+            700: '#a14a17',
+          },
+          leaf: {
+            500: '#3f6a52',
+            600: '#345a44',
+          },
+          teal: {
+            50: '#eaf7f6',
+            100: '#cdeeec',
+            500: '#4fb8b3',
+            600: '#3b9a95',
+          },
+        },
+        boxShadow: {
+          soft: '0 1px 2px rgba(20,19,16,0.04), 0 12px 28px -8px rgba(20,19,16,0.10)',
+          softer: '0 1px 1px rgba(20,19,16,0.03), 0 6px 16px -6px rgba(20,19,16,0.08)',
+          lifted: '0 30px 70px -20px rgba(20,19,16,0.35)',
+        },
+        transitionTimingFunction: {
+          out: 'cubic-bezier(0.23, 1, 0.32, 1)',
+          inout: 'cubic-bezier(0.77, 0, 0.175, 1)',
+        },
+        borderRadius: {
+          '4xl': '2rem',
+        },
+      },
+    },
+  };
+</script>
+<style>
+  html{ -webkit-text-size-adjust:100%; }
+  body{ background:#f3f1ec; font-family:Inter,ui-sans-serif,system-ui; color:#141310; }
+  .disp{ font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; }
+  .shell{ max-width:480px; margin:0 auto; background:#faf8f3; min-height:100vh; box-shadow:0 0 0 1px rgba(28,26,22,.05); }
+  .noscroll{ scrollbar-width:none; } .noscroll::-webkit-scrollbar{ display:none; }
+  /* pasek pogody nad nagłówkiem */
+  .wxbar{ background:#1c1a16; color:rgba(255,255,255,.78); font-size:12px; }
+  .wxbar b{ color:#fff; font-weight:600; font-variant-numeric:tabular-nums; }
+  .wxbar .ic{ width:15px; height:15px; margin:0 .3rem; }
+  /* zakładki działów */
+  .tab{ flex:0 0 auto; font-size:13.5px; font-weight:600; color:#5c5648; padding:.7rem 0; border-bottom:2.5px solid transparent; }
+  .tab.on{ color:#141310; border-color:#c85f1e; }
+  /* sekcje */
+  .sec{ background:#fff; margin-top:8px; padding:16px; }
+  .sec-h{ display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; }
+  .sec-h h2{ font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:800; font-size:18px; letter-spacing:-.015em; }
+  .sec-h h2::before{ content:""; display:inline-block; width:4px; height:15px; background:#c85f1e; border-radius:2px; margin-right:8px; vertical-align:-1px; }
+  .sec-h a{ font-size:13px; font-weight:600; color:#c85f1e; }
+  .row{ display:flex; gap:12px; padding:11px 0; border-top:1px solid rgba(28,26,22,.08); }
+  .row:first-child{ border-top:0; padding-top:0; }
+  .thumb{ flex:none; width:92px; height:66px; border-radius:8px; overflow:hidden; background:#e9e4da; }
+  .thumb img, .cover img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .tag{ font-size:10.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#c85f1e; }
+  .ttl{ font-weight:700; font-size:15px; line-height:1.3; }
+  .clamp3{ display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  .clamp2{ display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .meta{ font-size:11.5px; color:#a39c8c; margin-top:4px; }
+  .ad-label{ font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:#a39c8c; text-align:center; margin-bottom:6px; }
+  .skel{ background:#efebe1; border-radius:8px; }
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <!-- POGODA NAD NAGŁÓWKIEM -->
+  <div class="wxbar">
+    <div class="flex items-center gap-4 px-4 h-9 overflow-x-auto noscroll whitespace-nowrap" id="wxbar">
+      <span id="today" class="font-semibold text-white"></span>
+    </div>
+  </div>
+
+  <!-- NAGŁÓWEK -->
+  <header class="sticky top-0 z-30 bg-[#faf8f3]/95 backdrop-blur border-b border-ink-900/[0.08]">
+    <div class="flex items-center justify-between px-4 h-14">
+      <a href="/" aria-label="OgarnijWakacje.pl — strona główna"><img src="/logo.svg" alt="OgarnijWakacje.pl" class="h-11 w-auto" /></a>
+      <a href="/#pobierz" class="bg-ink-900 text-white text-[12.5px] font-semibold px-3.5 py-2 rounded-full">Zapisz się do beta</a>
+    </div>
+    <nav class="flex gap-5 px-4 overflow-x-auto noscroll" aria-label="Działy">
+      <a class="tab on" href="#start">Najważniejsze</a>
+      <a class="tab" href="/newsy.html">Newsy</a>
+      <a class="tab" href="#poradniki">Poradniki</a>
+      <a class="tab" href="#miejsca">Miejsca</a>
+      <a class="tab" href="#offline">Czytaj offline</a>
+      <a class="tab" href="#ciekawostki">Ciekawostki</a>
+    </nav>
+  </header>
+
+  <main id="start">
+    <!-- NAJWAŻNIEJSZE -->
+    <section class="sec !mt-0" aria-label="Najważniejsze">
+      <a id="lead" class="block" href="#">
+        <div class="cover relative aspect-[16/10] rounded-xl overflow-hidden skel"></div>
+        <div class="skel h-5 w-4/5 mt-3"></div>
+      </a>
+      <div id="top" class="mt-4"></div>
+    </section>
+
+    <!-- REKLAMA 1 -->
+    <aside class="sec" aria-label="Reklama">
+      <p class="ad-label">Reklama</p>
+      <a href="https://www.getyourguide.com/?partner_id=WCVDVJO" rel="sponsored noopener" target="_blank" class="block rounded-xl bg-[#ff5533] text-white p-4">
+        <p class="disp font-extrabold text-[17px] leading-tight">Zaplanuj atrakcje, zanim wylądujesz</p>
+        <p class="text-[13px] text-white/85 mt-1.5">Bilety, wycieczki i lokalni przewodnicy w tysiącach miast.</p>
+        <span class="inline-block mt-3 bg-white text-[#ff5533] text-[12.5px] font-bold px-3 py-1.5 rounded-full">Zobacz na GetYourGuide →</span>
+      </a>
+    </aside>
+
+    <!-- NEWSY -->
+    <section class="sec" id="newsy">
+      <div class="sec-h"><h2>Newsy</h2><a href="/newsy.html">Wszystkie →</a></div>
+      <div id="listNewsy"></div>
+    </section>
+
+    <!-- PORADNIKI: karty przewijane -->
+    <section class="sec" id="poradniki">
+      <div class="sec-h"><h2>Poradniki</h2><a href="/poradniki.html">Wszystkie →</a></div>
+      <div id="listPoradniki" class="flex gap-3 overflow-x-auto noscroll -mx-4 px-4 snap-x snap-mandatory"></div>
+    </section>
+
+    <!-- MIEJSCA: siatka 2 kolumny -->
+    <section class="sec" id="miejsca">
+      <div class="sec-h"><h2>Miejsca</h2><a href="/miejsca.html">Wszystkie →</a></div>
+      <div id="listMiejsca" class="grid grid-cols-2 gap-3"></div>
+    </section>
+
+    <!-- REKLAMA 2 -->
+    <aside class="sec" aria-label="Reklama">
+      <p class="ad-label">Reklama</p>
+      <a href="https://airalo.pxf.io/B5YQKW" rel="sponsored noopener" target="_blank" class="flex items-center gap-3 rounded-xl border border-ink-900/10 p-4">
+        <span class="grid place-items-center w-11 h-11 rounded-lg bg-[#2f5a45] text-white disp font-extrabold text-[13px]">eSIM</span>
+        <span class="flex-1"><span class="block font-bold text-[14.5px]">Internet zaraz po lądowaniu</span><span class="block text-[12.5px] text-ink-500">eSIM na wyjazd — bez szukania operatora na lotnisku</span></span>
+        <span class="text-ink-400">→</span>
+      </a>
+    </aside>
+
+    <!-- CZYTAJ OFFLINE -->
+    <section class="sec" id="offline">
+      <div class="sec-h"><h2>Czytaj w locie</h2><a href="/czytaj-offline.html">21 historii →</a></div>
+      <div id="listOffline"></div>
+    </section>
+
+    <!-- CIEKAWOSTKI -->
+    <section class="sec" id="ciekawostki">
+      <div class="sec-h"><h2>Ciekawostki</h2><a href="/ciekawostki.html">Wszystkie →</a></div>
+      <div id="listCiekawostki"></div>
+    </section>
+
+    <!-- APLIKACJA -->
+    <section class="sec">
+      <div class="rounded-xl overflow-hidden relative text-white" style="background:linear-gradient(135deg,#1f6f6b,#4fb8b3)">
+        <img src="/plazahero.jpg" alt="" class="absolute inset-0 w-full h-full object-cover opacity-40" loading="lazy" />
+        <div class="relative p-5">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-white/80">Aplikacja OgarnijWakacje</p>
+          <p class="disp font-extrabold text-[20px] leading-tight mt-1.5">Plan, pakowanie i budżet w jednym miejscu</p>
+          <a href="/poznaj-aplikacje.html" class="inline-block mt-4 bg-white text-ink-950 text-[13px] font-bold px-4 py-2 rounded-full">Poznaj aplikację</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="px-4 py-8 text-[12.5px] text-ink-500 flex flex-wrap gap-x-5 gap-y-2">
+    <a href="/o-nas.html">O nas</a><a href="/kontakt.html">Kontakt</a><a href="/polityka-prywatnosci.html">Prywatność</a><a href="/regulamin.html">Regulamin</a>
+    <span class="w-full text-ink-400 mt-2">© OgarnijWakacje.pl</span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var t=new Date().toLocaleDateString('pl-PL',{weekday:'short',day:'numeric',month:'long'});
+  document.getElementById('today').textContent=t.charAt(0).toUpperCase()+t.slice(1);
+
+  // pogoda
+  var P=[['Majorka',39.57,2.65],['Teneryfa',28.08,-16.73],['Madera',32.65,-16.91],['Hurghada',27.26,33.81],['Dubaj',25.2,55.27],['Warszawa',52.23,21.01]];
+  var CL=function(y,f,st){return '<path d="M11 '+y+'h18a7 7 0 0 0 .7-14 9 9 0 0 0-17.4 2.7A5.7 5.7 0 0 0 11 '+y+'z" fill="'+f+'" stroke="'+st+'" stroke-width="1.6"/>';};
+  var I={sun:'<circle cx="20" cy="20" r="8" fill="#f5a524"/><g stroke="#f5a524" stroke-width="3" stroke-linecap="round"><path d="M20 3v4.5M20 32.5V37M3 20h4.5M32.5 20H37M8 8l3.2 3.2M28.8 28.8 32 32M8 32l3.2-3.2M28.8 11.2 32 8"/></g>',
+    moon:'<path d="M28.5 27A12 12 0 0 1 15 8.5 12 12 0 1 0 28.5 27z" fill="#f2c14e"/>',
+    part:'<circle cx="14" cy="13" r="7.5" fill="#f5a524"/>'+CL(32,'#fff','#b9c4cf'), cloud:CL(30,'#e3e8ee','#a9b5c1'),
+    rain:CL(25,'#dfe6ee','#9aabbd')+'<g stroke="#5aa2e0" stroke-width="3" stroke-linecap="round"><path d="M14 29.5l-1.8 5M21 29.5l-1.8 5M28 29.5l-1.8 5"/></g>',
+    snow:CL(25,'#eef2f6','#a9b5c1')+'<g fill="#8fc0ea"><circle cx="14" cy="32" r="2.2"/><circle cx="21" cy="35" r="2.2"/><circle cx="28" cy="31.5" r="2.2"/></g>',
+    storm:CL(24,'#cfd6de','#8796a6')+'<path d="M21.5 25l-5 8h4.5l-2.5 6.5 7.5-10h-4.5l2.5-4.5z" fill="#f5a524"/>',
+    fog:'<g stroke="#9aa6b2" stroke-width="3" stroke-linecap="round"><path d="M7 14h26M4 21h32M9 28h22"/></g>'};
+  function kind(c,d){ if(c<=1) return d?'sun':'moon'; if(c===2) return d?'part':'cloud'; if(c===3) return 'cloud'; if(c===45||c===48) return 'fog'; if(c>=95) return 'storm'; if((c>=71&&c<=77)||c===85||c===86) return 'snow'; return 'rain'; }
+  fetch('https://api.open-meteo.com/v1/forecast?latitude='+P.map(function(p){return p[1]}).join(',')+'&longitude='+P.map(function(p){return p[2]}).join(',')+'&current=temperature_2m,weather_code,is_day')
+    .then(function(r){return r.json()}).then(function(d){ var l=Array.isArray(d)?d:[d]; var bar=document.getElementById('wxbar');
+      bar.insertAdjacentHTML('beforeend',P.map(function(p,i){var c=l[i].current,k=kind(c.weather_code,c.is_day===1);
+        return '<span class="inline-flex items-center">'+p[0]+'<svg class="ic" viewBox="0 0 40 40" fill="none" aria-hidden="true">'+I[k]+'</svg><b>'+Math.round(c.temperature_2m)+'°</b></span>';}).join('')); })
+    .catch(function(){});
+
+  // treści z data/articles.json
+  var T2C={'Kierunki':'miejsca','Aplikacja':'newsy','Bezpieczeństwo':'newsy','Loty':'newsy','Formalności':'poradniki','Pogoda':'ciekawostki','Trendy':'ciekawostki','Natura':'ciekawostki'};
+  var cat=function(a){return a.category||T2C[a.tag]||'newsy'};
+  var esc=function(v){return String(v==null?'':v).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  var im=function(a){return a.image?'<img src="'+esc(a.image)+'" alt="" loading="lazy" onerror="this.remove()">':''};
+  function rows(list){ return list.map(function(a){ return '<a class="row" href="'+esc(a.url)+'"><span class="thumb">'+im(a)+'</span><span class="min-w-0"><span class="tag">'+esc(a.tag)+'</span><span class="ttl clamp3 block mt-0.5">'+esc(a.title)+'</span><span class="meta block">'+esc(a.dateLabel)+'</span></span></a>'; }).join(''); }
+  fetch('/data/articles.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(all){
+    all.sort(function(a,b){return new Date(b.date)-new Date(a.date)});
+    var by=function(c){return all.filter(function(a){return cat(a)===c})};
+    var news=by('newsy'), lead=news[0]||all[0];
+    if(lead){ var L=document.getElementById('lead'); L.href=lead.url;
+      L.innerHTML='<div class="cover relative aspect-[16/10] rounded-xl overflow-hidden bg-ink-200">'+im(lead)+'<div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.72))"></div><div class="absolute left-0 right-0 bottom-0 p-4"><span class="tag !text-[#ffb570]">'+esc(lead.tag)+'</span><h1 class="disp font-extrabold text-white text-[21px] leading-[1.18] mt-1">'+esc(lead.title)+'</h1></div></div>'; }
+    document.getElementById('top').innerHTML=news.slice(1,4).map(function(a){return '<a class="flex gap-2.5 py-2.5 border-t border-ink-900/[0.08]" href="'+esc(a.url)+'"><span class="mt-[7px] w-1.5 h-1.5 rounded-full bg-accent-500 flex-none"></span><span class="font-semibold text-[15px] leading-snug">'+esc(a.title)+'</span></a>'}).join('');
+    document.getElementById('listNewsy').innerHTML=rows(news.slice(4,9).length?news.slice(4,9):news.slice(1,5));
+    document.getElementById('listPoradniki').innerHTML=by('poradniki').slice(0,6).map(function(a){return '<a class="snap-start flex-none w-[62%]" href="'+esc(a.url)+'"><span class="block aspect-[4/3] rounded-lg overflow-hidden bg-ink-100">'+im(a).replace('<img','<img class="w-full h-full object-cover"')+'</span><span class="ttl clamp3 block mt-2 !text-[14px]">'+esc(a.title)+'</span><span class="meta block">'+esc(a.readTime)+'</span></a>'}).join('');
+    document.getElementById('listMiejsca').innerHTML=by('miejsca').slice(0,4).map(function(a){return '<a href="'+esc(a.url)+'"><span class="block aspect-square rounded-lg overflow-hidden bg-ink-100">'+im(a).replace('<img','<img class="w-full h-full object-cover"')+'</span><span class="clamp2 block mt-1.5 font-bold text-[13.5px] leading-snug">'+esc(a.title)+'</span></a>'}).join('');
+    document.getElementById('listCiekawostki').innerHTML=rows(by('ciekawostki').slice(0,4));
+  }).catch(function(){});
+
+  // PDF-y do czytania offline (stała lista najnowszych)
+  var O=[['statki-widma','Stół nakryty, łodzi brak: statki, które znaleziono bez załogi'],['pociagi','9289 kilometrów torów i stacja dla jednej uczennicy'],['wyspy-zwierzat','Wyspa królików, wyspa kotów i drogi zamykane dla krabów'],['drogi','Drogi, na których kierownicę trzyma się oburącz']];
+  document.getElementById('listOffline').innerHTML=O.map(function(o){return '<a class="row" href="/do-pobrania/ciekawostki/'+o[0]+'.pdf" download><span class="thumb"><img src="/assets/ciekawostki/'+o[0]+'.jpg" alt="" loading="lazy"></span><span class="min-w-0"><span class="tag !text-ink-500">PDF · 15 min</span><span class="ttl clamp3 block mt-0.5">'+o[1]+'</span></span></a>'}).join('');
+})();
+</script>
+</body>
+</html>
