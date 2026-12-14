@@ -442,5 +442,31 @@
     ],
     "zdjecie": "Pexels 18934706 AXP Photography (główne); 29487501 hayriyenur",
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-14",
+    "slug": "meghalaya-zywe-mosty-z-korzeni-nongriat-indie",
+    "temat": "Indie, Meghalaya: żywe mosty z korzeni figowca (Nongriat, Sohra), zgłoszone do UNESCO",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "oś czasu",
+    "otwarcie": "Rok zerowy wygląda niepozornie.",
+    "ciekawostka": "W badaniu Ludwiga i in. (Scientific Reports, 2019) jeden z mostów po 66 latach wciąż nie był w pełni gotowy; przysłowie Khasi zabrania młodym sadzić figowce (eTropic 2025).",
+    "zrodla": [
+      "https://www.nature.com/articles/s41598-019-48652-w",
+      "https://www.tum.de/en/news-and-events/all-news/press-releases/details/35782",
+      "https://journals.jcu.edu.au/index.php/etropic/article/download/4139/3913/10067",
+      "https://www.cca.qc.ca/en/articles/100326/siej-jri-bramon-and-other-plants",
+      "https://www.meghalayatourism.in/explore/destinations/by-region/khasi-hills/nongriat/",
+      "https://en.wikipedia.org/wiki/Cherrapunji",
+      "https://themeghalayanexpress.com/world-heritage-status-review-for-living-root-bridges-in-2027/"
+    ],
+    "zdjecie": [
+      "Pexels 27820314 Pushkar Sarkar (główne)",
+      "5036291 Shobhit Bajpai",
+      "12233686 Nitesh Mehera",
+      "38488599 Sruthik Koneti"
+    ],
+    "tryb": "AUTO"
   }
 ]
