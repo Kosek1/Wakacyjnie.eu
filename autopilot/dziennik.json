@@ -568,5 +568,27 @@
       "powod": "zwyczaje w kilku krajach, bez jednego miejsca do zarezerwowania"
     },
     "tryb": "Wojtek w rozmowie"
+  },
+  {
+    "data": "2026-12-15",
+    "slug": "peru-ferrocarril-central-4781-m-polak-malinowski-najwyzsza-kolej",
+    "temat": "Ferrocarril Central Andino w Peru: stacja Galera 4781 m, Ticlio 4818 m, linia wytyczona przez polskiego inżyniera Ernesta Malinowskiego, ponad sto lat najwyższa kolej świata",
+    "tag": "Trendy",
+    "kategoria": "ciekawostki",
+    "forma": "pytanie",
+    "otwarcie": "Jak wciągnąć pociąg na wysokość, na której człowiekowi brakuje tchu, i to w XIX wieku?",
+    "ciekawostka": "Stacja Galera w Peru leży na 4781 m n.p.m., a kolej z Limy zaprojektował i nadzorował Polak Ernest Malinowski; przez ponad sto lat była najwyższą koleją świata (potwierdzone w 3 źródłach)",
+    "zrodla": [
+      "https://en.wikipedia.org/wiki/Ferrocarril_Central_Andino",
+      "https://en.wikipedia.org/wiki/Ernest_Malinowski",
+      "https://polonika.pl/en/polonik-tygodnia/centralna-kolej-transandyjska",
+      "https://larepublica.pe/mundo/2026/05/02/el-tren-que-atraviesa-69-tuneles-y-58-puentes-para-subir-a-la-estacion-mas-alta-de-sudamerica-a-casi-5000-metros-en-los-andes-126514"
+    ],
+    "zdjecie": "Pexels 16975510 Braulio Espinoza Sánchez (główne); 36974146 Joshuan Barboza",
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "kolej w Andach bez rezerwowalnej atrakcji GetYourGuide"
+    },
+    "tryb": "AUTO"
   }
 ]
