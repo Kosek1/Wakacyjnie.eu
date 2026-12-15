@@ -546,5 +546,27 @@
       "powod": "news o drodze i rezerwacjach w parku, bez atrakcji do zarezerwowania u partnera"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-15",
+    "slug": "swieta-w-tropikach-koledy-od-wrzesnia-junkanoo-wigilia-na-plazy",
+    "temat": "Święta w tropikach: Filipiny (sezon od 1 września, parol, Giant Lantern Festival, Simbang Gabi), Junkanoo na Bahamach (26.12 i 1.01, UNESCO 2023), Australia (grill, Carols by Candlelight od 1938)",
+    "tag": "Zwyczaje",
+    "kategoria": "ciekawostki",
+    "forma": "trzy rzeczy",
+    "otwarcie": "Choinka stoi w salonie od września, a kolędy lecą w radiu, kiedy w Polsce jeszcze kopie się ziemniaki.",
+    "ciekawostka": "Filipiny świętują Boże Narodzenie ponad cztery miesiące, od 1 września",
+    "zrodla": [
+      "https://www.cnbc.com/2021/12/21/philippines-the-longest-christmas-celebrations-in-the-world-.html",
+      "https://ich.unesco.org/en/decisions/18.COM/8.B.22",
+      "https://bahamas.gov.bs/wps/wcm/connect/MOF_Content/internet/The+Government/Residents/Culture/Junkanoo",
+      "https://carols.visionaustralia.org/about-us/our-history"
+    ],
+    "zdjecie": "Pexels 9523768 Karen Laårk Boshoff (główne); 36740657 Ryan Verances",
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "zwyczaje w kilku krajach, bez jednego miejsca do zarezerwowania"
+    },
+    "tryb": "Wojtek w rozmowie"
   }
 ]
