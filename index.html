@@ -328,8 +328,8 @@
   .dm-img.is-on{ opacity:1; animation: dmDrift 26s var(--ease-in-out) infinite alternate; }
   @keyframes dmDrift{ from{ transform: scale(1.04) translate(0,0); } to{ transform: scale(1.14) translate(-1.5%,-1%); } }
   .dm-scrim{ position:absolute; inset:0; background:
-      linear-gradient(0deg, rgba(14,19,27,.92) 0%, rgba(14,19,27,.55) 42%, rgba(14,19,27,.05) 75%),
-      linear-gradient(90deg, rgba(14,19,27,.45) 0%, rgba(14,19,27,0) 60%); }
+      linear-gradient(0deg, rgba(9,42,45,.92) 0%, rgba(9,42,45,.55) 42%, rgba(9,42,45,.05) 75%),
+      linear-gradient(90deg, rgba(9,42,45,.45) 0%, rgba(9,42,45,0) 60%); }
   .stamp{
     position:relative; width:96px; flex:0 0 auto; padding:7px 7px 6px; background:#f7f5f0; color:#1d2735; text-align:left;
     -webkit-mask: radial-gradient(circle 3.4px at center, #0000 96%, #000) -5px -5px / 10px 10px round, linear-gradient(#000 0 0) 4px 4px / calc(100% - 8px) calc(100% - 8px) no-repeat;
@@ -349,10 +349,10 @@
   /* Ciekawostki: jasny, ciepły panel + stosik polaroidów z podróży */
   .dc-photo{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 55%; }
   .dc-scrim{ position:absolute; inset:0; pointer-events:none;
-    background: linear-gradient(180deg, rgba(16,32,42,.55) 0%, rgba(16,32,42,.35) 55%, rgba(16,32,42,.15) 100%); }
+    background: linear-gradient(180deg, rgba(9,42,45,.55) 0%, rgba(9,42,45,.35) 55%, rgba(9,42,45,.15) 100%); }
   @media (min-width:1024px){
     .dc-scrim{ background:
-      linear-gradient(90deg, rgba(14,30,40,.78) 0%, rgba(14,30,40,.55) 40%, rgba(14,30,40,.08) 70%, rgba(14,30,40,0) 100%); }
+      linear-gradient(90deg, rgba(9,42,45,.78) 0%, rgba(9,42,45,.55) 40%, rgba(9,42,45,.08) 70%, rgba(9,42,45,0) 100%); }
   }
   .pol-stage{ position:relative; height:440px; margin:0 8px 28px; }
   @media (min-width:1024px){ .pol-stage{ height:520px; margin:0; } }
@@ -832,14 +832,14 @@
   <!-- CZYTAJ W LOCIE: baner prowadzący do /czytaj-offline.html (tam czytelnik sam wybiera, co pobrać) -->
   <section id="czytaj-w-locie" class="py-12 sm:py-16">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <a href="/czytaj-offline.html#ciekawostki-w-locie" class="of-banner reveal group relative grid lg:grid-cols-[1.15fr_1fr] items-center gap-8 overflow-hidden rounded-[28px] bg-[#141310] text-white p-7 sm:p-10 lg:p-12">
+      <a href="/czytaj-offline.html#ciekawostki-w-locie" class="of-banner reveal group relative grid lg:grid-cols-[1.15fr_1fr] items-center gap-8 overflow-hidden rounded-[28px] bg-[#123d40] text-white p-7 sm:p-10 lg:p-12">
         <span class="of-stars" aria-hidden="true"></span>
-        <span class="pointer-events-none absolute -top-24 -left-16 w-80 h-80 rounded-full bg-[#c65a2e]/25 blur-3xl" aria-hidden="true"></span>
+        <span class="pointer-events-none absolute -top-24 -left-16 w-80 h-80 rounded-full bg-[#ffb570]/25 blur-3xl" aria-hidden="true"></span>
         <span class="relative block">
           <span class="block text-[11px] font-bold uppercase tracking-[.09em] text-[#f0a271]">Czytaj w locie · 21 historii w PDF</span>
           <span class="block mt-3 font-display font-extrabold text-[clamp(1.5rem,2.8vw,2.2rem)] leading-[1.12] tracking-tight">Pobierz w domu, przeczytaj w&nbsp;trybie samolotowym</span>
           <span class="block mt-3 max-w-lg text-[15px] leading-relaxed text-white/70">Statki widma, pociągi przez pół świata, wyspy rządzone przez zwierzęta. Każda historia to 15 minut czytania bez internetu. Wybierz te, które chcesz mieć w telefonie.</span>
-          <span class="of-cta mt-6 inline-flex items-center gap-2 rounded-full bg-white text-[#141310] font-display font-bold text-[14.5px] px-5 py-3">Wybierz historie do pobrania <span aria-hidden="true" class="of-arrow">→</span></span>
+          <span class="of-cta mt-6 inline-flex items-center gap-2 rounded-full bg-white text-[#123d40] font-display font-bold text-[14.5px] px-5 py-3">Wybierz historie do pobrania <span aria-hidden="true" class="of-arrow">→</span></span>
         </span>
         <span class="of-fan relative hidden sm:block h-[200px] lg:h-[240px]" aria-hidden="true">
           <img src="/assets/ciekawostki/pociagi.jpg" alt="" width="960" height="540" loading="lazy" decoding="async" class="of-c of-c1" />
@@ -853,7 +853,7 @@
   <!-- ODKRYWAJ: CIEKAWOSTKI -->
   <section id="odkryj-ciekawostki" class="py-14 sm:py-20">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <div class="reveal dc relative overflow-hidden rounded-[28px] grid lg:grid-cols-[1fr_1fr] items-center bg-[#2d5d6e] text-white" data-facts>
+      <div class="reveal dc relative overflow-hidden rounded-[28px] grid lg:grid-cols-[1fr_1fr] items-center bg-[#123d40] text-white" data-facts>
         <img class="dc-photo" src="https://images.pexels.com/photos/1174732/pexels-photo-1174732.jpeg?auto=compress&cs=tinysrgb&w=1280" srcset="https://images.pexels.com/photos/1174732/pexels-photo-1174732.jpeg?auto=compress&cs=tinysrgb&w=800 800w, https://images.pexels.com/photos/1174732/pexels-photo-1174732.jpeg?auto=compress&cs=tinysrgb&w=1280 1280w, https://images.pexels.com/photos/1174732/pexels-photo-1174732.jpeg?auto=compress&cs=tinysrgb&w=1920 1920w" sizes="(min-width: 1280px) 1216px, 100vw" alt="" loading="lazy" decoding="async" onerror="this.remove()" />
         <div class="dc-scrim" aria-hidden="true"></div>
         <div class="relative z-10 flex flex-col p-7 sm:p-12 lg:p-14">
@@ -1093,7 +1093,7 @@
   <!-- ODKRYWAJ: MIEJSCA -->
   <section id="odkryj-miejsca" class="py-14 sm:py-20">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <div class="reveal dm relative overflow-hidden rounded-[28px] bg-[#1d2735] text-white" data-places>
+      <div class="reveal dm relative overflow-hidden rounded-[28px] bg-[#123d40] text-white" data-places>
         <div class="dm-bg" aria-hidden="true">
           <img class="dm-img is-on" src="https://images.pexels.com/photos/35220450/pexels-photo-35220450.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="" decoding="async" />
           <img class="dm-img" alt="" decoding="async" />
