@@ -87,6 +87,13 @@
   .sec-h h2{ font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:800; font-size:18px; letter-spacing:-.015em; }
   .sec-h h2::before{ content:""; display:inline-block; width:4px; height:15px; background:#c85f1e; border-radius:2px; margin-right:8px; vertical-align:-1px; }
   .sec-h a{ font-size:13px; font-weight:600; color:#c85f1e; }
+  .of-m-stars{ position:absolute; inset:0; pointer-events:none; background-image:
+    radial-gradient(1.4px 1.4px at 14% 24%, rgba(255,255,255,.5) 0, transparent 60%),
+    radial-gradient(1.2px 1.2px at 40% 80%, rgba(255,255,255,.35) 0, transparent 60%),
+    radial-gradient(1.5px 1.5px at 62% 18%, rgba(255,255,255,.5) 0, transparent 60%),
+    radial-gradient(1.2px 1.2px at 88% 70%, rgba(255,255,255,.35) 0, transparent 60%); }
+  .of-m-cta{ transition:transform 160ms cubic-bezier(.23,1,.32,1); }
+  .of-m:active .of-m-cta{ transform:scale(.97); }
   .row{ display:flex; gap:12px; padding:11px 0; border-top:1px solid rgba(28,26,22,.08); }
   .row:first-child{ border-top:0; padding-top:0; }
   .thumb{ flex:none; width:92px; height:66px; border-radius:8px; overflow:hidden; background:#e9e4da; }
@@ -176,8 +183,20 @@
 
     <!-- CZYTAJ OFFLINE -->
     <section class="sec" id="offline">
-      <div class="sec-h"><h2>Czytaj w locie</h2><a href="/czytaj-offline.html">21 historii →</a></div>
-      <div id="listOffline"></div>
+      <a href="/czytaj-offline.html#ciekawostki-w-locie" class="of-m relative block overflow-hidden rounded-2xl bg-[#141310] text-white p-5">
+        <span class="of-m-stars" aria-hidden="true"></span>
+        <span class="relative flex items-center gap-4">
+          <span class="flex-1 min-w-0">
+            <span class="block text-[10.5px] font-bold uppercase tracking-[.09em] text-[#f0a271]">Czytaj w locie · 21 historii</span>
+            <span class="block mt-1.5 disp font-extrabold text-[18px] leading-[1.2]">Pobierz w domu, przeczytaj w&nbsp;samolocie</span>
+            <span class="of-m-cta mt-3.5 inline-flex items-center gap-1.5 rounded-full bg-white text-[#141310] font-bold text-[13.5px] px-4 py-2.5">Wybierz historie <span aria-hidden="true">→</span></span>
+          </span>
+          <span class="relative flex-none w-[92px] h-[96px]" aria-hidden="true">
+            <img src="/assets/ciekawostki/pociagi.jpg" alt="" loading="lazy" class="absolute right-3 top-1 w-[70px] h-[54px] object-cover rounded-lg border-2 border-white rotate-[-8deg]">
+            <img src="/assets/ciekawostki/statki-widma.jpg" alt="" loading="lazy" class="absolute right-0 bottom-1 w-[70px] h-[54px] object-cover rounded-lg border-2 border-white rotate-[6deg] shadow-lg">
+          </span>
+        </span>
+      </a>
     </section>
 
     <!-- CIEKAWOSTKI -->
@@ -246,9 +265,6 @@
     document.getElementById('listCiekawostki').innerHTML=rows(by('ciekawostki').slice(0,4));
   }).catch(function(){});
 
-  // PDF-y do czytania offline (stała lista najnowszych)
-  var O=[['statki-widma','Stół nakryty, łodzi brak: statki, które znaleziono bez załogi'],['pociagi','9289 kilometrów torów i stacja dla jednej uczennicy'],['wyspy-zwierzat','Wyspa królików, wyspa kotów i drogi zamykane dla krabów'],['drogi','Drogi, na których kierownicę trzyma się oburącz']];
-  document.getElementById('listOffline').innerHTML=O.map(function(o){return '<a class="row" href="/do-pobrania/ciekawostki/'+o[0]+'.pdf" download><span class="thumb"><img src="/assets/ciekawostki/'+o[0]+'.jpg" alt="" loading="lazy"></span><span class="min-w-0"><span class="tag !text-ink-500">PDF · 15 min</span><span class="ttl clamp3 block mt-0.5">'+o[1]+'</span></span></a>'}).join('');
 })();
 </script>
 </body>
