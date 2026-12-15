@@ -6,6 +6,7 @@
 <script>
   // telefon: wersja mobilna strony głównej (pełną wersję wymusza ?pelna=1, zapamiętane w tej sesji)
   (function(){ try{
+    if (!/^\/(index(\.html)?)?$/.test(location.pathname)) return; // tylko strona główna — nie artykuły, do których skopiowano <head>
     if (/[?&]pelna=1/.test(location.search)) { sessionStorage.setItem('pelna','1'); return; }
     if (sessionStorage.getItem('pelna') === '1') return;
     if (window.matchMedia('(max-width: 639px)').matches) location.replace('/mobile.html');

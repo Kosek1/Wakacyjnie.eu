@@ -3,14 +3,6 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<script>
-  // telefon: wersja mobilna strony głównej (pełną wersję wymusza ?pelna=1, zapamiętane w tej sesji)
-  (function(){ try{
-    if (/[?&]pelna=1/.test(location.search)) { sessionStorage.setItem('pelna','1'); return; }
-    if (sessionStorage.getItem('pelna') === '1') return;
-    if (window.matchMedia('(max-width: 639px)').matches) location.replace('/mobile.html');
-  }catch(e){} })();
-</script>
 <title>Denali: za 230 mln dolarów zbudowano most, a w 2027 autobusy znów pojadą całą drogą przez park — OgarnijWakacje.pl</title>
 <meta name="description" content="Droga przez Park Narodowy Denali na Alasce, odcięta osuwiskiem w sierpniu 2021 roku, ma w 2027 znów być przejezdna dla autobusów na całej długości 92 mil. Rezerwacje miały ruszyć 1 grudnia." />
 <link rel="canonical" href="https://ogarnijwakacje.pl/" />
