@@ -329,8 +329,8 @@
   .dm-img.is-on{ opacity:1; animation: dmDrift 26s var(--ease-in-out) infinite alternate; }
   @keyframes dmDrift{ from{ transform: scale(1.04) translate(0,0); } to{ transform: scale(1.14) translate(-1.5%,-1%); } }
   .dm-scrim{ position:absolute; inset:0; background:
-      linear-gradient(0deg, rgba(14,19,27,.92) 0%, rgba(14,19,27,.55) 42%, rgba(14,19,27,.05) 75%),
-      linear-gradient(90deg, rgba(14,19,27,.45) 0%, rgba(14,19,27,0) 60%); }
+      linear-gradient(0deg, rgba(9,42,45,.92) 0%, rgba(9,42,45,.55) 42%, rgba(9,42,45,.05) 75%),
+      linear-gradient(90deg, rgba(9,42,45,.45) 0%, rgba(9,42,45,0) 60%); }
   .stamp{
     position:relative; width:96px; flex:0 0 auto; padding:7px 7px 6px; background:#f7f5f0; color:#1d2735; text-align:left;
     -webkit-mask: radial-gradient(circle 3.4px at center, #0000 96%, #000) -5px -5px / 10px 10px round, linear-gradient(#000 0 0) 4px 4px / calc(100% - 8px) calc(100% - 8px) no-repeat;
@@ -350,10 +350,10 @@
   /* Ciekawostki: jasny, ciepły panel + stosik polaroidów z podróży */
   .dc-photo{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 55%; }
   .dc-scrim{ position:absolute; inset:0; pointer-events:none;
-    background: linear-gradient(180deg, rgba(16,32,42,.55) 0%, rgba(16,32,42,.35) 55%, rgba(16,32,42,.15) 100%); }
+    background: linear-gradient(180deg, rgba(9,42,45,.55) 0%, rgba(9,42,45,.35) 55%, rgba(9,42,45,.15) 100%); }
   @media (min-width:1024px){
     .dc-scrim{ background:
-      linear-gradient(90deg, rgba(14,30,40,.78) 0%, rgba(14,30,40,.55) 40%, rgba(14,30,40,.08) 70%, rgba(14,30,40,0) 100%); }
+      linear-gradient(90deg, rgba(9,42,45,.78) 0%, rgba(9,42,45,.55) 40%, rgba(9,42,45,.08) 70%, rgba(9,42,45,0) 100%); }
   }
   .pol-stage{ position:relative; height:440px; margin:0 8px 28px; }
   @media (min-width:1024px){ .pol-stage{ height:520px; margin:0; } }
@@ -593,6 +593,28 @@
   .news-num::before{ content:counter(n, decimal-leading-zero); font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:300; font-size:22px; line-height:1; color:#c7c0b1; font-variant-numeric:tabular-nums; }
   .shelf{ display:flex; gap:1.25rem; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding-inline:1.25rem; scrollbar-width:none; padding-bottom:.25rem; }
   .shelf::-webkit-scrollbar{ display:none; }
+  /* baner „Czytaj w locie” */
+  .of-stars{ position:absolute; inset:0; pointer-events:none; background-image:
+    radial-gradient(1.6px 1.6px at 12% 22%, rgba(255,255,255,.5) 0, transparent 60%),
+    radial-gradient(1.2px 1.2px at 30% 74%, rgba(255,255,255,.35) 0, transparent 60%),
+    radial-gradient(1.8px 1.8px at 46% 14%, rgba(255,255,255,.55) 0, transparent 60%),
+    radial-gradient(1.3px 1.3px at 63% 82%, rgba(255,255,255,.35) 0, transparent 60%),
+    radial-gradient(1.5px 1.5px at 78% 30%, rgba(255,255,255,.5) 0, transparent 60%),
+    radial-gradient(1.2px 1.2px at 92% 64%, rgba(255,255,255,.35) 0, transparent 60%),
+    radial-gradient(1.4px 1.4px at 6% 88%, rgba(255,255,255,.4) 0, transparent 60%); }
+  .of-c{ position:absolute; top:50%; left:50%; width:44%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:14px; border:3px solid #fff; box-shadow:0 18px 40px -12px rgba(0,0,0,.6); transition:transform 420ms cubic-bezier(.23,1,.32,1); }
+  .of-c1{ transform:translate(-118%,-46%) rotate(-8deg); }
+  .of-c2{ transform:translate(18%,-46%) rotate(7deg); }
+  .of-c3{ transform:translate(-50%,-54%) rotate(-1deg); z-index:1; }
+  .of-banner:hover .of-c1{ transform:translate(-124%,-48%) rotate(-11deg); }
+  .of-banner:hover .of-c2{ transform:translate(24%,-48%) rotate(10deg); }
+  .of-banner:hover .of-c3{ transform:translate(-50%,-58%) rotate(0deg); }
+  .of-arrow{ transition:transform 200ms cubic-bezier(.23,1,.32,1); }
+  .of-banner:hover .of-arrow{ transform:translateX(3px); }
+  .of-banner:active .of-cta{ transform:scale(.97); }
+  .of-cta{ transition:transform 160ms cubic-bezier(.23,1,.32,1); }
+  .of-banner:focus-visible{ outline:3px solid #c65a2e; outline-offset:3px; }
+  @media (prefers-reduced-motion: reduce){ .of-c, .of-arrow, .of-cta{ transition:none; } }
   .shelf-card{ flex:0 0 74%; scroll-snap-align:start; }
   @media (min-width:640px){ .shelf-card{ flex-basis:44%; } }
   @media (min-width:1024px){ .shelf{ display:grid; grid-template-columns:repeat(4,1fr); overflow:visible; gap:1.75rem; } }
@@ -808,57 +830,31 @@
     </div>
   </section>
 
-  <!-- CZYTAJ W LOCIE: półka z PDF-ami -->
+  <!-- CZYTAJ W LOCIE: baner prowadzący do /czytaj-offline.html (tam czytelnik sam wybiera, co pobrać) -->
   <section id="czytaj-w-locie" class="py-12 sm:py-16">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <div class="sec-head reveal">
-        <div>
-          <p class="sec-label">Czytaj w locie</p>
-          <h2 class="sec-title">Pobierz w domu, przeczytaj w trybie samolotowym</h2>
-        </div>
-        <a class="more-link" href="/czytaj-offline.html">Wszystkie 21 historii <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="shelf -mx-5 px-5 sm:mx-0 sm:px-0 mt-6">
-        <a href="/do-pobrania/ciekawostki/statki-widma.pdf" download class="shelf-card group">
-          <span class="block relative aspect-[4/3] overflow-hidden rounded-xl bg-ink-900">
-            <img src="/assets/ciekawostki/statki-widma.jpg" alt="Zardzewiały wrak statku na zaśnieżonym brzegu" width="960" height="540" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
-          </span>
-          <span class="kicker mt-3.5">PDF · 15 min czytania</span>
-          <span class="block mt-1.5 font-display font-bold text-[16px] leading-[1.3] text-ink-950 group-hover:underline decoration-1 underline-offset-[3px]">Stół nakryty, łodzi brak: statki, które znaleziono bez załogi</span>
-          <span class="block mt-1.5 text-[13.5px] leading-relaxed text-ink-500">Mary Celeste, Joyita i katamaran z włączonym laptopem.</span>
-        </a>
-        <a href="/do-pobrania/ciekawostki/pociagi.pdf" download class="shelf-card group">
-          <span class="block relative aspect-[4/3] overflow-hidden rounded-xl bg-ink-900">
-            <img src="/assets/ciekawostki/pociagi.jpg" alt="Czerwony pociąg na górskiej trasie w Szwajcarii" width="960" height="540" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
-          </span>
-          <span class="kicker mt-3.5">PDF · 15 min czytania</span>
-          <span class="block mt-1.5 font-display font-bold text-[16px] leading-[1.3] text-ink-950 group-hover:underline decoration-1 underline-offset-[3px]">9289 kilometrów torów i stacja dla jednej uczennicy</span>
-          <span class="block mt-1.5 text-[13.5px] leading-relaxed text-ink-500">Transsyberyjska, pociąg do Lhasy i targ na torach.</span>
-        </a>
-        <a href="/do-pobrania/ciekawostki/wyspy-zwierzat.pdf" download class="shelf-card group">
-          <span class="block relative aspect-[4/3] overflow-hidden rounded-xl bg-ink-900">
-            <img src="/assets/ciekawostki/wyspy-zwierzat.jpg" alt="Dziki królik siedzący na trawie" width="960" height="540" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
-          </span>
-          <span class="kicker mt-3.5">PDF · 15 min czytania</span>
-          <span class="block mt-1.5 font-display font-bold text-[16px] leading-[1.3] text-ink-950 group-hover:underline decoration-1 underline-offset-[3px]">Wyspa królików, wyspa kotów i drogi zamykane dla krabów</span>
-          <span class="block mt-1.5 text-[13.5px] leading-relaxed text-ink-500">Miejsca, w których to zwierzęta ustalają zasady.</span>
-        </a>
-        <a href="/do-pobrania/ciekawostki/drogi.pdf" download class="shelf-card group">
-          <span class="block relative aspect-[4/3] overflow-hidden rounded-xl bg-ink-900">
-            <img src="/assets/ciekawostki/drogi.jpg" alt="Kręta droga z serpentynami w Alpach" width="960" height="540" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
-          </span>
-          <span class="kicker mt-3.5">PDF · 15 min czytania</span>
-          <span class="block mt-1.5 font-display font-bold text-[16px] leading-[1.3] text-ink-950 group-hover:underline decoration-1 underline-offset-[3px]">Drogi, na których kierownicę trzyma się oburącz</span>
-          <span class="block mt-1.5 text-[13.5px] leading-relaxed text-ink-500">Od boliwijskiej Drogi Śmierci po Transfogaraską.</span>
-        </a>
-      </div>
+      <a href="/czytaj-offline.html#ciekawostki-w-locie" class="of-banner reveal group relative grid lg:grid-cols-[1.15fr_1fr] items-center gap-8 overflow-hidden rounded-[28px] bg-[#123d40] text-white p-7 sm:p-10 lg:p-12">
+        <span class="of-stars" aria-hidden="true"></span>
+        <span class="pointer-events-none absolute -top-24 -left-16 w-80 h-80 rounded-full bg-[#ffb570]/25 blur-3xl" aria-hidden="true"></span>
+        <span class="relative block">
+          <span class="block text-[11px] font-bold uppercase tracking-[.09em] text-[#f0a271]">Czytaj w locie · 21 historii w PDF</span>
+          <span class="block mt-3 font-display font-extrabold text-[clamp(1.5rem,2.8vw,2.2rem)] leading-[1.12] tracking-tight">Pobierz w domu, przeczytaj w&nbsp;trybie samolotowym</span>
+          <span class="block mt-3 max-w-lg text-[15px] leading-relaxed text-white/70">Statki widma, pociągi przez pół świata, wyspy rządzone przez zwierzęta. Każda historia to 15 minut czytania bez internetu. Wybierz te, które chcesz mieć w telefonie.</span>
+          <span class="of-cta mt-6 inline-flex items-center gap-2 rounded-full bg-white text-[#123d40] font-display font-bold text-[14.5px] px-5 py-3">Wybierz historie do pobrania <span aria-hidden="true" class="of-arrow">→</span></span>
+        </span>
+        <span class="of-fan relative hidden sm:block h-[200px] lg:h-[240px]" aria-hidden="true">
+          <img src="/assets/ciekawostki/pociagi.jpg" alt="" width="960" height="540" loading="lazy" decoding="async" class="of-c of-c1" />
+          <img src="/assets/ciekawostki/wyspy-zwierzat.jpg" alt="" width="960" height="540" loading="lazy" decoding="async" class="of-c of-c2" />
+          <img src="/assets/ciekawostki/statki-widma.jpg" alt="" width="960" height="540" loading="lazy" decoding="async" class="of-c of-c3" />
+        </span>
+      </a>
     </div>
   </section>
 
   <!-- ODKRYWAJ: CIEKAWOSTKI -->
   <section id="odkryj-ciekawostki" class="py-14 sm:py-20">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <div class="reveal dc relative overflow-hidden rounded-[28px] grid lg:grid-cols-[1fr_1fr] items-center bg-[#2d5d6e] text-white" data-facts>
+      <div class="reveal dc relative overflow-hidden rounded-[28px] grid lg:grid-cols-[1fr_1fr] items-center bg-[#123d40] text-white" data-facts>
         <img class="dc-photo" src="https://images.pexels.com/photos/1174732/pexels-photo-1174732.jpeg?auto=compress&cs=tinysrgb&w=1280" srcset="https://images.pexels.com/photos/1174732/pexels-photo-1174732.jpeg?auto=compress&cs=tinysrgb&w=800 800w, https://images.pexels.com/photos/1174732/pexels-photo-1174732.jpeg?auto=compress&cs=tinysrgb&w=1280 1280w, https://images.pexels.com/photos/1174732/pexels-photo-1174732.jpeg?auto=compress&cs=tinysrgb&w=1920 1920w" sizes="(min-width: 1280px) 1216px, 100vw" alt="" loading="lazy" decoding="async" onerror="this.remove()" />
         <div class="dc-scrim" aria-hidden="true"></div>
         <div class="relative z-10 flex flex-col p-7 sm:p-12 lg:p-14">
@@ -885,46 +881,6 @@
           </a>
         </div>
         <div class="pol-stage relative z-10" data-f-stack data-swap aria-hidden="true"><figure class="pol" data-pos="2"><span class="pol-photo"><img src="https://images.pexels.com/photos/9857650/pexels-photo-9857650.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="" loading="lazy" decoding="async" draggable="false" /></span><figcaption class="pol-cap">Kolorowy gejzer w Nevadzie to nie cud natury, tylko pamiątka po wierceniu z 1964 roku</figcaption></figure><figure class="pol" data-pos="1"><span class="pol-photo"><img src="https://images.pexels.com/photos/12909463/pexels-photo-12909463.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="" loading="lazy" decoding="async" draggable="false" /></span><figcaption class="pol-cap">Poczta na Antarktydzie</figcaption></figure><figure class="pol" data-pos="0"><span class="pol-photo"><img src="https://images.pexels.com/photos/20674720/pexels-photo-20674720.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="" loading="lazy" decoding="async" draggable="false" /></span><figcaption class="pol-cap">W 1950 roku słonica wyskoczyła z wiszącej kolejki do rzeki</figcaption></figure></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ODKRYWAJ: MIEJSCA -->
-  <section id="odkryj-miejsca" class="py-14 sm:py-20">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <div class="reveal dm relative overflow-hidden rounded-[28px] bg-[#1d2735] text-white" data-places>
-        <div class="dm-bg" aria-hidden="true">
-          <img class="dm-img is-on" src="https://images.pexels.com/photos/35220450/pexels-photo-35220450.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="" decoding="async" />
-          <img class="dm-img" alt="" decoding="async" />
-        </div>
-        <div class="dm-scrim" aria-hidden="true"></div>
-        <div class="relative z-10 flex flex-col justify-end min-h-[600px] sm:min-h-[620px] p-7 sm:p-12 lg:p-14">
-          <div class="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-10 items-end">
-            <div class="max-w-2xl min-w-0">
-              <p class="inline-flex items-center gap-2 text-[13px] font-medium text-[#f6c4a0] mb-4">
-                <i data-lucide="map-pin" class="w-4 h-4"></i>
-                Miejsca, które warto zobaczyć
-              </p>
-              <h2 data-p-title data-swap class="font-display font-extrabold text-[clamp(1.75rem,3.6vw,2.85rem)] leading-[1.08] tracking-[-0.025em] text-white mb-4">Deadvlei w Namibii: martwy las na białym dnie, wydma 325 m i spór o wiek drzew</h2>
-              <p data-p-excerpt data-swap class="text-white/80 text-[15.5px] leading-[1.65] max-w-[36rem] mb-3">Białe dno z czarnymi drzewami, wydma wysoka na 325 metrów i źródła, które nie zgadzają się, ile lat mają drzewa. Sossusvlei i Deadvlei z mapką dojazdu i kalendarzem upałów.</p>
-              <p data-p-meta data-swap class="text-white/55 text-[13px] mb-8">6 min czytania</p>
-              <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
-                <a data-p-link href="/artykuly/deadvlei-namibia-sossusvlei-martwy-las-big-daddy-kiedy-jechac.html" class="btn-sig">
-                  Czytaj o tym miejscu
-                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
-                <a href="/miejsca.html" class="group inline-flex items-center gap-1.5 text-[14px] font-semibold text-white/85 hover:text-white transition-colors duration-200">
-                  <span>Wszystkie miejsca (<span data-count="miejsca">38</span>)</span>
-                  <i data-lucide="chevron-right" class="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5"></i>
-                </a>
-              </div>
-            </div>
-            <div class="min-w-0">
-              <p class="text-[12px] text-white/55 mb-3 lg:text-right">Wybierz kolejne miejsce</p>
-              <div data-p-stamps class="flex lg:grid lg:grid-cols-2 gap-3" role="group" aria-label="Wybierz miejsce"><button type="button" class="stamp pressable" aria-label="Deadvlei w Namibii: martwy las na białym dnie, wydma 325 m i spór o wiek drzew" aria-pressed="true"><img src="https://images.pexels.com/photos/35220450/pexels-photo-35220450.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=240" alt="" loading="lazy" decoding="async" /><span class="stamp-cap">Deadvlei w Namibii</span></button><button type="button" class="stamp pressable" aria-label="Kambodża poza Angkor Wat: rzeka, która zawraca, pieprz z Kampotu i wyspa Koh Rong" aria-pressed="false"><img src="https://images.pexels.com/photos/19063414/pexels-photo-19063414.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=240" alt="" loading="lazy" decoding="async" /><span class="stamp-cap">Kambodża poza Angkor Wat</span></button><button type="button" class="stamp pressable" aria-label="Hallstatt: 740 mieszkańców, ponad milion turystów i kopalnia soli starsza niż piramidy" aria-pressed="false"><img src="https://images.pexels.com/photos/356807/pexels-photo-356807.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=240" alt="" loading="lazy" decoding="async" /><span class="stamp-cap">Hallstatt</span></button><button type="button" class="stamp pressable" aria-label="Lençóis Maranhenses: wydmy, na których pada 1200 mm deszczu i co roku rodzą się laguny" aria-pressed="false"><img src="https://images.pexels.com/photos/27688572/pexels-photo-27688572.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=240" alt="" loading="lazy" decoding="async" /><span class="stamp-cap">Lençóis Maranhenses</span></button></div>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -1128,6 +1084,46 @@
             <div class="leading-tight">
               <div class="text-[10.5px] font-bold text-ink-950">Lista pakowania</div>
               <div class="text-[9.5px] text-ink-500">8/8 gotowe</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ODKRYWAJ: MIEJSCA -->
+  <section id="odkryj-miejsca" class="py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="reveal dm relative overflow-hidden rounded-[28px] bg-[#123d40] text-white" data-places>
+        <div class="dm-bg" aria-hidden="true">
+          <img class="dm-img is-on" src="https://images.pexels.com/photos/35220450/pexels-photo-35220450.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="" decoding="async" />
+          <img class="dm-img" alt="" decoding="async" />
+        </div>
+        <div class="dm-scrim" aria-hidden="true"></div>
+        <div class="relative z-10 flex flex-col justify-end min-h-[600px] sm:min-h-[620px] p-7 sm:p-12 lg:p-14">
+          <div class="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-10 items-end">
+            <div class="max-w-2xl min-w-0">
+              <p class="inline-flex items-center gap-2 text-[13px] font-medium text-[#f6c4a0] mb-4">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+                Miejsca, które warto zobaczyć
+              </p>
+              <h2 data-p-title data-swap class="font-display font-extrabold text-[clamp(1.75rem,3.6vw,2.85rem)] leading-[1.08] tracking-[-0.025em] text-white mb-4">Deadvlei w Namibii: martwy las na białym dnie, wydma 325 m i spór o wiek drzew</h2>
+              <p data-p-excerpt data-swap class="text-white/80 text-[15.5px] leading-[1.65] max-w-[36rem] mb-3">Białe dno z czarnymi drzewami, wydma wysoka na 325 metrów i źródła, które nie zgadzają się, ile lat mają drzewa. Sossusvlei i Deadvlei z mapką dojazdu i kalendarzem upałów.</p>
+              <p data-p-meta data-swap class="text-white/55 text-[13px] mb-8">6 min czytania</p>
+              <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
+                <a data-p-link href="/artykuly/deadvlei-namibia-sossusvlei-martwy-las-big-daddy-kiedy-jechac.html" class="btn-sig">
+                  Czytaj o tym miejscu
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+                <a href="/miejsca.html" class="group inline-flex items-center gap-1.5 text-[14px] font-semibold text-white/85 hover:text-white transition-colors duration-200">
+                  <span>Wszystkie miejsca (<span data-count="miejsca">38</span>)</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5"></i>
+                </a>
+              </div>
+            </div>
+            <div class="min-w-0">
+              <p class="text-[12px] text-white/55 mb-3 lg:text-right">Wybierz kolejne miejsce</p>
+              <div data-p-stamps class="flex lg:grid lg:grid-cols-2 gap-3" role="group" aria-label="Wybierz miejsce"><button type="button" class="stamp pressable" aria-label="Deadvlei w Namibii: martwy las na białym dnie, wydma 325 m i spór o wiek drzew" aria-pressed="true"><img src="https://images.pexels.com/photos/35220450/pexels-photo-35220450.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=240" alt="" loading="lazy" decoding="async" /><span class="stamp-cap">Deadvlei w Namibii</span></button><button type="button" class="stamp pressable" aria-label="Kambodża poza Angkor Wat: rzeka, która zawraca, pieprz z Kampotu i wyspa Koh Rong" aria-pressed="false"><img src="https://images.pexels.com/photos/19063414/pexels-photo-19063414.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=240" alt="" loading="lazy" decoding="async" /><span class="stamp-cap">Kambodża poza Angkor Wat</span></button><button type="button" class="stamp pressable" aria-label="Hallstatt: 740 mieszkańców, ponad milion turystów i kopalnia soli starsza niż piramidy" aria-pressed="false"><img src="https://images.pexels.com/photos/356807/pexels-photo-356807.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=240" alt="" loading="lazy" decoding="async" /><span class="stamp-cap">Hallstatt</span></button><button type="button" class="stamp pressable" aria-label="Lençóis Maranhenses: wydmy, na których pada 1200 mm deszczu i co roku rodzą się laguny" aria-pressed="false"><img src="https://images.pexels.com/photos/27688572/pexels-photo-27688572.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=240" alt="" loading="lazy" decoding="async" /><span class="stamp-cap">Lençóis Maranhenses</span></button></div>
             </div>
           </div>
         </div>
