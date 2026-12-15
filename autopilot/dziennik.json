@@ -520,5 +520,31 @@
       "cmp": "www_disneyland_paris_czy_tropical_islands_dwa_parki_dla_polakow"
     },
     "tryb": "PR"
+  },
+  {
+    "data": "2026-12-15",
+    "slug": "denali-alaska-most-pretty-rocks-autobusy-cala-droga-2027",
+    "temat": "Denali (Alaska): most Pretty Rocks za ok. 230 mln USD, pełna obsługa autobusowa drogi parkowej w 2027, rezerwacje na lato 2027 od 1.12.2026, Eielson zamknięty od 2027",
+    "tag": "Natura",
+    "kategoria": "newsy",
+    "wariant": "1 Przewodnik",
+    "otwarcie": "Droga przez Park Narodowy Denali na Alasce, odcięta osuwiskiem w sierpniu 2021 roku, ma latem 2027 znów dojść do swojego końca.",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://www.nps.gov/dena/learn/news/pretty-rocks-bridge-complete-090226.htm",
+      "https://www.nps.gov/dena/planyourvisit/conditions.htm",
+      "https://www.nps.gov/dena/planyourvisit/basicinfo.htm",
+      "https://www.nps.gov/dena/planyourvisit/kennels.htm",
+      "https://www.nps.gov/dena/blogs/august-28-2026.htm",
+      "https://alaskapublic.org/news/outdoors/2026-09-04/with-pretty-rocks-bridge-completed-full-road-use-in-alaskas-denali-national-park-set-to-resume",
+      "https://www.travelalaska.com/explore-alaska/articles/denali-national-park-road-reopening-2027-what-visitors-need-know",
+      "https://www.afar.com/magazine/denali-national-parks-only-road-to-fully-reopen"
+    ],
+    "zdjecie": "Pexels 14929764 Dean Chen (główne); 20420758 Lindsey Willard",
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "news o drodze i rezerwacjach w parku, bez atrakcji do zarezerwowania u partnera"
+    },
+    "tryb": "AUTO"
   }
 ]
