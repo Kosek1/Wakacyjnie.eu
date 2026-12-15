@@ -47,6 +47,9 @@ def _fix_internal_links(block):
 
 
 HEAD = _extract(INDEX_HTML, "<head>", "</head>")
+# Przekierowanie telefonów na /mobile.html dotyczy tylko strony głównej.
+# Skopiowane do artykułu odsyłało czytelnika z newsa na stronę główną.
+HEAD = re.sub(r"<script>(?:(?!</script>).)*?mobile\.html(?:(?!</script>).)*?</script>\s*", "", HEAD, flags=re.S)
 HEADER = _fix_internal_links(_extract(INDEX_HTML, '<header id="site-header"', "</header>"))
 FOOTER = _fix_internal_links(_extract(INDEX_HTML, '<footer class="border-t', "</footer>"))
 
