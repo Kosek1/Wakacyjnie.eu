@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>
+  // telefon: wersja mobilna strony głównej (pełną wersję wymusza ?pelna=1, zapamiętane w tej sesji)
+  (function(){ try{
+    if (!/^\/(index(\.html)?)?$/.test(location.pathname)) return; // tylko strona główna — nie artykuły, do których skopiowano <head>
+    if (/[?&]pelna=1/.test(location.search)) { sessionStorage.setItem('pelna','1'); return; }
+    if (sessionStorage.getItem('pelna') === '1') return;
+    if (window.matchMedia('(max-width: 639px)').matches) location.replace('/mobile.html');
+  }catch(e){} })();
+</script>
+<title>Jezioro Kaindy w Kazachstanie: zatopiony las, którego historię przepisały słoje drzew — OgarnijWakacje.pl</title>
+<meta name="description" content="W Tienszanie, na 2000 m n.p.m., świerki stoją w turkusowej wodzie. Przewodniki mówią, że utopiło je trzęsienie ziemi z 1911 roku, ale słoje drzew wskazują na 1889." />
+<link rel="canonical" href="https://ogarnijwakacje.pl/" />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<meta name="impact-site-verification" content="eac70558-fdec-4e3d-9897-d2bd83044a36" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+          display: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui'],
+        },
+        colors: {
+          ink: {
+            950: '#141310',
+            900: '#1c1a16',
+            800: '#2a2722',
+            700: '#3e3a32',
+            600: '#5c5648',
+            500: '#7a7364',
+            400: '#a39c8c',
+            300: '#c7c0b1',
+            200: '#e2ddd0',
+            100: '#efebe1',
+            50: '#faf8f3',
+          },
+          accent: {
+            50: '#fff4e9',
+            100: '#ffe2c4',
+            300: '#ffb570',
+            500: '#e8752e',
+            600: '#c85f1e',
+            700: '#a14a17',
+          },
+          leaf: {
+            500: '#3f6a52',
+            600: '#345a44',
+          },
+          teal: {
+            50: '#eaf7f6',
+            100: '#cdeeec',
+            500: '#4fb8b3',
+            600: '#3b9a95',
+          },
+        },
+        boxShadow: {
+          soft: '0 1px 2px rgba(20,19,16,0.04), 0 12px 28px -8px rgba(20,19,16,0.10)',
+          softer: '0 1px 1px rgba(20,19,16,0.03), 0 6px 16px -6px rgba(20,19,16,0.08)',
+          lifted: '0 30px 70px -20px rgba(20,19,16,0.35)',
+        },
+        transitionTimingFunction: {
+          out: 'cubic-bezier(0.23, 1, 0.32, 1)',
+          inout: 'cubic-bezier(0.77, 0, 0.175, 1)',
+        },
+        borderRadius: {
+          '4xl': '2rem',
+        },
+      },
+    },
+  };
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+<style>
+  :root{
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  }
+  html{ scroll-behavior: smooth; }
+  body{ font-family:'Inter', sans-serif; background:#faf8f3; }
+  h1,h2,h3,h4,h5,.font-display{ font-family:'Plus Jakarta Sans', sans-serif; }
+
+  ::selection{ background:#ffb570; color:#1c1a16; }
+
+  /* focus ring — visible, calm */
+  a:focus-visible, button:focus-visible, input:focus-visible{
+    outline: 2px solid #e8752e;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* reveal-on-scroll */
+  .reveal{ opacity:0; transform: translateY(14px); transition: opacity 620ms var(--ease-out), transform 620ms var(--ease-out); }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+
+  /* cookie consent banner */
+  #cookieBanner{ opacity:0; transform: translateY(16px); transition: opacity 260ms var(--ease-out), transform 260ms var(--ease-out); }
+  #cookieBanner.in{ opacity:1; transform: translateY(0); }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .reveal{ transition: opacity 200ms ease !important; transform:none !important; }
+    *{ animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+
+  /* press feedback for interactive controls */
+  .pressable{ transition: transform 160ms var(--ease-out); }
+  .pressable:active{ transform: scale(0.97); }
+
+  /* range slider */
+  input[type="range"]{ -webkit-appearance:none; appearance:none; width:100%; height:4px; border-radius:99px; background:#e2ddd0; outline:none; }
+  input[type="range"]::-webkit-slider-thumb{
+    -webkit-appearance:none; appearance:none; width:18px; height:18px; border-radius:50%;
+    background:#e8752e; border:3px solid #fff; box-shadow:0 1px 4px rgba(20,19,16,0.35);
+    cursor:pointer; transition: transform 160ms var(--ease-out);
+  }
+  input[type="range"]:active::-webkit-slider-thumb{ transform: scale(1.15); }
+  input[type="range"]::-moz-range-thumb{
+    width:16px; height:16px; border-radius:50%; background:#e8752e; border:3px solid #fff;
+    box-shadow:0 1px 4px rgba(20,19,16,0.35); cursor:pointer;
+  }
+
+  /* ranking bars */
+
+  /* quiz */
+  .quiz-step{ display:none; }
+  .quiz-step.active{ display:block; }
+  .quiz-result-panel{ display:none; }
+  .quiz-result-panel.active{ display:grid; }
+
+  /* showcase tabs */
+  .app-screen{ position:absolute; inset:0; opacity:0; transform: scale(1.02); filter: blur(6px); transition: opacity 480ms var(--ease-in-out), transform 480ms var(--ease-in-out), filter 480ms var(--ease-in-out); pointer-events:none; }
+  .app-screen.active{ opacity:1; transform: scale(1); filter: blur(0); pointer-events:auto; }
+  .showcase-progress > div{ height:100%; width:0%; background:#ffb570; }
+  .showcase-progress > div.filling{ animation: fillbar 5000ms linear forwards; }
+  .showcase-progress > div.filled{ width:100%; }
+  @keyframes fillbar{ from{ width:0%; } to{ width:100%; } }
+
+  /* mobile menu */
+  #mobileMenu{ transform: translateY(-8px); opacity:0; pointer-events:none; transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out); }
+  #mobileMenu.open{ transform: translateY(0); opacity:1; pointer-events:auto; }
+
+  .trip-card{ background-size:cover; background-position:center; }
+  .glass-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+
+  /* subtle float animation for hero decorative chips */
+  @keyframes floaty{ 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-8px); } }
+  .float-slow{ animation: floaty 6s var(--ease-in-out) infinite; }
+  .float-slower{ animation: floaty 8s var(--ease-in-out) infinite; animation-delay: .8s; }
+
+  /* "Poznaj aplikację" nav item — tiny phone + palm duo that wakes up on hover */
+  .app-nav-icons{ transform-origin: bottom left; }
+  .app-nav-phone, .app-nav-palm{
+    transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+  }
+  @media (hover: hover) and (pointer: fine){
+    .app-nav-link:hover .app-nav-phone{ transform: translateY(-3px) rotate(-8deg); box-shadow: 0 3px 8px rgba(232,117,46,0.22); }
+    .app-nav-link:hover .app-nav-palm{ transform: translateY(-4px) rotate(10deg); }
+    .app-nav-link:active .app-nav-phone{ transform: translateY(-1px) rotate(-4deg) scale(0.95); }
+    .app-nav-link:active .app-nav-palm{ transform: translateY(-2px) rotate(6deg) scale(0.95); }
+  }
+
+  /* flying parrot decoration in the hero background */
+  .parrot-fly{ position:absolute; left:-10%; top:58%; filter: drop-shadow(0 6px 10px rgba(20,19,16,0.18)); animation: parrotFly 22s var(--ease-in-out) infinite; }
+  @keyframes parrotFly{
+    0%   { left:-10%; top:60%; transform: translateY(0) rotate(-4deg); }
+    20%  { left:18%;  top:38%; transform: translateY(-14px) rotate(2deg); }
+    45%  { left:50%;  top:20%; transform: translateY(8px) rotate(-3deg); }
+    70%  { left:80%;  top:34%; transform: translateY(-10px) rotate(3deg); }
+    100% { left:112%; top:18%; transform: translateY(0) rotate(-4deg); }
+  }
+
+  /* animated weather badge icon */
+  #weatherBadgeIcon svg{ overflow: visible; }
+  .wx-sun{ transform-origin: 16px 16px; animation: wxSpin 26s linear infinite; }
+  @keyframes wxSpin{ to{ transform: rotate(360deg); } }
+  .wx-glow{ animation: wxGlow 3.2s var(--ease-in-out) infinite; transform-origin: 16px 16px; }
+  @keyframes wxGlow{ 0%,100%{ opacity:.55; transform: scale(1); } 50%{ opacity:.9; transform: scale(1.12); } }
+  .wx-cloud{ animation: wxSway 6s var(--ease-in-out) infinite; transform-origin: 16px 20px; }
+  @keyframes wxSway{ 0%,100%{ transform: translateX(-1.5px); } 50%{ transform: translateX(1.5px); } }
+  .wx-drop{ animation: wxDrop 1.3s linear infinite; }
+  @keyframes wxDrop{ 0%{ transform: translateY(-2px); opacity:0; } 25%{ opacity:1; } 90%{ opacity:0; } 100%{ transform: translateY(7px); opacity:0; } }
+  .wx-flake{ animation: wxFlake 2.6s linear infinite; }
+  @keyframes wxFlake{ 0%{ transform: translate(0,-2px); opacity:0; } 20%{ opacity:1; } 90%{ opacity:0; } 100%{ transform: translate(2px,8px); opacity:0; } }
+  .wx-fog-line{ animation: wxFog 3.4s var(--ease-in-out) infinite; }
+  @keyframes wxFog{ 0%,100%{ transform: translateX(-1.5px); opacity:.55; } 50%{ transform: translateX(1.5px); opacity:1; } }
+  .wx-bolt{ animation: wxBolt 2s ease-in-out infinite; }
+  @keyframes wxBolt{ 0%,45%,100%{ opacity:.35; } 50%,58%{ opacity:1; } 65%{ opacity:.35; } }
+
+  /* vintage postcard treatment for the hero card */
+  .postcard-card{
+    position:relative;
+    background:
+      radial-gradient(ellipse at center, transparent 60%, rgba(120,86,38,.05) 100%),
+      radial-gradient(circle at 18% 28%, rgba(120,86,38,.035) 0, transparent 3px) 0 0/150px 150px,
+      radial-gradient(circle at 66% 74%, rgba(120,86,38,.03) 0, transparent 3px) 0 0/170px 170px,
+      radial-gradient(circle at 82% 18%, rgba(120,86,38,.035) 0, transparent 3px) 0 0/130px 130px,
+      radial-gradient(circle at 30% 88%, rgba(120,86,38,.03) 0, transparent 3px) 0 0/190px 190px,
+      #ffffff;
+    box-shadow: 0 0 0 2px #b8863f, 0 0 0 8px #ffffff, 0 0 0 10px #b8863f, 0 25px 70px -20px rgba(20,19,16,.35);
+  }
+  .postcard-corner{ position:absolute; width:30px; height:30px; opacity:.85; z-index:1; }
+  .postcard-watermark{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none; opacity:.06; z-index:-1; }
+  .postcard-stamp{
+    position:absolute; top:18px; right:18px; width:78px; z-index:2;
+    background:#ffffff; border:2px dashed #b8863f; border-radius:2px;
+    padding:8px 6px 7px; text-align:center; transform:rotate(6deg);
+    box-shadow: 2px 3px 6px rgba(70,45,15,.25);
+  }
+  .postcard-postmark{
+    position:absolute; top:40px; right:66px; z-index:3; width:82px; height:82px;
+    opacity:.8; transform:rotate(-12deg); mix-blend-mode:multiply; pointer-events:none;
+  }
+
+  /* WINTER 2026 destinations — bento grid */
+  .winter-card{ position:relative; border-radius:1.75rem; overflow:hidden; background:#0b1830; box-shadow: 0 1px 1px rgba(20,19,16,0.03), 0 6px 16px -6px rgba(20,19,16,0.08); transition: transform 420ms var(--ease-out), box-shadow 420ms var(--ease-out), opacity 380ms var(--ease-out); }
+  .winter-card:hover{ transform: translateY(-6px); box-shadow: 0 25px 60px -20px rgba(11,24,48,0.45); }
+  .winter-card img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform 700ms var(--ease-out); }
+  .winter-card:hover img{ transform: scale(1.07); }
+  .winter-card .winter-scrim{ position:absolute; inset:0; background: linear-gradient(180deg, rgba(11,20,38,0.05) 0%, rgba(11,20,38,0.18) 42%, rgba(8,15,30,0.92) 100%); }
+  .winter-card .winter-ring{ position:absolute; inset:0; border-radius:1.75rem; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.14); transition: box-shadow 420ms var(--ease-out); pointer-events:none; }
+  .winter-card:hover .winter-ring{ box-shadow: inset 0 0 0 1.5px rgba(255,181,112,0.55); }
+  .winter-card.is-hidden{ opacity:0; transform: scale(0.94); pointer-events:none; }
+  .winter-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22); }
+  .winter-cta{ transition: transform 280ms var(--ease-out); }
+  .winter-card:hover .winter-cta{ transform: translateX(3px); }
+
+  /* =====================================================================
+     WSPÓLNY JĘZYK 3 SEKCJI: baner offline, statystyki, kalkulator
+     promień panelu 28px, wewnętrzny 20px, obramowania 1px, liczby tabular
+     ===================================================================== */
+  .num-display{ font-family:'Plus Jakarta Sans', sans-serif; font-weight:800; letter-spacing:-0.04em; font-variant-numeric: tabular-nums; line-height:1; }
+  .num-unit{ font-weight:600; letter-spacing:-0.01em; color:#8a97a8; font-size:.42em; margin-left:.12em; }
+
+  /* paleta 3 sekcji, wzięta ze zdjęcia w banerze (skrzydło nad chmurami o zachodzie):
+     łupek #1d2735 / #4a5a70, mgła #e8edf3 / #f3f6f9, brzoskwinia #f2a77a */
+  .sky-slate{ color:#1d2735; }
+
+  /* --- baner "Pobierz przed wyjazdem, czytaj offline": zdjęcie z Pexels --- */
+  .offline-photo{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:62% 50%; }
+  .offline-scrim{
+    position:absolute; inset:0;
+    background:
+      linear-gradient(180deg, rgba(18,24,34,.35) 0%, rgba(18,24,34,.80) 100%);
+  }
+  @media (min-width:1024px){
+    .offline-scrim{
+      background:
+        linear-gradient(90deg, rgba(18,24,34,.55) 0%, rgba(18,24,34,.25) 50%, rgba(18,24,34,.10) 100%),
+        linear-gradient(0deg, rgba(18,24,34,.35) 0%, rgba(18,24,34,0) 35%);
+    }
+  }
+  .offline-status{
+    display:flex; align-items:center; gap:12px;
+    padding:10px 16px 10px 10px; border-radius:16px; background:rgba(18,24,34,.55);
+    border:1px solid rgba(255,255,255,.14); box-shadow: 0 18px 40px -14px rgba(0,0,0,.5);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  }
+
+  /* okno samolotu z roletą (przeciąganie) — za szybą ostre zdjęcie, wokół rozmyte */
+  @media (min-width:1024px){
+    .offline-photo--blur{ filter: blur(22px) saturate(1.05) brightness(.72); transform: scale(1.12); }
+  }
+  .cabin{ position:relative; width:280px; height:372px; margin:0 auto; }
+  .cabin-bezel{
+    position:absolute; left:50%; top:0; width:232px; height:318px; margin-left:-116px; border-radius:116px;
+    background: linear-gradient(165deg,#f6f8fb 0%,#cdd5df 100%);
+    box-shadow: inset 0 2px 3px rgba(255,255,255,.95), inset 0 -12px 24px rgba(29,39,53,.20), 0 28px 60px -20px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.25);
+  }
+  .cabin-glass{
+    position:absolute; inset:17px; border-radius:99px; overflow:hidden; isolation:isolate;
+    background:#2b3442; cursor:grab; touch-action:none; outline:none;
+  }
+  .cabin-glass:active{ cursor:grabbing; }
+  .cabin-glass:focus-visible{ box-shadow: 0 0 0 3px #f6c4a0; }
+  .cabin-glass::after{
+    content:''; position:absolute; inset:0; border-radius:inherit; pointer-events:none; z-index:5;
+    box-shadow: inset 0 8px 20px rgba(0,0,0,.55), inset 0 0 0 1px rgba(0,0,0,.3);
+    background: linear-gradient(125deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.12) 42%, rgba(255,255,255,0) 52%);
+  }
+  .cabin-view{
+    position:absolute; inset:-6%; width:112%; height:112%; object-fit:cover; object-position:68% 42%;
+    animation: cabinFloat 14s var(--ease-in-out) infinite alternate;
+  }
+  @keyframes cabinFloat{ from{ transform: translate(0,0) rotate(0deg); } to{ transform: translate(-2.5%,1.5%) rotate(-.6deg); } }
+  .cabin-shade{
+    --shade: 78%;
+    position:absolute; left:0; right:0; top:0; height:100%; z-index:4;
+    transform: translateY(calc(-100% + var(--shade)));
+    transition: transform 1400ms var(--ease-out);
+    background: repeating-linear-gradient(180deg,#f4f6f9 0 10px,#e2e7ee 10px 11px);
+    box-shadow: 0 6px 14px -4px rgba(0,0,0,.5);
+  }
+  .cabin-shade.dragging{ transition:none; }
+  .cabin-shade::after{
+    content:''; position:absolute; left:0; right:0; bottom:0; height:16px;
+    background: linear-gradient(180deg,#dce2ea,#c3ccd7);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.8);
+  }
+  .cabin-shade::before{
+    content:''; position:absolute; left:50%; bottom:5px; width:34px; height:5px; margin-left:-17px; z-index:1;
+    border-radius:3px; background:#97a3b3; box-shadow: inset 0 1px 1px rgba(0,0,0,.25);
+  }
+  .cabin-hint{ position:absolute; left:0; right:0; top:332px; text-align:center; font-size:12px; color:rgba(255,255,255,.6); }
+  .cabin .offline-status{ position:absolute; left:-56px; top:250px; z-index:6; }
+  @media (prefers-reduced-motion: reduce){ .cabin-view{ animation:none; } .cabin-shade{ transition:none; } }
+
+  /* =====================================================================
+     MODUŁY "ODKRYWAJ": Miejsca / Ciekawostki / Poradniki
+     ===================================================================== */
+  [data-swap]{ transition: opacity 200ms var(--ease-out), filter 200ms var(--ease-out), transform 200ms var(--ease-out); }
+  .is-swapping{ opacity:0; filter: blur(6px); transform: translateY(4px); }
+
+  /* Miejsca: zdjęcie z powolnym przybliżaniem + znaczki pocztowe */
+  .dm-bg{ position:absolute; inset:0; overflow:hidden; }
+  .dm-img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transform: scale(1.04); transition: opacity 1100ms var(--ease-in-out); }
+  .dm-img.is-on{ opacity:1; animation: dmDrift 26s var(--ease-in-out) infinite alternate; }
+  @keyframes dmDrift{ from{ transform: scale(1.04) translate(0,0); } to{ transform: scale(1.14) translate(-1.5%,-1%); } }
+  .dm-scrim{ position:absolute; inset:0; background:
+      linear-gradient(0deg, rgba(9,42,45,.92) 0%, rgba(9,42,45,.55) 42%, rgba(9,42,45,.05) 75%),
+      linear-gradient(90deg, rgba(9,42,45,.45) 0%, rgba(9,42,45,0) 60%); }
+  .stamp{
+    position:relative; width:96px; flex:0 0 auto; padding:7px 7px 6px; background:#f7f5f0; color:#1d2735; text-align:left;
+    -webkit-mask: radial-gradient(circle 3.4px at center, #0000 96%, #000) -5px -5px / 10px 10px round, linear-gradient(#000 0 0) 4px 4px / calc(100% - 8px) calc(100% - 8px) no-repeat;
+            mask: radial-gradient(circle 3.4px at center, #0000 96%, #000) -5px -5px / 10px 10px round, linear-gradient(#000 0 0) 4px 4px / calc(100% - 8px) calc(100% - 8px) no-repeat;
+    filter: drop-shadow(0 10px 18px rgba(0,0,0,.35));
+    transform: rotate(var(--tilt,-2deg)); transition: transform 300ms var(--ease-out), opacity 200ms ease;
+    opacity:.78;
+  }
+  .stamp:nth-child(2n){ --tilt: 2.5deg; }
+  .stamp:nth-child(3){ --tilt: 1deg; }
+  .stamp img{ display:block; width:100%; aspect-ratio: 4/5; object-fit:cover; border-radius:1px; }
+  .stamp-cap{ display:block; margin-top:5px; font:600 10.5px/1.25 'Inter',sans-serif; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .stamp[aria-pressed="true"]{ opacity:1; transform: rotate(0deg) translateY(-4px); }
+  @media (hover:hover) and (pointer:fine){ .stamp:hover{ opacity:1; transform: rotate(0deg) translateY(-3px); } }
+  @media (max-width:639px){ .stamp{ width:76px; } [data-p-stamps]{ overflow-x:auto; padding:6px 2px 10px; margin:-6px -2px -10px; } }
+
+  /* Ciekawostki: jasny, ciepły panel + stosik polaroidów z podróży */
+  .dc-photo{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 55%; }
+  .dc-scrim{ position:absolute; inset:0; pointer-events:none;
+    background: linear-gradient(180deg, rgba(9,42,45,.55) 0%, rgba(9,42,45,.35) 55%, rgba(9,42,45,.15) 100%); }
+  @media (min-width:1024px){
+    .dc-scrim{ background:
+      linear-gradient(90deg, rgba(9,42,45,.78) 0%, rgba(9,42,45,.55) 40%, rgba(9,42,45,.08) 70%, rgba(9,42,45,0) 100%); }
+  }
+  .pol-stage{ position:relative; height:440px; margin:0 8px 28px; }
+  @media (min-width:1024px){ .pol-stage{ height:520px; margin:0; } }
+  .pol{
+    position:absolute; left:50%; top:50%; width:min(300px, 72%); margin:0; padding:12px 12px 0; background:#fff; border-radius:4px;
+    box-shadow: 0 1px 2px rgba(29,39,53,.08), 0 18px 40px -16px rgba(29,39,53,.35);
+    transform: translate(-50%,-50%) rotate(var(--r)) translate(var(--dx), var(--dy)) scale(var(--sc));
+    transition: transform 520ms cubic-bezier(0.23,1,0.32,1), opacity 320ms ease, box-shadow 320ms ease;
+  }
+  .pol[data-pos="0"]{ --r:-3deg; --dx:0px;  --dy:0px;  --sc:1;   z-index:3; }
+  .pol[data-pos="1"]{ --r:5deg;  --dx:34px; --dy:-14px; --sc:.97; z-index:2; }
+  .pol[data-pos="2"]{ --r:-9deg; --dx:-38px; --dy:10px; --sc:.94; z-index:1; }
+  .pol.is-leaving{ --r:14deg; --dx:120%; --dy:-6%; opacity:0; z-index:4; }
+  .pol.is-entering{ opacity:0; }
+  .pol-photo{ display:block; aspect-ratio: 1 / 1; overflow:hidden; background:#e8edf3; }
+  .pol-photo img{ width:100%; height:100%; object-fit:cover; display:block; user-select:none; -webkit-user-drag:none; }
+  .pol-cap{ display:block; padding:12px 4px 16px; font:600 13.5px/1.3 'Plus Jakarta Sans',sans-serif; color:#1d2735; text-align:center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  @media (hover:hover) and (pointer:fine){
+    .dc:hover .pol[data-pos="0"]{ --r:-1.5deg; --dy:-6px; box-shadow: 0 1px 2px rgba(29,39,53,.08), 0 26px 50px -16px rgba(29,39,53,.4); }
+  }
+  @media (prefers-reduced-motion: reduce){ .pol{ transition:none; } }
+
+  /* Poradniki: warstwice jak na mapie + spis z podglądem */
+  .dp-contours{ position:absolute; inset:0; width:100%; height:100%; opacity:.13; pointer-events:none; }
+  .dp-list{ border-top:1px solid rgba(28,26,22,.12); }
+  .dp-item{ position:relative; display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:15px 0 15px 18px; border-bottom:1px solid rgba(29,39,53,.10); color:#4a5a70; transition: color 200ms ease; }
+  .dp-item::before{ content:''; position:absolute; left:0; top:50%; width:6px; height:6px; margin-top:-3px; border-radius:50%; background:#b8c3d1; transition: background 200ms ease, transform 300ms var(--ease-out); }
+  .dp-item-title{ font:600 15px/1.4 'Plus Jakarta Sans',sans-serif; letter-spacing:-.005em; }
+  .dp-item-meta{ flex:0 0 auto; font-size:12.5px; color:#8a97a8; font-variant-numeric: tabular-nums; }
+  .dp-item.is-active, .dp-item:focus-visible{ color:#1d2735; }
+  .dp-item.is-active::before{ background:#e8752e; transform: scale(1.35); }
+  @media (hover:hover) and (pointer:fine){ .dp-item:hover{ color:#1d2735; } }
+  .dp-card{ display:block; padding:10px; border-radius:26px; background:#fff; border:1px solid rgba(29,39,53,.07);
+    box-shadow: 0 1px 2px rgba(29,39,53,.04), 0 22px 48px -18px rgba(29,39,53,.22); }
+
+  @media (prefers-reduced-motion: reduce){
+    .dm-img.is-on{ animation:none; }
+    [data-swap]{ transition:none; }
+  }
+
+  /* --- statystyki "Podczas gdy Ty to czytasz" --- */
+  .stat-fill{ height:100%; border-radius:999px; transform-origin:left center; transform: scaleX(0); }
+
+  /* --- kalkulator budżetu --- */
+  input[type="range"].calc-range{
+    --p: 50%;
+    height:6px; cursor:pointer;
+    background: linear-gradient(to right, #2f3f56 0 var(--p), #dde3ea var(--p) 100%);
+  }
+  input[type="range"].calc-range::-webkit-slider-thumb{
+    width:22px; height:22px; background:#fff; border:0;
+    box-shadow: 0 0 0 1px rgba(20,19,16,.10), 0 2px 8px rgba(20,19,16,.20);
+  }
+  input[type="range"].calc-range::-moz-range-thumb{
+    width:22px; height:22px; background:#fff; border:0;
+    box-shadow: 0 0 0 1px rgba(20,19,16,.10), 0 2px 8px rgba(20,19,16,.20);
+  }
+  input[type="range"].calc-range:active::-webkit-slider-thumb{ transform: scale(1.08); }
+  .calc-seg{ --i:0; }
+  .calc-seg-thumb{
+    position:absolute; top:4px; bottom:4px; left:4px; width:calc((100% - 8px) / 3);
+    border-radius:13px; background:#1d2735; box-shadow: 0 4px 12px -4px rgba(29,39,53,.45);
+    transform: translateX(calc(var(--i) * 100%));
+    transition: transform 300ms var(--ease-in-out);
+  }
+  .calc-seg button{ position:relative; z-index:1; color:#4a5a70; transition: color 200ms ease; }
+  .calc-seg button .calc-rate{ color:#8a97a8; transition: color 200ms ease; }
+  .calc-seg button[aria-checked="true"]{ color:#fff; }
+  .calc-seg button[aria-checked="true"] .calc-rate{ color:rgba(255,255,255,.6); }
+  @media (hover: hover) and (pointer: fine){
+    .calc-seg button[aria-checked="false"]:hover{ color:#1d2735; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .calc-seg-thumb{ transition:none; }
+    .stat-fill{ transform: scaleX(1); }
+  }
+
+  /* =====================================================================
+     MOTYW ŚWIĄTECZNO-TROPIKALNY (grudzień 2026)
+     Wszystko oznaczone prefiksem "xmas-". Żeby wyłączyć motyw po świętach,
+     wystarczy usunąć ten blok CSS oraz elementy z klasą/identyfikatorem
+     xmas-* w HTML (girlanda, palma, opad, baner #swieta, skrypt na dole).
+     ===================================================================== */
+  ::selection{ background:#f3c969; color:#1c1a16; }
+
+  /* girlanda lampek pod nagłówkiem */
+  .xmas-garland{ position:absolute; left:0; right:0; top:100%; height:26px; overflow:hidden; pointer-events:none; display:flex; justify-content:center; white-space:nowrap; }
+  .xmas-garland span{ position:relative; flex:0 0 46px; height:26px; }
+  .xmas-garland span::before{ content:''; position:absolute; left:-1px; right:-1px; top:-12px; height:18px; border-bottom:1.5px solid rgba(47,72,52,.75); border-radius:0 0 50% 50%; }
+  .xmas-garland span::after{
+    content:''; position:absolute; left:calc(50% - 4px); top:8px; width:8px; height:12px;
+    border-radius:50% 50% 50% 50% / 60% 60% 42% 42%;
+    background:var(--bulb); box-shadow:0 0 8px 2px var(--glow);
+    animation: xmasBulb 2.4s ease-in-out infinite; animation-delay: var(--d, 0s);
+  }
+  .xmas-garland span:nth-child(5n+1){ --bulb:#e23b45; --glow:rgba(226,59,69,.55); --d:0s; }
+  .xmas-garland span:nth-child(5n+2){ --bulb:#f3c34e; --glow:rgba(243,195,78,.6);  --d:.5s; }
+  .xmas-garland span:nth-child(5n+3){ --bulb:#3fbfb6; --glow:rgba(63,191,182,.55); --d:1s; }
+  .xmas-garland span:nth-child(5n+4){ --bulb:#ff8a3d; --glow:rgba(255,138,61,.55); --d:1.5s; }
+  .xmas-garland span:nth-child(5n+5){ --bulb:#3d9a5c; --glow:rgba(61,154,92,.55);  --d:2s; }
+  @keyframes xmasBulb{ 0%,100%{ opacity:1; filter:brightness(1.05); } 50%{ opacity:.45; filter:brightness(.8); box-shadow:none; } }
+
+  /* opad: płatki śniegu, złote gwiazdki i kwiaty hibiskusa */
+  .xmas-fall{ position:absolute; inset:0; overflow:hidden; pointer-events:none; }
+  .xmas-flake{ position:absolute; top:-40px; will-change:transform; animation: xmasFall var(--dur,14s) linear infinite; animation-delay: var(--delay,0s); opacity:.9; }
+  .xmas-flake svg{ display:block; animation: xmasSway var(--sway,4s) ease-in-out infinite alternate; }
+  @keyframes xmasFall{ from{ transform: translateY(-40px) rotate(0deg); } to{ transform: translateY(calc(100vh + 80px)) rotate(var(--rot,180deg)); } }
+  @keyframes xmasSway{ from{ transform: translateX(-14px); } to{ transform: translateX(14px); } }
+
+  /* palma-choinka w tle hero */
+  .xmas-palm{ position:absolute; bottom:7%; left:calc(50% + 30px); width:200px; filter: drop-shadow(0 14px 18px rgba(20,19,16,.22)); }
+  .xmas-palm .xl{ animation: xmasBulb 2.2s ease-in-out infinite; }
+  .xmas-palm .xl:nth-of-type(3n+2){ animation-delay:.7s; }
+  .xmas-palm .xl:nth-of-type(3n+3){ animation-delay:1.4s; }
+  .xmas-star{ transform-origin: 115px 24px; animation: xmasStar 3s ease-in-out infinite; }
+  @keyframes xmasStar{ 0%,100%{ transform: scale(1) rotate(0deg); } 50%{ transform: scale(1.12) rotate(8deg); } }
+
+  /* dodatki na pocztówce */
+  .xmas-holly{ position:absolute; top:-16px; left:-14px; width:78px; z-index:4; transform:rotate(-14deg); filter: drop-shadow(0 4px 6px rgba(20,19,16,.2)); pointer-events:none; }
+  .xmas-stamp-hat{ position:absolute; top:-17px; right:-12px; width:38px; transform:rotate(18deg); pointer-events:none; }
+  .xmas-chip{ background:linear-gradient(90deg,#c8323c,#e0553c); }
+
+  /* baner "Święta pod palmami" */
+  .xmas-banner{
+    background:
+      radial-gradient(1.6px 1.6px at 14% 24%, rgba(255,222,140,.7) 0, transparent 60%),
+      radial-gradient(1.3px 1.3px at 32% 78%, rgba(255,255,255,.5) 0, transparent 60%),
+      radial-gradient(1.8px 1.8px at 48% 14%, rgba(255,222,140,.6) 0, transparent 60%),
+      radial-gradient(1.3px 1.3px at 63% 66%, rgba(255,255,255,.45) 0, transparent 60%),
+      radial-gradient(1.5px 1.5px at 78% 30%, rgba(255,222,140,.6) 0, transparent 60%),
+      radial-gradient(1.2px 1.2px at 90% 82%, rgba(255,255,255,.45) 0, transparent 60%),
+      linear-gradient(118deg, #0d4a43 0%, #13614f 38%, #6f2430 78%, #a32c36 100%);
+  }
+  .xmas-ornament{ position:absolute; top:0; transform-origin: top center; animation: xmasSwing 4.5s ease-in-out infinite; }
+  .xmas-ornament:nth-of-type(2){ animation-delay:.9s; animation-duration:5.2s; }
+  .xmas-ornament:nth-of-type(3){ animation-delay:1.7s; animation-duration:3.9s; }
+  @keyframes xmasSwing{ 0%,100%{ transform: rotate(-5deg); } 50%{ transform: rotate(5deg); } }
+  .xmas-count{ background: rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.18); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+
+  /* świąteczno-tropikalne naklejki rozsiane po stronie */
+  #zima2026, #quiz, #ciekawostka-wakacje, #odkryj-poradniki, #pobierz{ position:relative; }
+  .xmas-deco{ position:absolute; pointer-events:none; z-index:1; filter: drop-shadow(0 10px 14px rgba(20,19,16,.16)); }
+  .xmas-deco svg{ display:block; width:100%; height:auto; overflow:visible; }
+  .xmas-bob{ animation: xmasBob 5.5s ease-in-out infinite; }
+  .xmas-bob-slow{ animation: xmasBob 7.5s ease-in-out infinite; animation-delay:-2s; }
+  @keyframes xmasBob{ 0%,100%{ transform: translateY(0) rotate(-1.5deg); } 50%{ transform: translateY(-7px) rotate(1.5deg); } }
+  .xmas-surf{ animation: xmasSurf 4.5s ease-in-out infinite; transform-origin: 50% 80%; }
+  @keyframes xmasSurf{ 0%,100%{ transform: translateY(0) rotate(-3deg); } 50%{ transform: translateY(-6px) rotate(3deg); } }
+  .xmas-drink{ animation: xmasDrink 3.2s ease-in-out infinite; transform-origin: 104px 76px; transform-box: view-box; }
+  @keyframes xmasDrink{ 0%,100%{ transform: rotate(0deg); } 50%{ transform: rotate(-8deg); } }
+  .xmas-deco--santa{ top:6px; right:12px; width:130px; }
+  @media (min-width:640px){ .xmas-deco--santa{ top:4px; right:max(20px, calc(50% - 620px)); width:230px; } }
+  .xmas-deco--palm{ top:30px; right:max(24px, calc(50% - 600px)); width:150px; }
+  .xmas-deco--flamingo{ bottom:90px; left:calc(50% - 480px - 150px); width:118px; }
+  .xmas-deco--snowman{ top:calc(50% - 60px); left:calc(50% + 472px); width:124px; }
+  .xmas-deco--surf{ top:110px; left:calc(50% - 610px); width:190px; }
+  #ciekawostka-wakacje .xmas-deco--surf{ top:calc(50% - 70px); left:calc(50% - 448px - 176px); width:156px; }
+  .xmas-deco--coco{ top:52px; right:calc(50% - 480px + 36px); width:92px; }
+  @media (prefers-reduced-motion: reduce){ .xmas-bob, .xmas-bob-slow, .xmas-surf, .xmas-drink{ animation:none; } }
+
+  /* życzenia "Wesołych Świąt od OgarnijWakacje.pl" */
+  .xmas-greet-title{
+    font-family:'Great Vibes', cursive; font-weight:400; line-height:1.05;
+    font-size:clamp(3rem, 8vw, 5.6rem);
+    background: linear-gradient(100deg, #b3242f 0%, #d7303b 30%, #c99a2a 50%, #2f7d4f 72%, #1d6b5c 100%);
+    background-size: 200% 100%;
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    animation: xmasShine 8s ease-in-out infinite;
+    padding: 0 .15em;
+  }
+  @keyframes xmasShine{ 0%,100%{ background-position:0% 50%; } 50%{ background-position:100% 50%; } }
+  .xmas-greet-line{ height:1px; flex:1; max-width:140px; background:linear-gradient(90deg, transparent, #c99a2a); }
+  .xmas-greet-line.r{ background:linear-gradient(270deg, transparent, #c99a2a); }
+  /* logo w życzeniach: przycięte do faktycznej grafiki (logo.svg ma puste marginesy), żeby było idealnie wyśrodkowane */
+  .xmas-greet-logo{ --w:250px; display:block; width:calc(var(--w) * 0.761); height:calc(var(--w) * 0.251); overflow:hidden; }
+  .xmas-greet-logo img{ display:block; width:var(--w); max-width:none; height:auto; margin-left:calc(var(--w) * -0.034); margin-top:calc(var(--w) * -0.019); }
+  @media (min-width:640px){ .xmas-greet-logo{ --w:300px; } }
+  .xmas-greet-spark{ animation: xmasStar 3s ease-in-out infinite; transform-origin:center; transform-box: fill-box; }
+
+  @media (prefers-reduced-motion: reduce){
+    .xmas-greet-title, .xmas-greet-spark{ animation:none; }
+    .xmas-fall{ display:none; }
+    .xmas-garland span::after, .xmas-palm .xl, .xmas-star, .xmas-ornament{ animation:none; }
+  }
+
+
+  /* okładka: ostre zdjęcie wakacyjne z pogodą na dole */
+  .cover{ position:relative; overflow:hidden; border-radius:18px; height:clamp(100px,9.5vw,128px); background:#9cc7d6; }
+  .cover img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 58%; transform:scale(1.02); transition:transform 8s ease-out; }
+  .cover:hover img{ transform:scale(1.06); }
+  .cover-shade{ position:absolute; inset:0; background:linear-gradient(180deg,rgba(10,16,24,.05) 0%,rgba(10,16,24,.6) 100%); }
+  .wx--photo{ position:absolute; left:0; right:0; bottom:0; border:0 !important; padding:.75rem 1.1rem !important; color:rgba(255,255,255,.85) !important; }
+  .wx--photo .wx-date{ color:#fff; font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:800; font-size:clamp(15px,1.35vw,19px); letter-spacing:-.01em; text-shadow:0 1px 10px rgba(0,0,0,.35); }
+  .wx--photo{ align-items:flex-end !important; }
+
+  .wx--photo .wx-row b{ color:#fff; }
+  @media (max-width:639px){
+    .cover{ height:auto; border-radius:0; overflow:visible; background:none; }
+    .cover picture, .cover-shade{ display:none; }
+    .wx--photo{ position:static; flex-direction:column; align-items:flex-start !important; gap:.35rem !important; padding:.6rem 0 !important; border-top:2px solid #1c1a16 !important; border-bottom:1px solid rgba(28,26,22,.12) !important; color:#5c5648 !important; }
+    .wx--photo .wx-date{ color:#141310; text-shadow:none; }
+    .wx--photo .wx-row b{ color:#1c1a16; }
+    .wx--photo .wx-row{ max-width:100%; }
+  }
+  /* pasek pogody: jedna linijka */
+  .wx{ display:flex; align-items:center; gap:1.5rem; border-top:2px solid #1c1a16; border-bottom:1px solid rgba(28,26,22,.12); padding:.6rem 0; font-size:12.5px; color:#5c5648; }
+  .wx-date{ font-weight:600; white-space:nowrap; }
+  .wx-row{ display:flex; gap:1.15rem; overflow-x:auto; scrollbar-width:none; white-space:nowrap; margin-left:auto; }
+  .wx-row::-webkit-scrollbar{ display:none; }
+  .wx-item{ display:inline-flex; align-items:center; }
+  .wx-ic{ width:17px; height:17px; margin-left:.4rem; flex:none; }
+  .wx-row b{ font-weight:600; color:#1c1a16; font-variant-numeric:tabular-nums; margin-left:.3rem; }
+  @media (max-width:639px){ .wx{ gap:1rem; } .wx-row{ margin-left:0; } }
+  /* front strony: układ redakcyjny */
+  .masthead{ display:flex; align-items:center; justify-content:space-between; gap:1.5rem; border-top:2px solid #1c1a16; border-bottom:1px solid rgba(28,26,22,.12); padding:.7rem 0; }
+  .masthead-date{ font-size:12.5px; font-weight:600; letter-spacing:.02em; color:#5c5648; white-space:nowrap; }
+  .masthead-note{ font-size:13px; color:#5c5648; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%; transition:color .2s; }
+  .masthead-note span:first-child{ font-weight:700; color:#c85f1e; }
+  .masthead-note:hover{ color:#141310; }
+  .masthead-nav{ display:flex; gap:1.6rem; overflow-x:auto; scrollbar-width:none; }
+  .masthead-nav::-webkit-scrollbar{ display:none; }
+  .masthead-nav a{ font-size:13.5px; font-weight:600; color:#1c1a16; white-space:nowrap; padding:.15rem 0; border-bottom:1.5px solid transparent; transition:border-color .2s, color .2s; }
+  .masthead-nav a:hover{ border-color:#1c1a16; }
+  .masthead-nav a.is-accent{ color:#c85f1e; }
+  .masthead-nav a.is-accent:hover{ border-color:#c85f1e; }
+  @media (max-width:639px){ .masthead{ flex-direction:column; align-items:flex-start; gap:.55rem; } .masthead-nav{ width:100%; gap:1.25rem; } }
+  .sec-label, .kicker{ display:block; font-size:11px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:#c85f1e; }
+  .kicker{ color:#7a7364; letter-spacing:.07em; }
+  .sec-head{ display:flex; align-items:flex-end; justify-content:space-between; gap:1rem 2rem; flex-wrap:wrap; border-top:1px solid rgba(28,26,22,.14); padding-top:1.1rem; }
+  .sec-title{ font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:800; font-size:clamp(1.35rem,2.4vw,1.85rem); line-height:1.15; letter-spacing:-.02em; color:#141310; margin-top:.4rem; }
+  .more-link{ display:inline-flex; gap:.35rem; font-size:14px; font-weight:600; color:#1c1a16; border-bottom:1px solid rgba(28,26,22,.3); padding-bottom:1px; transition:border-color .2s, color .2s; }
+  .more-link:hover{ color:#c85f1e; border-color:#c85f1e; }
+  .news-list{ counter-reset:n; }
+  .news-list li{ counter-increment:n; border-top:1px solid rgba(28,26,22,.09); }
+  .news-list li:first-child{ border-top:0; }
+  .news-num::before{ content:counter(n, decimal-leading-zero); font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:300; font-size:22px; line-height:1; color:#c7c0b1; font-variant-numeric:tabular-nums; }
+  .shelf{ display:flex; gap:1.25rem; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding-inline:1.25rem; scrollbar-width:none; padding-bottom:.25rem; }
+  .shelf::-webkit-scrollbar{ display:none; }
+  /* XMAS: karta „Święta w tropikach” */
+  .xt-row{ display:flex; align-items:center; gap:10px; font-size:14px; line-height:1.35; color:#2a2722; background:#faf8f3; border:1px solid rgba(28,26,22,.06); border-radius:12px; padding:9px 12px; }
+  .xt-row img{ flex:none; width:20px; height:14px; border-radius:3px; object-fit:cover; box-shadow:0 0 0 1px rgba(0,0,0,.08); }
+  .xt-row b{ font-weight:700; color:#141310; }
+  .xt-arrow{ transition:transform 200ms cubic-bezier(.23,1,.32,1); }
+  .xt-card:hover .xt-arrow{ transform:translateX(3px); }
+  .xt-cta{ transition:transform 160ms cubic-bezier(.23,1,.32,1); }
+  .xt-card:active .xt-cta{ transform:scale(.97); }
+  .xt-card:focus-visible{ outline:3px solid #c65a2e; outline-offset:3px; }
+  @media (prefers-reduced-motion: reduce){ .xt-arrow, .xt-cta{ transition:none; } }
+  /* baner „Czytaj w locie” */
+  .of-stars{ position:absolute; inset:0; pointer-events:none; background-image:
+    radial-gradient(1.6px 1.6px at 12% 22%, rgba(255,255,255,.5) 0, transparent 60%),
+    radial-gradient(1.2px 1.2px at 30% 74%, rgba(255,255,255,.35) 0, transparent 60%),
+    radial-gradient(1.8px 1.8px at 46% 14%, rgba(255,255,255,.55) 0, transparent 60%),
+    radial-gradient(1.3px 1.3px at 63% 82%, rgba(255,255,255,.35) 0, transparent 60%),
+    radial-gradient(1.5px 1.5px at 78% 30%, rgba(255,255,255,.5) 0, transparent 60%),
+    radial-gradient(1.2px 1.2px at 92% 64%, rgba(255,255,255,.35) 0, transparent 60%),
+    radial-gradient(1.4px 1.4px at 6% 88%, rgba(255,255,255,.4) 0, transparent 60%); }
+  .of-c{ position:absolute; top:50%; left:50%; width:44%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:14px; border:3px solid #fff; box-shadow:0 18px 40px -12px rgba(0,0,0,.6); transition:transform 420ms cubic-bezier(.23,1,.32,1); }
+  .of-c1{ transform:translate(-118%,-46%) rotate(-8deg); }
+  .of-c2{ transform:translate(18%,-46%) rotate(7deg); }
+  .of-c3{ transform:translate(-50%,-54%) rotate(-1deg); z-index:1; }
+  .of-banner:hover .of-c1{ transform:translate(-124%,-48%) rotate(-11deg); }
+  .of-banner:hover .of-c2{ transform:translate(24%,-48%) rotate(10deg); }
+  .of-banner:hover .of-c3{ transform:translate(-50%,-58%) rotate(0deg); }
+  .of-arrow{ transition:transform 200ms cubic-bezier(.23,1,.32,1); }
+  .of-banner:hover .of-arrow{ transform:translateX(3px); }
+  .of-banner:active .of-cta{ transform:scale(.97); }
+  .of-cta{ transition:transform 160ms cubic-bezier(.23,1,.32,1); }
+  .of-banner:focus-visible{ outline:3px solid #c65a2e; outline-offset:3px; }
+  @media (prefers-reduced-motion: reduce){ .of-c, .of-arrow, .of-cta{ transition:none; } }
+  .shelf-card{ flex:0 0 74%; scroll-snap-align:start; }
+  @media (min-width:640px){ .shelf-card{ flex-basis:44%; } }
+  @media (min-width:1024px){ .shelf{ display:grid; grid-template-columns:repeat(4,1fr); overflow:visible; gap:1.75rem; } }
+  .line-clamp-2{ display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .line-clamp-3{ display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+</style>
+<script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A7669115-a968-452d-a9ac-d18ff8067e651.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
+  <link rel="stylesheet" href="/styles/naglowek.css" />
+</head>
+<body class="text-ink-900 antialiased bg-[#faf8f3]">
+<!-- Metadane tego artykułu — czyta je build.js na Netlify przy każdym
+     wdrożeniu, żeby automatycznie zbudować data/articles.json (karty na
+     stronie głównej). Nie edytuj tego bloku ręcznie. -->
+<script type="application/json" id="article-meta">{"slug": "jezioro-kaindy-kazachstan-zatopiony-las-trzesienie-ziemi", "title": "Jezioro Kaindy w Kazachstanie: zatopiony las, którego historię przepisały słoje drzew", "excerpt": "W Tienszanie, na 2000 m n.p.m., świerki stoją w turkusowej wodzie. Przewodniki mówią, że utopiło je trzęsienie ziemi z 1911 roku, ale słoje drzew wskazują na 1889.", "tag": "Kierunki", "tagColor": "#3454c7", "image": "https://images.pexels.com/photos/34635345/pexels-photo-34635345.jpeg?auto=compress&cs=tinysrgb&w=1200", "gradient": "linear-gradient(160deg,#0f4c5c,#1f8a8a 55%,#b9a27a)", "date": "2026-12-16", "dateLabel": "16 grudnia 2026", "readTime": "6 min", "url": "artykuly/jezioro-kaindy-kazachstan-zatopiony-las-trzesienie-ziemi.html", "coverTitle": "Las pod wodą. *Trzęsienie* z 1889?", "category": "miejsca"}</script>
+<header id="site-header" class="sticky top-0 z-50 bg-[#faf8f3]/85 backdrop-blur-md border-b border-ink-900/[0.07]">
+  <style>
+    @media (max-width:639px){ #site-header .xmas-garland{ display:none !important; } }
+    .sn-link{ position:relative; font-size:14px; font-weight:600; color:#3e3a32; padding:.4rem 0; transition:color .2s; }
+    .sn-link::after{ content:""; position:absolute; left:0; right:0; bottom:-1px; height:2px; background:#c85f1e; transform:scaleX(0); transform-origin:left; transition:transform .25s cubic-bezier(.23,1,.32,1); }
+    .sn-link:hover{ color:#141310; }
+    .sn-link:hover::after, .sn-link[aria-current="page"]::after{ transform:scaleX(1); }
+    .sn-link[aria-current="page"]{ color:#141310; }
+    .sn-more{ position:relative; }
+    .sn-more-btn{ display:inline-flex; align-items:center; gap:.3rem; font-size:14px; font-weight:600; color:#3e3a32; padding:.4rem 0; }
+    .sn-more-btn:hover{ color:#141310; }
+    .sn-more-btn svg{ transition:transform .2s; }
+    .sn-more-panel{ position:absolute; right:-.75rem; top:calc(100% + .6rem); width:17rem; background:#fff; border:1px solid rgba(28,26,22,.08); border-radius:14px; box-shadow:0 18px 40px -16px rgba(20,19,16,.25); padding:.4rem; opacity:0; transform:translateY(-4px); pointer-events:none; transition:opacity .18s, transform .18s; }
+    .sn-more:hover .sn-more-panel, .sn-more:focus-within .sn-more-panel{ opacity:1; transform:none; pointer-events:auto; }
+    .sn-more:hover .sn-more-btn svg, .sn-more:focus-within .sn-more-btn svg{ transform:rotate(180deg); }
+    .sn-more-panel a{ display:block; padding:.6rem .75rem; border-radius:10px; }
+    .sn-more-panel a:hover{ background:#faf8f3; }
+    .sn-more-panel strong{ display:block; font-size:14px; font-weight:600; color:#141310; }
+    .sn-more-panel span{ display:block; font-size:12.5px; color:#7a7364; margin-top:1px; }
+    .sn-more-panel::before{ content:""; position:absolute; left:0; right:0; top:-.7rem; height:.7rem; }
+    .sn-m-main{ display:flex; justify-content:space-between; align-items:center; padding:.95rem 0; border-bottom:1px solid rgba(28,26,22,.08); font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-size:20px; font-weight:700; color:#141310; letter-spacing:-.01em; }
+    .sn-m-main span{ color:#c7c0b1; font-weight:400; }
+    .sn-m-main[aria-current="page"]{ color:#c85f1e; }
+    .sn-m-sec{ display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; margin-top:1.1rem; }
+    .sn-m-sec a{ font-size:14.5px; font-weight:500; color:#5c5648; }
+  </style>
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <nav class="flex items-center justify-between gap-6 h-16 sm:h-[72px]" aria-label="Główna nawigacja">
+      <a href="/" class="flex items-center shrink-0" aria-label="OgarnijWakacje.pl — strona główna">
+        <img src="..//logo.svg" alt="OgarnijWakacje.pl" class="h-12 sm:h-14 w-auto" />
+      </a>
+
+      <div class="hidden xl:flex items-center gap-6">
+        <a class="sn-link" href="/newsy.html">Newsy</a>
+        <a class="sn-link" href="/miejsca.html">Miejsca</a>
+        <a class="sn-link" href="/ciekawostki.html">Ciekawostki</a>
+        <a class="sn-link" href="/poradniki.html">Poradniki</a>
+        <a class="sn-link" href="/czytaj-offline.html">Czytaj offline</a>
+        <a class="sn-link" href="/o-nas.html">O nas</a>
+        <a class="sn-link" href="/kontakt.html">Kontakt</a>
+        <a class="sn-link app-nav-link group inline-flex items-center gap-2" href="/poznaj-aplikacje.html">Poznaj aplikację
+          <span class="app-nav-icons relative inline-flex items-center w-[30px] h-[20px] shrink-0" aria-hidden="true">
+            <span class="app-nav-phone absolute left-0 top-0 grid place-items-center w-[18px] h-[18px] rounded-[6px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15"><i data-lucide="smartphone" class="w-2.5 h-2.5"></i></span>
+            <span class="app-nav-palm absolute left-[13px] top-[2px] grid place-items-center w-[15px] h-[15px] rounded-full bg-leaf-500/10 text-leaf-500"><i data-lucide="palmtree" class="w-2.5 h-2.5"></i></span>
+          </span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-5">
+        <a href="/#pobierz" class="pressable hidden sm:inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white text-[13.5px] font-semibold px-4 py-2.5 rounded-full transition-colors duration-160">
+          Zapisz się do beta <span aria-hidden="true">→</span>
+        </a>
+        <button id="menuBtn" aria-label="Otwórz menu" aria-expanded="false" class="pressable xl:hidden grid place-items-center w-10 h-10 rounded-full border border-ink-900/10">
+          <i data-lucide="menu" class="w-4.5 h-4.5"></i>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div id="mobileMenu" class="xl:hidden absolute inset-x-0 top-full bg-[#faf8f3] border-b border-ink-900/[0.08] shadow-soft">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-2 pb-6">
+      <a class="sn-m-main" href="/newsy.html">Newsy<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/miejsca.html">Miejsca<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/ciekawostki.html">Ciekawostki<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/poradniki.html">Poradniki<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/czytaj-offline.html">Czytaj offline<span aria-hidden="true">→</span></a>
+      <div class="sn-m-sec">
+        <a href="/poznaj-aplikacje.html">Poznaj aplikację</a>
+        <a href="/o-nas.html">O nas</a>
+        <a href="/kontakt.html">Kontakt</a>
+      </div>
+      <a href="/#pobierz" class="mt-6 block text-center bg-ink-900 text-white px-3 py-3.5 rounded-full font-semibold">Zapisz się do beta</a>
+    </div>
+  </div>
+  <script>
+    (function(){ var p=location.pathname.replace(/\/$/,'').replace(/\.html$/,''); if(!p) return;
+      document.querySelectorAll('#site-header a.sn-link, #site-header a.sn-m-main').forEach(function(a){ if(a.getAttribute('href').replace(/\.html$/,'')===p) a.setAttribute('aria-current','page'); }); })();
+  </script>
+  <div class="xmas-garland" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+</header>
+
+<main>
+  <article class="py-14 sm:py-20">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <a href="../newsy.html" class="flex w-fit items-center gap-2 text-[13px] font-semibold text-ink-500 hover:text-ink-900 transition-colors duration-160 mb-8">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+        Wróć do newsów
+      </a>
+
+      <span class="inline-block text-[11.5px] font-bold uppercase tracking-wide mb-3" style="color:#3454c7">Kierunki</span>
+      <h1 class="font-display font-extrabold tracking-tight text-[clamp(1.7rem,4.2vw,2.6rem)] leading-[1.12] text-ink-950 mb-4">Jezioro Kaindy w Kazachstanie: zatopiony las, którego historię przepisały słoje drzew</h1>
+      <div class="text-[12.5px] text-ink-400 uppercase tracking-wide mb-8">6 min · 16 grudnia 2026 · Redakcja OW</div>
+
+      <div class="relative aspect-[16/9] rounded-3xl overflow-hidden border border-ink-900/[0.07] mb-10" style="background-image:linear-gradient(160deg,#0f4c5c,#1f8a8a 55%,#b9a27a);background-size:cover;">
+        <img src="https://images.pexels.com/photos/34635345/pexels-photo-34635345.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover">
+      </div>
+
+      <div class="prose-article text-[16px] leading-[1.75] text-ink-700 space-y-5">
+        <p>Pod powierzchnią jeziora Kaindy stoi las. Nad turkusową wodę wystają z niego tylko pnie: dziesiątki szarych, ogołoconych masztów wbitych w wodę w wąskiej dolinie Tienszanu, na wysokości około 2000 metrów. Niżej, w zimnej toni, świerki wciąż mają gałęzie.</p>
+        <p>Jezioro Kaindy w Kazachstanie ma mit założycielski, który powtarza prawie każdy przewodnik: 3 stycznia 1911 roku wielkie trzęsienie ziemi zrzuciło skały w poprzek wąwozu i tak narodził się zatopiony las. Ta wersja ma datę, winowajcę i dramat. Problem w tym, że drzewa mają na ten temat inne zdanie.</p>
+        <h2 class="font-display font-extrabold tracking-tight text-[1.35rem] leading-snug text-ink-950 !mt-9 !mb-0">Gdzie leży jezioro Kaindy i skąd ta nazwa</h2>
+        <p>Kaindy leży na południowym wschodzie Kazachstanu, w Parku Narodowym Jezior Kołsajskich, niedaleko granicy z Kirgistanem. Z Ałmaty, dawnej stolicy, to w linii prostej około 130 kilometrów. Na mapie wygląda jak sobotnia przejażdżka, ale góry rozciągają tę trasę do mniej więcej 280–320 kilometrów drogi.</p>
+        <p>Ostatnią większą przystanią przed jeziorem jest wieś Saty. Stąd do brzegu zostaje 10–12 kilometrów gruntówką, z przeprawami przez strumień.</p>
+        <p>Nazwę, po kazachsku Kajyndy, najczęściej tłumaczy się jako jezioro brzóz albo miejsce, gdzie brzóz jest dużo. Pojawia się też drugie objaśnienie: osuwisko. Trudno o lepszą dwuznaczność dla jeziora, które powstało właśnie z osuwiska, a jego najsłynniejsi mieszkańcy wcale nie są brzozami. To świerki Schrenka, iglaki z gór Azji Środkowej.</p>
+        <h2 class="font-display font-extrabold tracking-tight text-[1.35rem] leading-snug text-ink-950 !mt-9 !mb-0">Mit: wszystko zaczęło się w 1911 roku</h2>
+        <p>Trzęsienie Kebińskie, nazywane też Kemińskim, było potworem. Magnituda około 8, pęknięcia powierzchni ziemi ciągnące się na mniej więcej 200 kilometrów, 452 ofiary śmiertelne. W mieście Wiernyj, czyli dzisiejszych Ałmatach, runęły setki budynków.</p>
+        <p>Skoro taka katastrofa przeszła przez te góry, a w tych samych górach stoi zatopiony las, to połączenie obu faktów nasuwało się samo. Badania z początku XXI wieku też wiązały jezioro z rokiem 1911 i ta data trafiła na tablice, do folderów i na tysiące pocztówek.</p>
+        <p>Był jednak świadek, którego można było przesłuchać. Każdy pień w Kaindy nosi w sobie słoje, czyli roczny dziennik życia drzewa.</p>
+        <style>
+.ow-box{margin:2rem 0;padding:20px;border-radius:24px;background:#eef6f5;border:1px solid #cfe3e1;color:#123a41;overflow:hidden;position:relative}
+.ow-box h4{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-weight:800;font-size:17px;margin:0 0 14px;color:#0f3f47}
+.ow-src{display:block;margin-top:12px;font-size:12px;line-height:1.45;color:#3d5a5f}
+.ow-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ow-tile{background:#fff;border-radius:16px;padding:14px 10px;text-align:center}
+.ow-tile b{display:block;font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:27px;line-height:1.1;color:#0b6e72}
+.ow-tile span{display:block;margin-top:6px;font-size:12.5px;line-height:1.35;color:#2b4a50}
+@media(max-width:639px){.ow-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ow-tl{list-style:none;margin:0;padding:0;position:relative}
+.ow-tl:before{content:"";position:absolute;left:61px;top:6px;bottom:6px;width:2px;background:#9fc7c6}
+.ow-tl li{display:grid;grid-template-columns:50px 24px minmax(0,1fr);gap:0 0;align-items:start;padding:7px 0;position:relative}
+.ow-tl .y{font-weight:800;font-size:14px;color:#0f3f47}
+.ow-tl .d{width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid #0b6e72;margin:3px 0 0 5px;position:relative;box-sizing:border-box}
+.ow-tl .hot .d{background:#a4561a;border-color:#a4561a}
+.ow-tl .t{font-size:14px;line-height:1.45;color:#1c3f45;padding-left:6px}
+.ow-tl .hot .t{color:#7a3d0e;font-weight:600}
+.ow-map svg{display:block;width:100%;height:auto}
+</style><figure class="ow-box "><h4>Las, woda i daty</h4><ol class="ow-tl"><li class=""><span class="y">1888</span><span class="d"></span><span class="t">ostatni słój w drewnie zatopionych świerków</span></li><li class="hot"><span class="y">1889</span><span class="d"></span><span class="t">trzęsienie Czilik, M ok. 8,2: nowy kandydat na twórcę jeziora</span></li><li class=""><span class="y">1898</span><span class="d"></span><span class="t">przed tym rokiem na osuwisku rosną już pierwsze drzewa</span></li><li class=""><span class="y">1911</span><span class="d"></span><span class="t">trzęsienie Kebińskie, M ok. 8: data z przewodników</span></li><li class=""><span class="y">2007</span><span class="d"></span><span class="t">powstaje Park Narodowy Jezior Kołsajskich</span></li><li class=""><span class="y">2021</span><span class="d"></span><span class="t">UNESCO włącza park do sieci rezerwatów biosfery</span></li><li class="hot"><span class="y">2025</span><span class="d"></span><span class="t">badanie słojów w „Natural Hazards” podważa rok 1911</span></li></ol><figcaption class="ow-src">Źródło: Miramont i in., Natural Hazards 121(3), 2025; Wikipedia; UN Tourism.</figcaption></figure>
+        <h2 class="font-display font-extrabold tracking-tight text-[1.35rem] leading-snug text-ink-950 !mt-9 !mb-0">Fakt: odpowiedź siedziała w drewnie</h2>
+        <p>Międzynarodowy zespół Cécile Miramont porównał słoje martwych świerków stojących w jeziorze ze słojami żywych drzew na zboczach. Ta metoda nazywa się dendrochronologią i działa trochę jak dopasowywanie kodu kreskowego: chude i grube lata układają się w sekwencję, którą można przyłożyć do kalendarza.</p>
+        <p>Ostatni słój zatopionych drzew pochodzi z 1888 roku, a pierwsze drzewa, które zakorzeniły się już na samym osuwisku, pojawiły się przed 1898 rokiem. Jezioro musiało więc powstać w tym oknie, a w tym oknie znane jest jedno pasujące wydarzenie: trzęsienie ziemi w dolinie Czilik z 1889 roku, o magnitudzie około 8,2.</p>
+        <p>Jeśli autorzy mają rację, las utonął ponad dwie dekady wcześniej, niż głosi legenda przewodników. Praca ukazała się w czasopiśmie „Natural Hazards” w numerze z lutego 2025 roku i sami badacze formułują to jako propozycję, która podważa dotychczasową datę. Spór nie jest więc zamknięty, ale kiedy usłyszysz nad brzegiem o roku 1911, będziesz mieć dla znajomych lepszą historię.</p>
+        <style>
+.ow-pc{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);margin:2.25rem 0;border:1px solid rgba(28,26,22,.08);border-radius:1.5rem;background:#fff;box-shadow:0 1px 2px rgba(20,19,16,.04),0 12px 32px -16px rgba(20,19,16,.18);font-family:'Inter',sans-serif}
+@media(min-width:640px){.ow-pc{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.ow-pc__media{position:relative;min-height:190px;background:var(--ow-pc-grad)}
+@media(min-width:640px){.ow-pc__media{min-height:100%}}
+.ow-pc__media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ow-pc__brand{position:absolute;top:12px;left:12px;display:flex;align-items:center;gap:11px;height:52px;padding:0 16px;border-radius:999px;background:rgba(255,255,255,.95);box-shadow:0 2px 10px rgba(20,19,16,.18);backdrop-filter:blur(6px)}
+.ow-pc__owc{flex:none;display:block;width:117px;height:36px;overflow:hidden;margin-right:-4px}
+.ow-pc__ow{display:block;width:142px;height:47px;max-width:none;margin:-2.7px 0 0 -6.3px}
+.ow-pc__x{flex:none;display:block;font-family:'Inter',sans-serif;font-size:15px;font-weight:500;line-height:1;color:#9a9488;transform:translateY(-1px)}
+.ow-pc__gyg{flex:none;display:block;height:36px;width:auto}
+.ow-pc__gygtxt{flex:none;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:800;line-height:1;color:#FF5533;white-space:nowrap}
+.ow-pc__top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 6px}
+.ow-pc__label{font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#7a7468;white-space:nowrap}
+.ow-pc__credit{position:absolute;right:10px;bottom:8px;color:rgba(255,255,255,.85);font-size:10.5px;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.ow-pc__credit a{color:inherit;text-decoration:underline}
+.ow-pc__body{padding:20px 20px 18px}
+@media(min-width:640px){.ow-pc__body{padding:26px 28px 22px}}
+.ow-pc__kicker{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ow-pc-accent);margin:0}
+.ow-pc__title{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.2rem;line-height:1.25;letter-spacing:-.01em;color:#1c1a16;margin:0 0 8px}
+.ow-pc__lead{font-size:14.5px;line-height:1.5;color:#4a463e;margin:0 0 14px}
+.ow-pc__list{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:7px}
+.ow-pc__list li{display:flex;gap:9px;align-items:flex-start;font-size:14px;line-height:1.4;color:#2e2b25;margin:0}
+.ow-pc__list svg{flex:none;margin-top:2px}
+.ow-pc__cta{display:flex;justify-content:center;width:100%;box-sizing:border-box;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:#FF5533;color:#fff !important;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14.5px;text-decoration:none !important;transition:transform 160ms cubic-bezier(.23,1,.32,1),box-shadow 160ms}
+.ow-pc__cta:hover{box-shadow:0 6px 16px -6px rgba(255,85,51,.6)}
+.ow-pc__cta:active{transform:scale(.97)}
+.ow-pc__note{margin:12px 0 0;font-size:12px;line-height:1.45;color:#7a7468}
+@media(min-width:640px){.ow-pc__cta{display:inline-flex;width:auto}}
+@media(prefers-reduced-motion:reduce){.ow-pc__cta{transition:none}}
+</style>
+<aside class="ow-pc not-prose" style="--ow-pc-accent:#3454c7;--ow-pc-grad:linear-gradient(160deg,#0f4c5c,#1f8a8a 55%,#b9a27a)" aria-label="Link partnerski: Jezioro Kaindy i Kołsaj z Ałmaty">
+  <div class="ow-pc__media">
+    <img src="https://images.pexels.com/photos/33452167/pexels-photo-33452167.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Pnie świerków w turkusowej wodzie jeziora Kaindy pod skalną ścianą" loading="lazy" decoding="async" onerror="this.remove()">
+    <span class="ow-pc__brand" aria-hidden="true"><span class="ow-pc__owc"><img class="ow-pc__ow" src="/logo.svg" alt=""></span><span class="ow-pc__x">×</span><img class="ow-pc__gyg" src="/assets/partners/getyourguide.png" alt="" onerror="var t=document.createElement('span');t.className='ow-pc__gygtxt';t.textContent='GetYourGuide';this.replaceWith(t)"></span>
+    <span class="ow-pc__credit">Zdjęcie: Naimish Verma / <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a></span>
+  </div>
+  <div class="ow-pc__body">
+    <div class="ow-pc__top"><p class="ow-pc__kicker">Jak to zobaczyć</p><span class="ow-pc__label">Link partnerski</span></div>
+    <p class="ow-pc__title">Jezioro Kaindy i Kołsaj z Ałmaty</p>
+    <p class="ow-pc__lead">Wycieczki z Ałmaty nad zatopiony las Kaindy i jeziora Kołsajskie, często razem z kanionem Szaryn.</p>
+    <ul class="ow-pc__list"><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#3454c7" opacity=".14"/><path d="M4.6 8.2l2.2 2.2 4.6-4.8" fill="none" stroke="#3454c7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Wyjazd z Ałmaty</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#3454c7" opacity=".14"/><path d="M4.6 8.2l2.2 2.2 4.6-4.8" fill="none" stroke="#3454c7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>W wielu ofertach w programie jest kanion Szaryn</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#3454c7" opacity=".14"/><path d="M4.6 8.2l2.2 2.2 4.6-4.8" fill="none" stroke="#3454c7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Są wycieczki grupowe i prywatne</span></li></ul>
+    <a class="ow-pc__cta" href="https://www.getyourguide.com/s/?partner_id=WCVDVJO&q=Kaindy%20Lake%20Almaty&cmp=www_jezioro_kaindy_kazachstan_zatopiony_las_trzesienie_ziemi" target="_blank" rel="sponsored nofollow noopener">Zobacz wycieczki <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <p class="ow-pc__note">Gdy zarezerwujesz przez ten link, OgarnijWakacje.pl dostaje prowizję. Cena się dla ciebie nie zmienia.</p>
+  </div>
+</aside>
+        <h2 class="font-display font-extrabold tracking-tight text-[1.35rem] leading-snug text-ink-950 !mt-9 !mb-0">Żywioł: woda, która zatrzymała czas</h2>
+        <p>Całe jezioro ma około 400 metrów długości, czyli tyle co jedno okrążenie stadionu lekkoatletycznego, i do 30 metrów głębokości. Woda, zasilana z gór, ma 4–6 stopni nawet latem. W takim chłodzie rozkład drewna mocno zwalnia, dlatego podwodne części świerków przetrwały z gałęziami, podczas gdy to, co wystaje, słońce i wiatr obrały do gołego pnia.</p>
+        <p>Kolor to zasługa geologii. Tama, która zatrzymała rzekę, powstała z wapiennego rumowiska, a minerały z wapienia barwią wodę na odcienie od niebieskiego po zielononiebieski.</p>
+        <p>Zimą powierzchnia zamarza, a pod lód schodzą nurkowie z uprawnieniami i zgodą parku. Zwykła kąpiel jest zakazana i przy tej temperaturze trudno uznać ten przepis za przesadę.</p>
+        <figure class="ow-box "><h4>Kaindy w liczbach</h4><div class="ow-grid"><div class="ow-tile"><b>400 m</b><span>długość jeziora</span></div><div class="ow-tile"><b>30 m</b><span>największa głębokość</span></div><div class="ow-tile"><b>2000 m</b><span>wysokość nad poziomem morza</span></div><div class="ow-tile"><b>4–6°C</b><span>temperatura wody, także latem</span></div></div><figcaption class="ow-src">Źródło: Wikipedia (Lake Kaindy), Discover Wildlife, IFLScience. Wartości przybliżone.</figcaption></figure>
+        <h2 class="font-display font-extrabold tracking-tight text-[1.35rem] leading-snug text-ink-950 !mt-9 !mb-0">Po sąsiedzku: trzy piętra Kołsaju</h2>
+        <p>Ten sam park chowa jeszcze trzy jeziora ułożone jak schody. Dolny Kołsaj leży na 1818 metrach, Środkowy na 2252, a Górny na 2850. Między pierwszym a ostatnim jest ponad kilometr różnicy wysokości.</p>
+        <p>Do dolnego dojeżdża się najłatwiej. Do środkowego prowadzi już szlak długi na około 7 kilometrów w jedną stronę, na który trzeba liczyć jakieś trzy i pół godziny samego marszu, bez postojów.</p>
+        <p>Cały park ma około 161 tysięcy hektarów, powstał w 2007 roku, a 15 września 2021 roku UNESCO włączyło go do światowej sieci rezerwatów biosfery. Żyją tu między innymi irbis, niedźwiedź brunatny z Tienszanu, ryś turkiestański i argali, dzika owca o imponujących rogach. Szansa, że irbis zapozuje ci do zdjęcia, jest mniej więcej taka jak wygrana w totka.</p>
+        <figure class="!my-8"><div class="relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink-900/5"><img src="https://images.pexels.com/photos/39859807/pexels-photo-39859807.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Jezioro Kołsaj w tym samym parku narodowym co Kaindy" loading="lazy" onerror="this.closest('figure').remove()" class="absolute inset-0 w-full h-full object-cover"></div><figcaption class="mt-2 text-[13px] leading-snug text-ink-700/70">Jezioro Kołsaj w tym samym parku narodowym co Kaindy · Zdjęcie: Necip Duman / <a href="https://www.pexels.com" target="_blank" rel="noopener" class="underline">Pexels</a></figcaption></figure>
+        <h2 class="font-display font-extrabold tracking-tight text-[1.35rem] leading-snug text-ink-950 !mt-9 !mb-0">Po drodze: kanion i katedra z tego samego drewna</h2>
+        <p>Jadąc z Ałmaty w te strony, zostaw sobie czas na Szaryn. Kanion ciągnie się na około 80 kilometrów, a jego najsłynniejszy fragment, Dolina Zamków, to rdzawe ściany i skalne wieże wysokie na mniej więcej 90–100 metrów. Po chłodnym, iglastym Kaindy wygląda jak scenografia z innej planety.</p>
+        <p>Na sam koniec, już w Ałmatach, czeka puenta do historii o trzęsieniu. W parku Panfiłowców stoi Sobór Wniebowstąpienia Pańskiego, zwany katedrą Zenkowa: żółta, z kolorowymi kopułami, wysoka na 56 metrów i zbudowana w latach 1904–1907 w ogromnej większości z tienszańskiego świerka.</p>
+        <p>Gdy w 1911 roku miasto wokół niej się waliło, drewniana katedra przetrwała z niewielkimi uszkodzeniami. Drewno pracowało razem z ziemią, pomagały też metalowe wzmocnienia.</p>
+        <p>Często usłyszysz, że wzniesiono ją bez jednego gwoździa. To legenda: w konstrukcji są i gwoździe, i śruby.</p>
+        <figure class="!my-8"><div class="relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink-900/5"><img src="https://images.pexels.com/photos/7597908/pexels-photo-7597908.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Katedra Zenkowa w Ałmatach zimą, w okolicy trasy do Kaindy" loading="lazy" onerror="this.closest('figure').remove()" class="absolute inset-0 w-full h-full object-cover"></div><figcaption class="mt-2 text-[13px] leading-snug text-ink-700/70">Katedra Zenkowa w Ałmatach zimą, w okolicy trasy do Kaindy · Zdjęcie: Erke Baytokaeva / <a href="https://www.pexels.com" target="_blank" rel="noopener" class="underline">Pexels</a></figcaption></figure>
+        <h2 class="font-display font-extrabold tracking-tight text-[1.35rem] leading-snug text-ink-950 !mt-9 !mb-0">Pogoda i sezon: kiedy jechać</h2>
+        <p>Najwięcej ludzi przyjeżdża w lipcu i sierpniu. Czerwiec daje najczystszą wodę i kwitnące łąki, a wrzesień złote brzozy wokół ciemnych świerków, i to jest miesiąc, z którego pochodzi wiele najbardziej znanych zdjęć jeziora.</p>
+        <p>Po połowie października trzeba się liczyć z pierwszym śniegiem. Od grudnia do marca jezioro jest skute lodem, a droga z Saty bywa nieprzejezdna, więc zimowy wyjazd ma sens tylko z miejscowym kierowcą, który zna trasę.</p>
+        <p>Wiosną przeszkadzają roztopy i błoto. Latem pamiętaj, że to góry: nawet po ciepłym dniu noc potrafi być bardzo zimna.</p>
+        <p>Najlepsze światło jest wcześnie rano. To argument za noclegiem w Saty, bo kto wyjeżdża z Ałmaty tego samego dnia, ma przed sobą kilka godzin samej drogi i dociera nad wodę razem z innymi.</p>
+        <figure class="!my-8"><div class="relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink-900/5"><img src="https://images.pexels.com/photos/39859358/pexels-photo-39859358.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Dolina Zamków w kanionie Szaryn, po drodze z Ałmaty w rejon Kaindy" loading="lazy" onerror="this.closest('figure').remove()" class="absolute inset-0 w-full h-full object-cover"></div><figcaption class="mt-2 text-[13px] leading-snug text-ink-700/70">Dolina Zamków w kanionie Szaryn, po drodze z Ałmaty w rejon Kaindy · Zdjęcie: Necip Duman / <a href="https://www.pexels.com" target="_blank" rel="noopener" class="underline">Pexels</a></figcaption></figure>
+        <h2 class="font-display font-extrabold tracking-tight text-[1.35rem] leading-snug text-ink-950 !mt-9 !mb-0">Jak dotrzeć do jeziora Kaindy</h2>
+        <p>Pierwszy etap jest zaskakująco prosty. Od 31 maja 2026 roku LOT lata bez przesiadki z Warszawy do Ałmaty, lot trwa około 6,5 godziny, a w rozkładzie zimowym zapowiedziano trzy rejsy w tygodniu. Dalej jedziesz samochodem, z wycieczką albo prywatnym transferem, bo na rozkładowy autobus do Saty nie ma co liczyć.</p>
+        <figure class="ow-box ow-map"><h4>Droga do zatopionego lasu (schemat, nie w skali)</h4><svg viewBox="0 0 360 330" role="img" aria-label="Schemat: z Ałmaty na wschód obok kanionu Szaryn do wsi Saty, stamtąd do jezior Kołsajskich i Kaindy" font-family="Inter,sans-serif">
+<rect width="360" height="330" rx="18" fill="#fff"/>
+<path d="M50 70 C130 50 210 70 262 105 C290 130 292 160 268 190" fill="none" stroke="#0b6e72" stroke-width="3"/>
+<path d="M268 190 C220 215 150 220 100 268" fill="none" stroke="#a4561a" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M268 190 C285 225 280 245 264 270" fill="none" stroke="#a4561a" stroke-width="2.5" stroke-dasharray="6 5"/>
+<circle cx="50" cy="70" r="9" fill="#0f3f47"/><text x="24" y="42" font-size="15" font-weight="700" fill="#0f3f47">Ałmaty</text><text x="24" y="102" font-size="12" fill="#2b4a50">lotnisko, katedra</text>
+<circle cx="262" cy="105" r="8" fill="#a4561a"/><text x="338" y="80" text-anchor="end" font-size="14" font-weight="700" fill="#7a3d0e">kanion Szaryn</text>
+<circle cx="268" cy="190" r="9" fill="#0f3f47"/><text x="252" y="182" text-anchor="end" font-size="15" font-weight="700" fill="#0f3f47">Saty</text>
+<circle cx="264" cy="272" r="11" fill="#0b6e72"/><text x="264" y="302" text-anchor="middle" font-size="15" font-weight="700" fill="#0b6e72">Kaindy</text><text x="264" y="319" text-anchor="middle" font-size="12" fill="#2b4a50">ok. 10–12 km od Saty</text>
+<circle cx="100" cy="268" r="10" fill="#0b6e72"/><text x="100" y="298" text-anchor="middle" font-size="15" font-weight="700" fill="#0b6e72">Kołsaj</text><text x="100" y="315" text-anchor="middle" font-size="12" fill="#2b4a50">ok. 15 km od Saty</text>
+<text x="24" y="150" font-size="12" fill="#2b4a50">Ałmaty–Kaindy:</text>
+<text x="24" y="168" font-size="12" fill="#2b4a50">ok. 130 km w linii prostej,</text>
+<text x="24" y="186" font-size="12" fill="#2b4a50">ok. 280–320 km drogą</text>
+</svg><figcaption class="ow-src">Źródło: Wikipedia, Atlas Obscura, Lonely Planet, UVU. Linia ciągła: główny dojazd, przerywana: odcinki górskie.</figcaption></figure>
+        <p>Zanim pojedziesz, odhacz kilka rzeczy:</p>
+        <ul class="list-disc pl-5 space-y-2 marker:text-accent-500"><li>Sprawdź aktualne informacje MSZ o Kazachstanie i zasady wjazdu na gov.pl.</li><li>Na ostatni odcinek z Saty weź auto terenowe albo skorzystaj z miejscowego transportu, po deszczu zwykłe auto nie wystarczy.</li><li>Kaindy i Kołsaj mają osobne wejścia i osobne bilety.</li><li>Spakuj ciepłą kurtkę także latem i nie wchodź do wody, kąpiel jest zakazana.</li><li>Sprawdź rozkład LOT w dniu rezerwacji, zimą lotów jest mniej.</li></ul>
+        <p>A nad brzegiem poprowadź wzrok po jednym pniu, od czubka do linii wody, i dalej w dół. To, co sterczy, słońce i wiatr obierały przez ponad sto lat. To, co pod spodem, wciąż ma gałęzie świerka, który być może swój ostatni słój dopisał w 1888 roku.</p>
+        <p><span class="ow-note block text-[12.5px] text-ink-400 leading-relaxed">Źródła (dostęp 16 grudnia 2026): <a href="https://en.wikipedia.org/wiki/Lake_Kaindy" target="_blank" rel="noopener" class="underline">Wikipedia: Lake Kaindy</a>, <a href="https://ideas.repec.org/a/spr/nathaz/v121y2025i3d10.1007_s11069-024-06927-0.html" target="_blank" rel="noopener" class="underline">Miramont i in., Natural Hazards 121(3), 2025</a>, <a href="https://en.wikipedia.org/wiki/1911_Kebin_earthquake" target="_blank" rel="noopener" class="underline">Wikipedia: 1911 Kebin earthquake</a>, <a href="https://www.discoverwildlife.com/trees/lake-kaindy-kazakhstan" target="_blank" rel="noopener" class="underline">Discover Wildlife</a>, <a href="https://www.iflscience.com/kaindy-lake-the-eerie-underwater-forest-in-the-tian-shan-mountains-82494" target="_blank" rel="noopener" class="underline">IFLScience</a>, <a href="https://www.atlasobscura.com/places/kaindy-lake" target="_blank" rel="noopener" class="underline">Atlas Obscura: Kaindy</a>, <a href="https://uvu.kz/en/guides/kaindy-lake/" target="_blank" rel="noopener" class="underline">UVU: Kaindy Lake</a>, <a href="https://about-kazakhstan.com/kolsai-lakes/" target="_blank" rel="noopener" class="underline">About Kazakhstan: Kolsai</a>, <a href="https://en.wikipedia.org/wiki/Kolsay_Lakes_National_Park" target="_blank" rel="noopener" class="underline">Wikipedia: Kolsay Lakes National Park</a>, <a href="https://tourism-villages.unwto.org/en/?p=16075" target="_blank" rel="noopener" class="underline">UN Tourism: Saty</a>, <a href="https://atlasobscura.com/places/charyn-canyon" target="_blank" rel="noopener" class="underline">Atlas Obscura: Charyn</a>, <a href="https://www.nationalgeographic.com/travel/article/hiking-kazakhstan-charyn-canyon-national-park" target="_blank" rel="noopener" class="underline">National Geographic: Charyn</a>, <a href="https://en.wikipedia.org/wiki/Ascension_Cathedral,_Almaty" target="_blank" rel="noopener" class="underline">Wikipedia: katedra Zenkowa</a>, <a href="https://atlasobscura.com/places/ascension-cathedral" target="_blank" rel="noopener" class="underline">Atlas Obscura: katedra</a>, <a href="https://pressoffice.lot.com/460214-from-the-tian-shan-mountains-to-the-steppes-of-asia-lot-polish-airlines-launches-flights-to-almaty" target="_blank" rel="noopener" class="underline">LOT, 1 czerwca 2026</a>. Zdjęcia: Mohd Atir, Necip Duman, Erke Baytokaeva / <a href="https://www.pexels.com" target="_blank" rel="noopener" class="underline">Pexels</a>.</span></p>
+      </div>
+
+      <div class="mt-14 pt-8 border-t border-ink-900/[0.08] flex flex-wrap items-center justify-between gap-4">
+        <a href="../newsy.html" class="pressable inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white font-semibold text-[13.5px] px-5 py-3 rounded-full transition-colors duration-160">
+          Zobacz więcej newsów
+        </a>
+        <a href="../index.html#pobierz" class="pressable inline-flex items-center gap-2 bg-white hover:bg-ink-50 border border-ink-900/12 text-ink-900 font-semibold text-[13.5px] px-5 py-3 rounded-full transition-colors duration-160">
+          Pobierz aplikację
+        </a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="border-t border-ink-900/[0.07] py-12">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-wrap items-center justify-between gap-6 mb-8">
+      <a href="../index.html" class="flex items-center gap-2.5">
+        <img src="..//logo.svg" alt="OgarnijWakacje.pl" class="h-11 w-auto" />
+      </a>
+      <div class="flex flex-wrap gap-x-7 gap-y-2 text-[12.5px] font-medium text-ink-500">
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/newsy.html'>Newsy</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/miejsca.html'>Miejsca</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/ciekawostki.html'>Ciekawostki</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/poradniki.html'>Poradniki</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/o-nas.html'>O nas</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/kontakt.html'>Kontakt</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/poznaj-aplikacje.html'>Poznaj aplikację</a>
+        <a href="../index.html#pobierz" class="hover:text-ink-900 transition-colors duration-160">Beta</a>
+      </div>
+    </div>
+    <div class="pt-6 border-t border-ink-900/[0.07] flex flex-wrap justify-between gap-3 text-[12px] text-ink-400">
+      <span>© 2026 OgarnijWakacje.pl. Wszelkie prawa zastrzeżone.</span>
+      <span class="flex gap-4"><a class='hover:text-ink-700 transition-colors duration-160' href='/o-nas.html'>Redakcja</a><a class='hover:text-ink-700 transition-colors duration-160' href='/kontakt.html'>Reklama</a><a class='hover:text-ink-700 transition-colors duration-160' href='/regulamin.html'>Regulamin</a><a class='hover:text-ink-700 transition-colors duration-160' href='/polityka-prywatnosci.html'>RODO</a><a href="#" id="cookieSettingsLink" class="hover:text-ink-700 transition-colors duration-160">Ustawienia cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });
+  window.addEventListener('load', () => { if (window.lucide) lucide.createIcons(); });
+  (function () {
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    if (!btn || !menu) return;
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.innerHTML = open ? '<i data-lucide="x" class="w-4.5 h-4.5"></i>' : '<i data-lucide="menu" class="w-4.5 h-4.5"></i>';
+      if (window.lucide) lucide.createIcons();
+    });
+  })();
+  document.querySelectorAll('.pressable').forEach(function (el) {
+    el.classList.add('transition-transform');
+  });
+</script>
+</body>
+</html>
