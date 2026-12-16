@@ -590,5 +590,29 @@
       "powod": "kolej w Andach bez rezerwowalnej atrakcji GetYourGuide"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-16",
+    "slug": "nara-on-matsuri-2026-pochod-1000-osob-50-koni",
+    "temat": "Nara (Japonia): 891. festiwal Kasuga Wakamiya On-Matsuri 15-18.12.2026, pochód ok. 1000 osób i 50 koni 17.12, nocny rytuał w ciemności, program i dojazd",
+    "tag": "Kierunki",
+    "kategoria": "newsy",
+    "wariant": "9 Program",
+    "forma": "",
+    "otwarcie": "Festiwal On-Matsuri w Narze rozpoczął się we wtorek 15 grudnia 2026 roku i potrwa do piątku 18 grudnia.",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://onmatsuri.kasugataisha.or.jp/gyouji/",
+      "https://onmatsuri.kasugataisha.or.jp/owatarishiki/",
+      "https://onmatsuri.kasugataisha.or.jp/otabisyosai/",
+      "https://onmatsuri.kasugataisha.or.jp/wakamiya/",
+      "https://narashikanko.or.jp/feature/onmatsuri",
+      "https://yamatoji.nara-kankou.or.jp/01shaji/01jinja/01north_area/kasugataisha/event/w5wbr6xzmy/",
+      "https://narashikanko.or.jp/en/feature/world-heritage",
+      "https://www.kansai-airport.or.jp/en/node/22026"
+    ],
+    "zdjecie": "Pexels 31569902 Francesco Albanese (główne); 30670640 Sheldon Li",
+    "afiliacja": null,
+    "tryb": "AUTO"
   }
 ]
