@@ -614,5 +614,38 @@
     "zdjecie": "Pexels 31569902 Francesco Albanese (główne); 30670640 Sheldon Li",
     "afiliacja": null,
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-16",
+    "slug": "jezioro-kaindy-kazachstan-zatopiony-las-trzesienie-ziemi",
+    "temat": "Jezioro Kaindy (Kazachstan): zatopiony las świerków i spór o datę powstania (1911 kontra 1889)",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "mit kontra fakt",
+    "otwarcie": "Pod powierzchnią jeziora Kaindy stoi las.",
+    "ciekawostka": "Słoje zatopionych świerków wskazują, że jezioro powstało po 1888 i przed 1898 r., być może przez trzęsienie z 1889 r., a nie 1911 (Miramont i in., Natural Hazards 2025, ideas.repec.org).",
+    "zdjecie": [
+      "Pexels 34635345 Mohd Atir (główne)",
+      "39859807 Necip Duman",
+      "7597908 Erke Baytokaeva",
+      "39859358 Necip Duman",
+      "33452167 Naimish Verma (karta partnerska)"
+    ],
+    "zrodla": [
+      "https://en.wikipedia.org/wiki/Lake_Kaindy",
+      "https://ideas.repec.org/a/spr/nathaz/v121y2025i3d10.1007_s11069-024-06927-0.html",
+      "https://en.wikipedia.org/wiki/1911_Kebin_earthquake",
+      "https://www.discoverwildlife.com/trees/lake-kaindy-kazakhstan",
+      "https://www.iflscience.com/kaindy-lake-the-eerie-underwater-forest-in-the-tian-shan-mountains-82494",
+      "https://uvu.kz/en/guides/kaindy-lake/",
+      "https://about-kazakhstan.com/kolsai-lakes/",
+      "https://pressoffice.lot.com/460214-from-the-tian-shan-mountains-to-the-steppes-of-asia-lot-polish-airlines-launches-flights-to-almaty"
+    ],
+    "afiliacja": {
+      "partner": "getyourguide",
+      "q": "Kaindy Lake Almaty",
+      "cmp": "www_jezioro_kaindy_kazachstan_zatopiony_las_trzesienie_ziemi"
+    },
+    "tryb": "AUTO"
   }
 ]
