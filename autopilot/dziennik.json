@@ -647,5 +647,31 @@
       "cmp": "www_jezioro_kaindy_kazachstan_zatopiony_las_trzesienie_ziemi"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-17",
+    "slug": "newgrange-przesilenie-zimowe-2026-slonce-w-grobowcu-transmisja",
+    "temat": "Newgrange (Irlandia): przesilenie zimowe 18-22.12.2026, loteria 38 osób z 34 263 zgłoszeń, transmisja OPW 21.12 o 8:40 (9:40 w Polsce), dojazd i zwiedzanie zimą",
+    "tag": "Natura",
+    "kategoria": "newsy",
+    "wariant": "4 Kluczowe liczby",
+    "forma": "",
+    "otwarcie": "Od piątku 18 do wtorku 22 grudnia 2026 roku wschodzące słońce ma szansę wejść do wnętrza Newgrange",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://heritageireland.ie/visit/newgrange-winter-solstice/",
+      "https://heritageireland.ie/visit/places-to-visit/bru-na-boinne-visitor-centre-newgrange-knowth-and-dowth/",
+      "https://droghedalife.com/newgrange-winter-solstice-lottery-2026/",
+      "https://www.irishamerica.com/2026/12/watch-the-winter-solstice-live-from-irish-heritage-site-without-leaving-your-home/",
+      "https://museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Irish-Antiquities-Articles/The-Winter-solstice-at-Newgrange",
+      "https://en.wikipedia.org/wiki/Newgrange",
+      "https://www.myirishcousin.com/blog/newgrange-winter-solstice"
+    ],
+    "zdjecie": "Pexels 29508354 Phil Evenden (główne); 37786260 Anna Lupa",
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "bramka p. 4: w wyszukiwaniu potwierdzono tylko jedną konkretną wycieczkę z Newgrange (wymagane 3)"
+    },
+    "tryb": "AUTO"
   }
 ]
