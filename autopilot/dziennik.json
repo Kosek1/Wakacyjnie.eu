@@ -673,5 +673,33 @@
       "powod": "bramka p. 4: w wyszukiwaniu potwierdzono tylko jedną konkretną wycieczkę z Newgrange (wymagane 3)"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-17",
+    "slug": "parowozy-furka-wietnam-powrot-do-szwajcarii-1990",
+    "temat": "Parowozy zębate z kolei Furka: sprzedane w 1947 do Indochin, odzyskane z Wietnamu w 1990; składany most Steffenbach",
+    "tag": "Trendy",
+    "kategoria": "ciekawostki",
+    "forma": "mini-reportaż",
+    "otwarcie": "Sierpień 1990 roku, środkowy Wietnam, godziny po północy.",
+    "ciekawostka": "Statek z parowozami wypłynął 20.09.1990 jako enerdowski i zmienił banderę na morzu po zjednoczeniu Niemiec (DFB, Back to Switzerland); most Steffenbach jest co jesień składany przed lawinami (gourmetmedia.ch, geoblog.ch).",
+    "zrodla": [
+      "https://www.dfb.ch/en/stories/backtoswitzerland",
+      "https://www.dfb.ch/en/stories/lok-1-geschichte",
+      "https://en.wikipedia.org/wiki/Furka_Steam_Railway",
+      "https://en.wikipedia.org/wiki/Furka_Oberalp_Railway",
+      "https://gourmetmedia.ch/artikel/seit-30-jahren-befahren-historische-zuege-die-furka-bergstrecke",
+      "https://geoblog.ch/854-steffenbachtobel/"
+    ],
+    "zdjecie": {
+      "id": 36206780,
+      "fotograf": "Oskar Gross",
+      "w_tresci": {
+        "id": 6617613,
+        "fotograf": "Nam Phong Bùi"
+      }
+    },
+    "afiliacja": null,
+    "tryb": "AUTO"
   }
 ]
