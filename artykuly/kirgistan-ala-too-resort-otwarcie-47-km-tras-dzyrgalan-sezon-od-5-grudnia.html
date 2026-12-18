@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>
+  // telefon: wersja mobilna strony głównej (pełną wersję wymusza ?pelna=1, zapamiętane w tej sesji)
+  (function(){ try{
+    if (!/^\/(index(\.html)?)?$/.test(location.pathname)) return; // tylko strona główna — nie artykuły, do których skopiowano <head>
+    if (/[?&]pelna=1/.test(location.search)) { sessionStorage.setItem('pelna','1'); return; }
+    if (sessionStorage.getItem('pelna') === '1') return;
+    if (window.matchMedia('(max-width: 639px)').matches) location.replace('/mobile.html');
+  }catch(e){} })();
+</script>
+<title>Kirgistan otworzył pierwszy kurort Ala-Too: 47 km tras w dolinie Dżyrgałan, sezon od 5 grudnia — OgarnijWakacje.pl</title>
+<meta name="description" content="Pierwszą część kurortu Ala-Too Resort w kirgiskiej dolinie Dżyrgałan otwarto 1 grudnia 2026. Na start 47 km tras, sześć kolei linowych i 36 chalet, a narciarze jeżdżą od 5 grudnia." />
+<link rel="canonical" href="https://ogarnijwakacje.pl/" />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<meta name="impact-site-verification" content="eac70558-fdec-4e3d-9897-d2bd83044a36" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+          display: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui'],
+        },
+        colors: {
+          ink: {
+            950: '#141310',
+            900: '#1c1a16',
+            800: '#2a2722',
+            700: '#3e3a32',
+            600: '#5c5648',
+            500: '#7a7364',
+            400: '#a39c8c',
+            300: '#c7c0b1',
+            200: '#e2ddd0',
+            100: '#efebe1',
+            50: '#faf8f3',
+          },
+          accent: {
+            50: '#fff4e9',
+            100: '#ffe2c4',
+            300: '#ffb570',
+            500: '#e8752e',
+            600: '#c85f1e',
+            700: '#a14a17',
+          },
+          leaf: {
+            500: '#3f6a52',
+            600: '#345a44',
+          },
+          teal: {
+            50: '#eaf7f6',
+            100: '#cdeeec',
+            500: '#4fb8b3',
+            600: '#3b9a95',
+          },
+        },
+        boxShadow: {
+          soft: '0 1px 2px rgba(20,19,16,0.04), 0 12px 28px -8px rgba(20,19,16,0.10)',
+          softer: '0 1px 1px rgba(20,19,16,0.03), 0 6px 16px -6px rgba(20,19,16,0.08)',
+          lifted: '0 30px 70px -20px rgba(20,19,16,0.35)',
+        },
+        transitionTimingFunction: {
+          out: 'cubic-bezier(0.23, 1, 0.32, 1)',
+          inout: 'cubic-bezier(0.77, 0, 0.175, 1)',
+        },
+        borderRadius: {
+          '4xl': '2rem',
+        },
+      },
+    },
+  };
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+<style>
+  :root{
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  }
+  html{ scroll-behavior: smooth; }
+  body{ font-family:'Inter', sans-serif; background:#faf8f3; }
+  h1,h2,h3,h4,h5,.font-display{ font-family:'Plus Jakarta Sans', sans-serif; }
+
+  ::selection{ background:#ffb570; color:#1c1a16; }
+
+  /* focus ring — visible, calm */
+  a:focus-visible, button:focus-visible, input:focus-visible{
+    outline: 2px solid #e8752e;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* reveal-on-scroll */
+  .reveal{ opacity:0; transform: translateY(14px); transition: opacity 620ms var(--ease-out), transform 620ms var(--ease-out); }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+
+  /* cookie consent banner */
+  #cookieBanner{ opacity:0; transform: translateY(16px); transition: opacity 260ms var(--ease-out), transform 260ms var(--ease-out); }
+  #cookieBanner.in{ opacity:1; transform: translateY(0); }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .reveal{ transition: opacity 200ms ease !important; transform:none !important; }
+    *{ animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+
+  /* press feedback for interactive controls */
+  .pressable{ transition: transform 160ms var(--ease-out); }
+  .pressable:active{ transform: scale(0.97); }
+
+  /* range slider */
+  input[type="range"]{ -webkit-appearance:none; appearance:none; width:100%; height:4px; border-radius:99px; background:#e2ddd0; outline:none; }
+  input[type="range"]::-webkit-slider-thumb{
+    -webkit-appearance:none; appearance:none; width:18px; height:18px; border-radius:50%;
+    background:#e8752e; border:3px solid #fff; box-shadow:0 1px 4px rgba(20,19,16,0.35);
+    cursor:pointer; transition: transform 160ms var(--ease-out);
+  }
+  input[type="range"]:active::-webkit-slider-thumb{ transform: scale(1.15); }
+  input[type="range"]::-moz-range-thumb{
+    width:16px; height:16px; border-radius:50%; background:#e8752e; border:3px solid #fff;
+    box-shadow:0 1px 4px rgba(20,19,16,0.35); cursor:pointer;
+  }
+
+  /* ranking bars */
+
+  /* quiz */
+  .quiz-step{ display:none; }
+  .quiz-step.active{ display:block; }
+  .quiz-result-panel{ display:none; }
+  .quiz-result-panel.active{ display:grid; }
+
+  /* showcase tabs */
+  .app-screen{ position:absolute; inset:0; opacity:0; transform: scale(1.02); filter: blur(6px); transition: opacity 480ms var(--ease-in-out), transform 480ms var(--ease-in-out), filter 480ms var(--ease-in-out); pointer-events:none; }
+  .app-screen.active{ opacity:1; transform: scale(1); filter: blur(0); pointer-events:auto; }
+  .showcase-progress > div{ height:100%; width:0%; background:#ffb570; }
+  .showcase-progress > div.filling{ animation: fillbar 5000ms linear forwards; }
+  .showcase-progress > div.filled{ width:100%; }
+  @keyframes fillbar{ from{ width:0%; } to{ width:100%; } }
+
+  /* mobile menu */
+  #mobileMenu{ transform: translateY(-8px); opacity:0; pointer-events:none; transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out); }
+  #mobileMenu.open{ transform: translateY(0); opacity:1; pointer-events:auto; }
+
+  .trip-card{ background-size:cover; background-position:center; }
+  .glass-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+
+  /* subtle float animation for hero decorative chips */
+  @keyframes floaty{ 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-8px); } }
+  .float-slow{ animation: floaty 6s var(--ease-in-out) infinite; }
+  .float-slower{ animation: floaty 8s var(--ease-in-out) infinite; animation-delay: .8s; }
+
+  /* "Poznaj aplikację" nav item — tiny phone + palm duo that wakes up on hover */
+  .app-nav-icons{ transform-origin: bottom left; }
+  .app-nav-phone, .app-nav-palm{
+    transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+  }
+  @media (hover: hover) and (pointer: fine){
+    .app-nav-link:hover .app-nav-phone{ transform: translateY(-3px) rotate(-8deg); box-shadow: 0 3px 8px rgba(232,117,46,0.22); }
+    .app-nav-link:hover .app-nav-palm{ transform: translateY(-4px) rotate(10deg); }
+    .app-nav-link:active .app-nav-phone{ transform: translateY(-1px) rotate(-4deg) scale(0.95); }
+    .app-nav-link:active .app-nav-palm{ transform: translateY(-2px) rotate(6deg) scale(0.95); }
+  }
+
+  /* flying parrot decoration in the hero background */
+  .parrot-fly{ position:absolute; left:-10%; top:58%; filter: drop-shadow(0 6px 10px rgba(20,19,16,0.18)); animation: parrotFly 22s var(--ease-in-out) infinite; }
+  @keyframes parrotFly{
+    0%   { left:-10%; top:60%; transform: translateY(0) rotate(-4deg); }
+    20%  { left:18%;  top:38%; transform: translateY(-14px) rotate(2deg); }
+    45%  { left:50%;  top:20%; transform: translateY(8px) rotate(-3deg); }
+    70%  { left:80%;  top:34%; transform: translateY(-10px) rotate(3deg); }
+    100% { left:112%; top:18%; transform: translateY(0) rotate(-4deg); }
+  }
+
+  /* animated weather badge icon */
+  #weatherBadgeIcon svg{ overflow: visible; }
+  .wx-sun{ transform-origin: 16px 16px; animation: wxSpin 26s linear infinite; }
+  @keyframes wxSpin{ to{ transform: rotate(360deg); } }
+  .wx-glow{ animation: wxGlow 3.2s var(--ease-in-out) infinite; transform-origin: 16px 16px; }
+  @keyframes wxGlow{ 0%,100%{ opacity:.55; transform: scale(1); } 50%{ opacity:.9; transform: scale(1.12); } }
+  .wx-cloud{ animation: wxSway 6s var(--ease-in-out) infinite; transform-origin: 16px 20px; }
+  @keyframes wxSway{ 0%,100%{ transform: translateX(-1.5px); } 50%{ transform: translateX(1.5px); } }
+  .wx-drop{ animation: wxDrop 1.3s linear infinite; }
+  @keyframes wxDrop{ 0%{ transform: translateY(-2px); opacity:0; } 25%{ opacity:1; } 90%{ opacity:0; } 100%{ transform: translateY(7px); opacity:0; } }
+  .wx-flake{ animation: wxFlake 2.6s linear infinite; }
+  @keyframes wxFlake{ 0%{ transform: translate(0,-2px); opacity:0; } 20%{ opacity:1; } 90%{ opacity:0; } 100%{ transform: translate(2px,8px); opacity:0; } }
+  .wx-fog-line{ animation: wxFog 3.4s var(--ease-in-out) infinite; }
+  @keyframes wxFog{ 0%,100%{ transform: translateX(-1.5px); opacity:.55; } 50%{ transform: translateX(1.5px); opacity:1; } }
+  .wx-bolt{ animation: wxBolt 2s ease-in-out infinite; }
+  @keyframes wxBolt{ 0%,45%,100%{ opacity:.35; } 50%,58%{ opacity:1; } 65%{ opacity:.35; } }
+
+  /* vintage postcard treatment for the hero card */
+  .postcard-card{
+    position:relative;
+    background:
+      radial-gradient(ellipse at center, transparent 60%, rgba(120,86,38,.05) 100%),
+      radial-gradient(circle at 18% 28%, rgba(120,86,38,.035) 0, transparent 3px) 0 0/150px 150px,
+      radial-gradient(circle at 66% 74%, rgba(120,86,38,.03) 0, transparent 3px) 0 0/170px 170px,
+      radial-gradient(circle at 82% 18%, rgba(120,86,38,.035) 0, transparent 3px) 0 0/130px 130px,
+      radial-gradient(circle at 30% 88%, rgba(120,86,38,.03) 0, transparent 3px) 0 0/190px 190px,
+      #ffffff;
+    box-shadow: 0 0 0 2px #b8863f, 0 0 0 8px #ffffff, 0 0 0 10px #b8863f, 0 25px 70px -20px rgba(20,19,16,.35);
+  }
+  .postcard-corner{ position:absolute; width:30px; height:30px; opacity:.85; z-index:1; }
+  .postcard-watermark{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none; opacity:.06; z-index:-1; }
+  .postcard-stamp{
+    position:absolute; top:18px; right:18px; width:78px; z-index:2;
+    background:#ffffff; border:2px dashed #b8863f; border-radius:2px;
+    padding:8px 6px 7px; text-align:center; transform:rotate(6deg);
+    box-shadow: 2px 3px 6px rgba(70,45,15,.25);
+  }
+  .postcard-postmark{
+    position:absolute; top:40px; right:66px; z-index:3; width:82px; height:82px;
+    opacity:.8; transform:rotate(-12deg); mix-blend-mode:multiply; pointer-events:none;
+  }
+
+  /* WINTER 2026 destinations — bento grid */
+  .winter-card{ position:relative; border-radius:1.75rem; overflow:hidden; background:#0b1830; box-shadow: 0 1px 1px rgba(20,19,16,0.03), 0 6px 16px -6px rgba(20,19,16,0.08); transition: transform 420ms var(--ease-out), box-shadow 420ms var(--ease-out), opacity 380ms var(--ease-out); }
+  .winter-card:hover{ transform: translateY(-6px); box-shadow: 0 25px 60px -20px rgba(11,24,48,0.45); }
+  .winter-card img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform 700ms var(--ease-out); }
+  .winter-card:hover img{ transform: scale(1.07); }
+  .winter-card .winter-scrim{ position:absolute; inset:0; background: linear-gradient(180deg, rgba(11,20,38,0.05) 0%, rgba(11,20,38,0.18) 42%, rgba(8,15,30,0.92) 100%); }
+  .winter-card .winter-ring{ position:absolute; inset:0; border-radius:1.75rem; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.14); transition: box-shadow 420ms var(--ease-out); pointer-events:none; }
+  .winter-card:hover .winter-ring{ box-shadow: inset 0 0 0 1.5px rgba(255,181,112,0.55); }
+  .winter-card.is-hidden{ opacity:0; transform: scale(0.94); pointer-events:none; }
+  .winter-chip{ backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22); }
+  .winter-cta{ transition: transform 280ms var(--ease-out); }
+  .winter-card:hover .winter-cta{ transform: translateX(3px); }
+
+  /* =====================================================================
+     WSPÓLNY JĘZYK 3 SEKCJI: baner offline, statystyki, kalkulator
+     promień panelu 28px, wewnętrzny 20px, obramowania 1px, liczby tabular
+     ===================================================================== */
+  .num-display{ font-family:'Plus Jakarta Sans', sans-serif; font-weight:800; letter-spacing:-0.04em; font-variant-numeric: tabular-nums; line-height:1; }
+  .num-unit{ font-weight:600; letter-spacing:-0.01em; color:#8a97a8; font-size:.42em; margin-left:.12em; }
+
+  /* paleta 3 sekcji, wzięta ze zdjęcia w banerze (skrzydło nad chmurami o zachodzie):
+     łupek #1d2735 / #4a5a70, mgła #e8edf3 / #f3f6f9, brzoskwinia #f2a77a */
+  .sky-slate{ color:#1d2735; }
+
+  /* --- baner "Pobierz przed wyjazdem, czytaj offline": zdjęcie z Pexels --- */
+  .offline-photo{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:62% 50%; }
+  .offline-scrim{
+    position:absolute; inset:0;
+    background:
+      linear-gradient(180deg, rgba(18,24,34,.35) 0%, rgba(18,24,34,.80) 100%);
+  }
+  @media (min-width:1024px){
+    .offline-scrim{
+      background:
+        linear-gradient(90deg, rgba(18,24,34,.55) 0%, rgba(18,24,34,.25) 50%, rgba(18,24,34,.10) 100%),
+        linear-gradient(0deg, rgba(18,24,34,.35) 0%, rgba(18,24,34,0) 35%);
+    }
+  }
+  .offline-status{
+    display:flex; align-items:center; gap:12px;
+    padding:10px 16px 10px 10px; border-radius:16px; background:rgba(18,24,34,.55);
+    border:1px solid rgba(255,255,255,.14); box-shadow: 0 18px 40px -14px rgba(0,0,0,.5);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  }
+
+  /* okno samolotu z roletą (przeciąganie) — za szybą ostre zdjęcie, wokół rozmyte */
+  @media (min-width:1024px){
+    .offline-photo--blur{ filter: blur(22px) saturate(1.05) brightness(.72); transform: scale(1.12); }
+  }
+  .cabin{ position:relative; width:280px; height:372px; margin:0 auto; }
+  .cabin-bezel{
+    position:absolute; left:50%; top:0; width:232px; height:318px; margin-left:-116px; border-radius:116px;
+    background: linear-gradient(165deg,#f6f8fb 0%,#cdd5df 100%);
+    box-shadow: inset 0 2px 3px rgba(255,255,255,.95), inset 0 -12px 24px rgba(29,39,53,.20), 0 28px 60px -20px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.25);
+  }
+  .cabin-glass{
+    position:absolute; inset:17px; border-radius:99px; overflow:hidden; isolation:isolate;
+    background:#2b3442; cursor:grab; touch-action:none; outline:none;
+  }
+  .cabin-glass:active{ cursor:grabbing; }
+  .cabin-glass:focus-visible{ box-shadow: 0 0 0 3px #f6c4a0; }
+  .cabin-glass::after{
+    content:''; position:absolute; inset:0; border-radius:inherit; pointer-events:none; z-index:5;
+    box-shadow: inset 0 8px 20px rgba(0,0,0,.55), inset 0 0 0 1px rgba(0,0,0,.3);
+    background: linear-gradient(125deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.12) 42%, rgba(255,255,255,0) 52%);
+  }
+  .cabin-view{
+    position:absolute; inset:-6%; width:112%; height:112%; object-fit:cover; object-position:68% 42%;
+    animation: cabinFloat 14s var(--ease-in-out) infinite alternate;
+  }
+  @keyframes cabinFloat{ from{ transform: translate(0,0) rotate(0deg); } to{ transform: translate(-2.5%,1.5%) rotate(-.6deg); } }
+  .cabin-shade{
+    --shade: 78%;
+    position:absolute; left:0; right:0; top:0; height:100%; z-index:4;
+    transform: translateY(calc(-100% + var(--shade)));
+    transition: transform 1400ms var(--ease-out);
+    background: repeating-linear-gradient(180deg,#f4f6f9 0 10px,#e2e7ee 10px 11px);
+    box-shadow: 0 6px 14px -4px rgba(0,0,0,.5);
+  }
+  .cabin-shade.dragging{ transition:none; }
+  .cabin-shade::after{
+    content:''; position:absolute; left:0; right:0; bottom:0; height:16px;
+    background: linear-gradient(180deg,#dce2ea,#c3ccd7);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.8);
+  }
+  .cabin-shade::before{
+    content:''; position:absolute; left:50%; bottom:5px; width:34px; height:5px; margin-left:-17px; z-index:1;
+    border-radius:3px; background:#97a3b3; box-shadow: inset 0 1px 1px rgba(0,0,0,.25);
+  }
+  .cabin-hint{ position:absolute; left:0; right:0; top:332px; text-align:center; font-size:12px; color:rgba(255,255,255,.6); }
+  .cabin .offline-status{ position:absolute; left:-56px; top:250px; z-index:6; }
+  @media (prefers-reduced-motion: reduce){ .cabin-view{ animation:none; } .cabin-shade{ transition:none; } }
+
+  /* =====================================================================
+     MODUŁY "ODKRYWAJ": Miejsca / Ciekawostki / Poradniki
+     ===================================================================== */
+  [data-swap]{ transition: opacity 200ms var(--ease-out), filter 200ms var(--ease-out), transform 200ms var(--ease-out); }
+  .is-swapping{ opacity:0; filter: blur(6px); transform: translateY(4px); }
+
+  /* Miejsca: zdjęcie z powolnym przybliżaniem + znaczki pocztowe */
+  .dm-bg{ position:absolute; inset:0; overflow:hidden; }
+  .dm-img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transform: scale(1.04); transition: opacity 1100ms var(--ease-in-out); }
+  .dm-img.is-on{ opacity:1; animation: dmDrift 26s var(--ease-in-out) infinite alternate; }
+  @keyframes dmDrift{ from{ transform: scale(1.04) translate(0,0); } to{ transform: scale(1.14) translate(-1.5%,-1%); } }
+  .dm-scrim{ position:absolute; inset:0; background:
+      linear-gradient(0deg, rgba(9,42,45,.92) 0%, rgba(9,42,45,.55) 42%, rgba(9,42,45,.05) 75%),
+      linear-gradient(90deg, rgba(9,42,45,.45) 0%, rgba(9,42,45,0) 60%); }
+  .stamp{
+    position:relative; width:96px; flex:0 0 auto; padding:7px 7px 6px; background:#f7f5f0; color:#1d2735; text-align:left;
+    -webkit-mask: radial-gradient(circle 3.4px at center, #0000 96%, #000) -5px -5px / 10px 10px round, linear-gradient(#000 0 0) 4px 4px / calc(100% - 8px) calc(100% - 8px) no-repeat;
+            mask: radial-gradient(circle 3.4px at center, #0000 96%, #000) -5px -5px / 10px 10px round, linear-gradient(#000 0 0) 4px 4px / calc(100% - 8px) calc(100% - 8px) no-repeat;
+    filter: drop-shadow(0 10px 18px rgba(0,0,0,.35));
+    transform: rotate(var(--tilt,-2deg)); transition: transform 300ms var(--ease-out), opacity 200ms ease;
+    opacity:.78;
+  }
+  .stamp:nth-child(2n){ --tilt: 2.5deg; }
+  .stamp:nth-child(3){ --tilt: 1deg; }
+  .stamp img{ display:block; width:100%; aspect-ratio: 4/5; object-fit:cover; border-radius:1px; }
+  .stamp-cap{ display:block; margin-top:5px; font:600 10.5px/1.25 'Inter',sans-serif; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .stamp[aria-pressed="true"]{ opacity:1; transform: rotate(0deg) translateY(-4px); }
+  @media (hover:hover) and (pointer:fine){ .stamp:hover{ opacity:1; transform: rotate(0deg) translateY(-3px); } }
+  @media (max-width:639px){ .stamp{ width:76px; } [data-p-stamps]{ overflow-x:auto; padding:6px 2px 10px; margin:-6px -2px -10px; } }
+
+  /* Ciekawostki: jasny, ciepły panel + stosik polaroidów z podróży */
+  .dc-photo{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 55%; }
+  .dc-scrim{ position:absolute; inset:0; pointer-events:none;
+    background: linear-gradient(180deg, rgba(9,42,45,.55) 0%, rgba(9,42,45,.35) 55%, rgba(9,42,45,.15) 100%); }
+  @media (min-width:1024px){
+    .dc-scrim{ background:
+      linear-gradient(90deg, rgba(9,42,45,.78) 0%, rgba(9,42,45,.55) 40%, rgba(9,42,45,.08) 70%, rgba(9,42,45,0) 100%); }
+  }
+  .pol-stage{ position:relative; height:440px; margin:0 8px 28px; }
+  @media (min-width:1024px){ .pol-stage{ height:520px; margin:0; } }
+  .pol{
+    position:absolute; left:50%; top:50%; width:min(300px, 72%); margin:0; padding:12px 12px 0; background:#fff; border-radius:4px;
+    box-shadow: 0 1px 2px rgba(29,39,53,.08), 0 18px 40px -16px rgba(29,39,53,.35);
+    transform: translate(-50%,-50%) rotate(var(--r)) translate(var(--dx), var(--dy)) scale(var(--sc));
+    transition: transform 520ms cubic-bezier(0.23,1,0.32,1), opacity 320ms ease, box-shadow 320ms ease;
+  }
+  .pol[data-pos="0"]{ --r:-3deg; --dx:0px;  --dy:0px;  --sc:1;   z-index:3; }
+  .pol[data-pos="1"]{ --r:5deg;  --dx:34px; --dy:-14px; --sc:.97; z-index:2; }
+  .pol[data-pos="2"]{ --r:-9deg; --dx:-38px; --dy:10px; --sc:.94; z-index:1; }
+  .pol.is-leaving{ --r:14deg; --dx:120%; --dy:-6%; opacity:0; z-index:4; }
+  .pol.is-entering{ opacity:0; }
+  .pol-photo{ display:block; aspect-ratio: 1 / 1; overflow:hidden; background:#e8edf3; }
+  .pol-photo img{ width:100%; height:100%; object-fit:cover; display:block; user-select:none; -webkit-user-drag:none; }
+  .pol-cap{ display:block; padding:12px 4px 16px; font:600 13.5px/1.3 'Plus Jakarta Sans',sans-serif; color:#1d2735; text-align:center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  @media (hover:hover) and (pointer:fine){
+    .dc:hover .pol[data-pos="0"]{ --r:-1.5deg; --dy:-6px; box-shadow: 0 1px 2px rgba(29,39,53,.08), 0 26px 50px -16px rgba(29,39,53,.4); }
+  }
+  @media (prefers-reduced-motion: reduce){ .pol{ transition:none; } }
+
+  /* Poradniki: warstwice jak na mapie + spis z podglądem */
+  .dp-contours{ position:absolute; inset:0; width:100%; height:100%; opacity:.13; pointer-events:none; }
+  .dp-list{ border-top:1px solid rgba(28,26,22,.12); }
+  .dp-item{ position:relative; display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:15px 0 15px 18px; border-bottom:1px solid rgba(29,39,53,.10); color:#4a5a70; transition: color 200ms ease; }
+  .dp-item::before{ content:''; position:absolute; left:0; top:50%; width:6px; height:6px; margin-top:-3px; border-radius:50%; background:#b8c3d1; transition: background 200ms ease, transform 300ms var(--ease-out); }
+  .dp-item-title{ font:600 15px/1.4 'Plus Jakarta Sans',sans-serif; letter-spacing:-.005em; }
+  .dp-item-meta{ flex:0 0 auto; font-size:12.5px; color:#8a97a8; font-variant-numeric: tabular-nums; }
+  .dp-item.is-active, .dp-item:focus-visible{ color:#1d2735; }
+  .dp-item.is-active::before{ background:#e8752e; transform: scale(1.35); }
+  @media (hover:hover) and (pointer:fine){ .dp-item:hover{ color:#1d2735; } }
+  .dp-card{ display:block; padding:10px; border-radius:26px; background:#fff; border:1px solid rgba(29,39,53,.07);
+    box-shadow: 0 1px 2px rgba(29,39,53,.04), 0 22px 48px -18px rgba(29,39,53,.22); }
+
+  @media (prefers-reduced-motion: reduce){
+    .dm-img.is-on{ animation:none; }
+    [data-swap]{ transition:none; }
+  }
+
+  /* --- statystyki "Podczas gdy Ty to czytasz" --- */
+  .stat-fill{ height:100%; border-radius:999px; transform-origin:left center; transform: scaleX(0); }
+
+  /* --- kalkulator budżetu --- */
+  input[type="range"].calc-range{
+    --p: 50%;
+    height:6px; cursor:pointer;
+    background: linear-gradient(to right, #2f3f56 0 var(--p), #dde3ea var(--p) 100%);
+  }
+  input[type="range"].calc-range::-webkit-slider-thumb{
+    width:22px; height:22px; background:#fff; border:0;
+    box-shadow: 0 0 0 1px rgba(20,19,16,.10), 0 2px 8px rgba(20,19,16,.20);
+  }
+  input[type="range"].calc-range::-moz-range-thumb{
+    width:22px; height:22px; background:#fff; border:0;
+    box-shadow: 0 0 0 1px rgba(20,19,16,.10), 0 2px 8px rgba(20,19,16,.20);
+  }
+  input[type="range"].calc-range:active::-webkit-slider-thumb{ transform: scale(1.08); }
+  .calc-seg{ --i:0; }
+  .calc-seg-thumb{
+    position:absolute; top:4px; bottom:4px; left:4px; width:calc((100% - 8px) / 3);
+    border-radius:13px; background:#1d2735; box-shadow: 0 4px 12px -4px rgba(29,39,53,.45);
+    transform: translateX(calc(var(--i) * 100%));
+    transition: transform 300ms var(--ease-in-out);
+  }
+  .calc-seg button{ position:relative; z-index:1; color:#4a5a70; transition: color 200ms ease; }
+  .calc-seg button .calc-rate{ color:#8a97a8; transition: color 200ms ease; }
+  .calc-seg button[aria-checked="true"]{ color:#fff; }
+  .calc-seg button[aria-checked="true"] .calc-rate{ color:rgba(255,255,255,.6); }
+  @media (hover: hover) and (pointer: fine){
+    .calc-seg button[aria-checked="false"]:hover{ color:#1d2735; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .calc-seg-thumb{ transition:none; }
+    .stat-fill{ transform: scaleX(1); }
+  }
+
+  /* =====================================================================
+     MOTYW ŚWIĄTECZNO-TROPIKALNY (grudzień 2026)
+     Wszystko oznaczone prefiksem "xmas-". Żeby wyłączyć motyw po świętach,
+     wystarczy usunąć ten blok CSS oraz elementy z klasą/identyfikatorem
+     xmas-* w HTML (girlanda, palma, opad, baner #swieta, skrypt na dole).
+     ===================================================================== */
+  ::selection{ background:#f3c969; color:#1c1a16; }
+
+  /* girlanda lampek pod nagłówkiem */
+  .xmas-garland{ position:absolute; left:0; right:0; top:100%; height:26px; overflow:hidden; pointer-events:none; display:flex; justify-content:center; white-space:nowrap; }
+  .xmas-garland span{ position:relative; flex:0 0 46px; height:26px; }
+  .xmas-garland span::before{ content:''; position:absolute; left:-1px; right:-1px; top:-12px; height:18px; border-bottom:1.5px solid rgba(47,72,52,.75); border-radius:0 0 50% 50%; }
+  .xmas-garland span::after{
+    content:''; position:absolute; left:calc(50% - 4px); top:8px; width:8px; height:12px;
+    border-radius:50% 50% 50% 50% / 60% 60% 42% 42%;
+    background:var(--bulb); box-shadow:0 0 8px 2px var(--glow);
+    animation: xmasBulb 2.4s ease-in-out infinite; animation-delay: var(--d, 0s);
+  }
+  .xmas-garland span:nth-child(5n+1){ --bulb:#e23b45; --glow:rgba(226,59,69,.55); --d:0s; }
+  .xmas-garland span:nth-child(5n+2){ --bulb:#f3c34e; --glow:rgba(243,195,78,.6);  --d:.5s; }
+  .xmas-garland span:nth-child(5n+3){ --bulb:#3fbfb6; --glow:rgba(63,191,182,.55); --d:1s; }
+  .xmas-garland span:nth-child(5n+4){ --bulb:#ff8a3d; --glow:rgba(255,138,61,.55); --d:1.5s; }
+  .xmas-garland span:nth-child(5n+5){ --bulb:#3d9a5c; --glow:rgba(61,154,92,.55);  --d:2s; }
+  @keyframes xmasBulb{ 0%,100%{ opacity:1; filter:brightness(1.05); } 50%{ opacity:.45; filter:brightness(.8); box-shadow:none; } }
+
+  /* opad: płatki śniegu, złote gwiazdki i kwiaty hibiskusa */
+  .xmas-fall{ position:absolute; inset:0; overflow:hidden; pointer-events:none; }
+  .xmas-flake{ position:absolute; top:-40px; will-change:transform; animation: xmasFall var(--dur,14s) linear infinite; animation-delay: var(--delay,0s); opacity:.9; }
+  .xmas-flake svg{ display:block; animation: xmasSway var(--sway,4s) ease-in-out infinite alternate; }
+  @keyframes xmasFall{ from{ transform: translateY(-40px) rotate(0deg); } to{ transform: translateY(calc(100vh + 80px)) rotate(var(--rot,180deg)); } }
+  @keyframes xmasSway{ from{ transform: translateX(-14px); } to{ transform: translateX(14px); } }
+
+  /* palma-choinka w tle hero */
+  .xmas-palm{ position:absolute; bottom:7%; left:calc(50% + 30px); width:200px; filter: drop-shadow(0 14px 18px rgba(20,19,16,.22)); }
+  .xmas-palm .xl{ animation: xmasBulb 2.2s ease-in-out infinite; }
+  .xmas-palm .xl:nth-of-type(3n+2){ animation-delay:.7s; }
+  .xmas-palm .xl:nth-of-type(3n+3){ animation-delay:1.4s; }
+  .xmas-star{ transform-origin: 115px 24px; animation: xmasStar 3s ease-in-out infinite; }
+  @keyframes xmasStar{ 0%,100%{ transform: scale(1) rotate(0deg); } 50%{ transform: scale(1.12) rotate(8deg); } }
+
+  /* dodatki na pocztówce */
+  .xmas-holly{ position:absolute; top:-16px; left:-14px; width:78px; z-index:4; transform:rotate(-14deg); filter: drop-shadow(0 4px 6px rgba(20,19,16,.2)); pointer-events:none; }
+  .xmas-stamp-hat{ position:absolute; top:-17px; right:-12px; width:38px; transform:rotate(18deg); pointer-events:none; }
+  .xmas-chip{ background:linear-gradient(90deg,#c8323c,#e0553c); }
+
+  /* baner "Święta pod palmami" */
+  .xmas-banner{
+    background:
+      radial-gradient(1.6px 1.6px at 14% 24%, rgba(255,222,140,.7) 0, transparent 60%),
+      radial-gradient(1.3px 1.3px at 32% 78%, rgba(255,255,255,.5) 0, transparent 60%),
+      radial-gradient(1.8px 1.8px at 48% 14%, rgba(255,222,140,.6) 0, transparent 60%),
+      radial-gradient(1.3px 1.3px at 63% 66%, rgba(255,255,255,.45) 0, transparent 60%),
+      radial-gradient(1.5px 1.5px at 78% 30%, rgba(255,222,140,.6) 0, transparent 60%),
+      radial-gradient(1.2px 1.2px at 90% 82%, rgba(255,255,255,.45) 0, transparent 60%),
+      linear-gradient(118deg, #0d4a43 0%, #13614f 38%, #6f2430 78%, #a32c36 100%);
+  }
+  .xmas-ornament{ position:absolute; top:0; transform-origin: top center; animation: xmasSwing 4.5s ease-in-out infinite; }
+  .xmas-ornament:nth-of-type(2){ animation-delay:.9s; animation-duration:5.2s; }
+  .xmas-ornament:nth-of-type(3){ animation-delay:1.7s; animation-duration:3.9s; }
+  @keyframes xmasSwing{ 0%,100%{ transform: rotate(-5deg); } 50%{ transform: rotate(5deg); } }
+  .xmas-count{ background: rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.18); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+
+  /* świąteczno-tropikalne naklejki rozsiane po stronie */
+  #zima2026, #quiz, #ciekawostka-wakacje, #odkryj-poradniki, #pobierz{ position:relative; }
+  .xmas-deco{ position:absolute; pointer-events:none; z-index:1; filter: drop-shadow(0 10px 14px rgba(20,19,16,.16)); }
+  .xmas-deco svg{ display:block; width:100%; height:auto; overflow:visible; }
+  .xmas-bob{ animation: xmasBob 5.5s ease-in-out infinite; }
+  .xmas-bob-slow{ animation: xmasBob 7.5s ease-in-out infinite; animation-delay:-2s; }
+  @keyframes xmasBob{ 0%,100%{ transform: translateY(0) rotate(-1.5deg); } 50%{ transform: translateY(-7px) rotate(1.5deg); } }
+  .xmas-surf{ animation: xmasSurf 4.5s ease-in-out infinite; transform-origin: 50% 80%; }
+  @keyframes xmasSurf{ 0%,100%{ transform: translateY(0) rotate(-3deg); } 50%{ transform: translateY(-6px) rotate(3deg); } }
+  .xmas-drink{ animation: xmasDrink 3.2s ease-in-out infinite; transform-origin: 104px 76px; transform-box: view-box; }
+  @keyframes xmasDrink{ 0%,100%{ transform: rotate(0deg); } 50%{ transform: rotate(-8deg); } }
+  .xmas-deco--santa{ top:6px; right:12px; width:130px; }
+  @media (min-width:640px){ .xmas-deco--santa{ top:4px; right:max(20px, calc(50% - 620px)); width:230px; } }
+  .xmas-deco--palm{ top:30px; right:max(24px, calc(50% - 600px)); width:150px; }
+  .xmas-deco--flamingo{ bottom:90px; left:calc(50% - 480px - 150px); width:118px; }
+  .xmas-deco--snowman{ top:calc(50% - 60px); left:calc(50% + 472px); width:124px; }
+  .xmas-deco--surf{ top:110px; left:calc(50% - 610px); width:190px; }
+  #ciekawostka-wakacje .xmas-deco--surf{ top:calc(50% - 70px); left:calc(50% - 448px - 176px); width:156px; }
+  .xmas-deco--coco{ top:52px; right:calc(50% - 480px + 36px); width:92px; }
+  @media (prefers-reduced-motion: reduce){ .xmas-bob, .xmas-bob-slow, .xmas-surf, .xmas-drink{ animation:none; } }
+
+  /* życzenia "Wesołych Świąt od OgarnijWakacje.pl" */
+  .xmas-greet-title{
+    font-family:'Great Vibes', cursive; font-weight:400; line-height:1.05;
+    font-size:clamp(3rem, 8vw, 5.6rem);
+    background: linear-gradient(100deg, #b3242f 0%, #d7303b 30%, #c99a2a 50%, #2f7d4f 72%, #1d6b5c 100%);
+    background-size: 200% 100%;
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    animation: xmasShine 8s ease-in-out infinite;
+    padding: 0 .15em;
+  }
+  @keyframes xmasShine{ 0%,100%{ background-position:0% 50%; } 50%{ background-position:100% 50%; } }
+  .xmas-greet-line{ height:1px; flex:1; max-width:140px; background:linear-gradient(90deg, transparent, #c99a2a); }
+  .xmas-greet-line.r{ background:linear-gradient(270deg, transparent, #c99a2a); }
+  /* logo w życzeniach: przycięte do faktycznej grafiki (logo.svg ma puste marginesy), żeby było idealnie wyśrodkowane */
+  .xmas-greet-logo{ --w:250px; display:block; width:calc(var(--w) * 0.761); height:calc(var(--w) * 0.251); overflow:hidden; }
+  .xmas-greet-logo img{ display:block; width:var(--w); max-width:none; height:auto; margin-left:calc(var(--w) * -0.034); margin-top:calc(var(--w) * -0.019); }
+  @media (min-width:640px){ .xmas-greet-logo{ --w:300px; } }
+  .xmas-greet-spark{ animation: xmasStar 3s ease-in-out infinite; transform-origin:center; transform-box: fill-box; }
+
+  @media (prefers-reduced-motion: reduce){
+    .xmas-greet-title, .xmas-greet-spark{ animation:none; }
+    .xmas-fall{ display:none; }
+    .xmas-garland span::after, .xmas-palm .xl, .xmas-star, .xmas-ornament{ animation:none; }
+  }
+
+
+  /* okładka: ostre zdjęcie wakacyjne z pogodą na dole */
+  .cover{ position:relative; overflow:hidden; border-radius:18px; height:clamp(100px,9.5vw,128px); background:#9cc7d6; }
+  .cover img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 58%; transform:scale(1.02); transition:transform 8s ease-out; }
+  .cover:hover img{ transform:scale(1.06); }
+  .cover-shade{ position:absolute; inset:0; background:linear-gradient(180deg,rgba(10,16,24,.05) 0%,rgba(10,16,24,.6) 100%); }
+  .wx--photo{ position:absolute; left:0; right:0; bottom:0; border:0 !important; padding:.75rem 1.1rem !important; color:rgba(255,255,255,.85) !important; }
+  .wx--photo .wx-date{ color:#fff; font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:800; font-size:clamp(15px,1.35vw,19px); letter-spacing:-.01em; text-shadow:0 1px 10px rgba(0,0,0,.35); }
+  .wx--photo{ align-items:flex-end !important; }
+
+  .wx--photo .wx-row b{ color:#fff; }
+  @media (max-width:639px){
+    .cover{ height:auto; border-radius:0; overflow:visible; background:none; }
+    .cover picture, .cover-shade{ display:none; }
+    .wx--photo{ position:static; flex-direction:column; align-items:flex-start !important; gap:.35rem !important; padding:.6rem 0 !important; border-top:2px solid #1c1a16 !important; border-bottom:1px solid rgba(28,26,22,.12) !important; color:#5c5648 !important; }
+    .wx--photo .wx-date{ color:#141310; text-shadow:none; }
+    .wx--photo .wx-row b{ color:#1c1a16; }
+    .wx--photo .wx-row{ max-width:100%; }
+  }
+  /* pasek pogody: jedna linijka */
+  .wx{ display:flex; align-items:center; gap:1.5rem; border-top:2px solid #1c1a16; border-bottom:1px solid rgba(28,26,22,.12); padding:.6rem 0; font-size:12.5px; color:#5c5648; }
+  .wx-date{ font-weight:600; white-space:nowrap; }
+  .wx-row{ display:flex; gap:1.15rem; overflow-x:auto; scrollbar-width:none; white-space:nowrap; margin-left:auto; }
+  .wx-row::-webkit-scrollbar{ display:none; }
+  .wx-item{ display:inline-flex; align-items:center; }
+  .wx-ic{ width:17px; height:17px; margin-left:.4rem; flex:none; }
+  .wx-row b{ font-weight:600; color:#1c1a16; font-variant-numeric:tabular-nums; margin-left:.3rem; }
+  @media (max-width:639px){ .wx{ gap:1rem; } .wx-row{ margin-left:0; } }
+  /* front strony: układ redakcyjny */
+  .masthead{ display:flex; align-items:center; justify-content:space-between; gap:1.5rem; border-top:2px solid #1c1a16; border-bottom:1px solid rgba(28,26,22,.12); padding:.7rem 0; }
+  .masthead-date{ font-size:12.5px; font-weight:600; letter-spacing:.02em; color:#5c5648; white-space:nowrap; }
+  .masthead-note{ font-size:13px; color:#5c5648; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%; transition:color .2s; }
+  .masthead-note span:first-child{ font-weight:700; color:#c85f1e; }
+  .masthead-note:hover{ color:#141310; }
+  .masthead-nav{ display:flex; gap:1.6rem; overflow-x:auto; scrollbar-width:none; }
+  .masthead-nav::-webkit-scrollbar{ display:none; }
+  .masthead-nav a{ font-size:13.5px; font-weight:600; color:#1c1a16; white-space:nowrap; padding:.15rem 0; border-bottom:1.5px solid transparent; transition:border-color .2s, color .2s; }
+  .masthead-nav a:hover{ border-color:#1c1a16; }
+  .masthead-nav a.is-accent{ color:#c85f1e; }
+  .masthead-nav a.is-accent:hover{ border-color:#c85f1e; }
+  @media (max-width:639px){ .masthead{ flex-direction:column; align-items:flex-start; gap:.55rem; } .masthead-nav{ width:100%; gap:1.25rem; } }
+  .sec-label, .kicker{ display:block; font-size:11px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:#c85f1e; }
+  .kicker{ color:#7a7364; letter-spacing:.07em; }
+  .sec-head{ display:flex; align-items:flex-end; justify-content:space-between; gap:1rem 2rem; flex-wrap:wrap; border-top:1px solid rgba(28,26,22,.14); padding-top:1.1rem; }
+  .sec-title{ font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:800; font-size:clamp(1.35rem,2.4vw,1.85rem); line-height:1.15; letter-spacing:-.02em; color:#141310; margin-top:.4rem; }
+  .more-link{ display:inline-flex; gap:.35rem; font-size:14px; font-weight:600; color:#1c1a16; border-bottom:1px solid rgba(28,26,22,.3); padding-bottom:1px; transition:border-color .2s, color .2s; }
+  .more-link:hover{ color:#c85f1e; border-color:#c85f1e; }
+  .news-list{ counter-reset:n; }
+  .news-list li{ counter-increment:n; border-top:1px solid rgba(28,26,22,.09); }
+  .news-list li:first-child{ border-top:0; }
+  .news-num::before{ content:counter(n, decimal-leading-zero); font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:300; font-size:22px; line-height:1; color:#c7c0b1; font-variant-numeric:tabular-nums; }
+  .shelf{ display:flex; gap:1.25rem; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding-inline:1.25rem; scrollbar-width:none; padding-bottom:.25rem; }
+  .shelf::-webkit-scrollbar{ display:none; }
+  /* XMAS: karta „Święta w tropikach” */
+  .xt-row{ display:flex; align-items:center; gap:10px; font-size:14px; line-height:1.35; color:#2a2722; background:#faf8f3; border:1px solid rgba(28,26,22,.06); border-radius:12px; padding:9px 12px; }
+  .xt-row img{ flex:none; width:20px; height:14px; border-radius:3px; object-fit:cover; box-shadow:0 0 0 1px rgba(0,0,0,.08); }
+  .xt-row b{ font-weight:700; color:#141310; }
+  .xt-arrow{ transition:transform 200ms cubic-bezier(.23,1,.32,1); }
+  .xt-card:hover .xt-arrow{ transform:translateX(3px); }
+  .xt-cta{ transition:transform 160ms cubic-bezier(.23,1,.32,1); }
+  .xt-card:active .xt-cta{ transform:scale(.97); }
+  .xt-card:focus-visible{ outline:3px solid #c65a2e; outline-offset:3px; }
+  @media (prefers-reduced-motion: reduce){ .xt-arrow, .xt-cta{ transition:none; } }
+  /* baner „Czytaj w locie” */
+  .of-stars{ position:absolute; inset:0; pointer-events:none; background-image:
+    radial-gradient(1.6px 1.6px at 12% 22%, rgba(255,255,255,.5) 0, transparent 60%),
+    radial-gradient(1.2px 1.2px at 30% 74%, rgba(255,255,255,.35) 0, transparent 60%),
+    radial-gradient(1.8px 1.8px at 46% 14%, rgba(255,255,255,.55) 0, transparent 60%),
+    radial-gradient(1.3px 1.3px at 63% 82%, rgba(255,255,255,.35) 0, transparent 60%),
+    radial-gradient(1.5px 1.5px at 78% 30%, rgba(255,255,255,.5) 0, transparent 60%),
+    radial-gradient(1.2px 1.2px at 92% 64%, rgba(255,255,255,.35) 0, transparent 60%),
+    radial-gradient(1.4px 1.4px at 6% 88%, rgba(255,255,255,.4) 0, transparent 60%); }
+  .of-c{ position:absolute; top:50%; left:50%; width:44%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:14px; border:3px solid #fff; box-shadow:0 18px 40px -12px rgba(0,0,0,.6); transition:transform 420ms cubic-bezier(.23,1,.32,1); }
+  .of-c1{ transform:translate(-118%,-46%) rotate(-8deg); }
+  .of-c2{ transform:translate(18%,-46%) rotate(7deg); }
+  .of-c3{ transform:translate(-50%,-54%) rotate(-1deg); z-index:1; }
+  .of-banner:hover .of-c1{ transform:translate(-124%,-48%) rotate(-11deg); }
+  .of-banner:hover .of-c2{ transform:translate(24%,-48%) rotate(10deg); }
+  .of-banner:hover .of-c3{ transform:translate(-50%,-58%) rotate(0deg); }
+  .of-arrow{ transition:transform 200ms cubic-bezier(.23,1,.32,1); }
+  .of-banner:hover .of-arrow{ transform:translateX(3px); }
+  .of-banner:active .of-cta{ transform:scale(.97); }
+  .of-cta{ transition:transform 160ms cubic-bezier(.23,1,.32,1); }
+  .of-banner:focus-visible{ outline:3px solid #c65a2e; outline-offset:3px; }
+  @media (prefers-reduced-motion: reduce){ .of-c, .of-arrow, .of-cta{ transition:none; } }
+  .shelf-card{ flex:0 0 74%; scroll-snap-align:start; }
+  @media (min-width:640px){ .shelf-card{ flex-basis:44%; } }
+  @media (min-width:1024px){ .shelf{ display:grid; grid-template-columns:repeat(4,1fr); overflow:visible; gap:1.75rem; } }
+  .line-clamp-2{ display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .line-clamp-3{ display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+</style>
+<script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A7669115-a968-452d-a9ac-d18ff8067e651.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
+  <link rel="stylesheet" href="/styles/naglowek.css" />
+</head>
+<body class="text-ink-900 antialiased bg-[#faf8f3]">
+<!-- Metadane tego artykułu — czyta je build.js na Netlify przy każdym
+     wdrożeniu, żeby automatycznie zbudować data/articles.json (karty na
+     stronie głównej). Nie edytuj tego bloku ręcznie. -->
+<script type="application/json" id="article-meta">{"slug": "kirgistan-ala-too-resort-otwarcie-47-km-tras-dzyrgalan-sezon-od-5-grudnia", "title": "Kirgistan otworzył pierwszy kurort Ala-Too: 47 km tras w dolinie Dżyrgałan, sezon od 5 grudnia", "excerpt": "Pierwszą część kurortu Ala-Too Resort w kirgiskiej dolinie Dżyrgałan otwarto 1 grudnia 2026. Na start 47 km tras, sześć kolei linowych i 36 chalet, a narciarze jeżdżą od 5 grudnia.", "tag": "Kierunki", "tagColor": "#3454c7", "image": "https://images.pexels.com/photos/15207653/pexels-photo-15207653.jpeg?auto=compress&cs=tinysrgb&w=1200", "gradient": "linear-gradient(160deg,#1f3a5f,#5d86a8 55%,#e6eef2)", "date": "2026-12-18", "dateLabel": "18 grudnia 2026", "readTime": "3 min", "url": "artykuly/kirgistan-ala-too-resort-otwarcie-47-km-tras-dzyrgalan-sezon-od-5-grudnia.html", "coverTitle": "Kirgistan: nowy kurort z *47 km tras*", "category": "newsy"}</script>
+<header id="site-header" class="sticky top-0 z-50 bg-[#faf8f3]/85 backdrop-blur-md border-b border-ink-900/[0.07]">
+  <style>
+    @media (max-width:639px){ #site-header .xmas-garland{ display:none !important; } }
+    .sn-link{ position:relative; font-size:14px; font-weight:600; color:#3e3a32; padding:.4rem 0; transition:color .2s; }
+    .sn-link::after{ content:""; position:absolute; left:0; right:0; bottom:-1px; height:2px; background:#c85f1e; transform:scaleX(0); transform-origin:left; transition:transform .25s cubic-bezier(.23,1,.32,1); }
+    .sn-link:hover{ color:#141310; }
+    .sn-link:hover::after, .sn-link[aria-current="page"]::after{ transform:scaleX(1); }
+    .sn-link[aria-current="page"]{ color:#141310; }
+    .sn-more{ position:relative; }
+    .sn-more-btn{ display:inline-flex; align-items:center; gap:.3rem; font-size:14px; font-weight:600; color:#3e3a32; padding:.4rem 0; }
+    .sn-more-btn:hover{ color:#141310; }
+    .sn-more-btn svg{ transition:transform .2s; }
+    .sn-more-panel{ position:absolute; right:-.75rem; top:calc(100% + .6rem); width:17rem; background:#fff; border:1px solid rgba(28,26,22,.08); border-radius:14px; box-shadow:0 18px 40px -16px rgba(20,19,16,.25); padding:.4rem; opacity:0; transform:translateY(-4px); pointer-events:none; transition:opacity .18s, transform .18s; }
+    .sn-more:hover .sn-more-panel, .sn-more:focus-within .sn-more-panel{ opacity:1; transform:none; pointer-events:auto; }
+    .sn-more:hover .sn-more-btn svg, .sn-more:focus-within .sn-more-btn svg{ transform:rotate(180deg); }
+    .sn-more-panel a{ display:block; padding:.6rem .75rem; border-radius:10px; }
+    .sn-more-panel a:hover{ background:#faf8f3; }
+    .sn-more-panel strong{ display:block; font-size:14px; font-weight:600; color:#141310; }
+    .sn-more-panel span{ display:block; font-size:12.5px; color:#7a7364; margin-top:1px; }
+    .sn-more-panel::before{ content:""; position:absolute; left:0; right:0; top:-.7rem; height:.7rem; }
+    .sn-m-main{ display:flex; justify-content:space-between; align-items:center; padding:.95rem 0; border-bottom:1px solid rgba(28,26,22,.08); font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-size:20px; font-weight:700; color:#141310; letter-spacing:-.01em; }
+    .sn-m-main span{ color:#c7c0b1; font-weight:400; }
+    .sn-m-main[aria-current="page"]{ color:#c85f1e; }
+    .sn-m-sec{ display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; margin-top:1.1rem; }
+    .sn-m-sec a{ font-size:14.5px; font-weight:500; color:#5c5648; }
+  </style>
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <nav class="flex items-center justify-between gap-6 h-16 sm:h-[72px]" aria-label="Główna nawigacja">
+      <a href="/" class="flex items-center shrink-0" aria-label="OgarnijWakacje.pl — strona główna">
+        <img src="..//logo.svg" alt="OgarnijWakacje.pl" class="h-12 sm:h-14 w-auto" />
+      </a>
+
+      <div class="hidden xl:flex items-center gap-6">
+        <a class="sn-link" href="/newsy.html">Newsy</a>
+        <a class="sn-link" href="/miejsca.html">Miejsca</a>
+        <a class="sn-link" href="/ciekawostki.html">Ciekawostki</a>
+        <a class="sn-link" href="/poradniki.html">Poradniki</a>
+        <a class="sn-link" href="/czytaj-offline.html">Czytaj offline</a>
+        <a class="sn-link" href="/o-nas.html">O nas</a>
+        <a class="sn-link" href="/kontakt.html">Kontakt</a>
+        <a class="sn-link app-nav-link group inline-flex items-center gap-2" href="/poznaj-aplikacje.html">Poznaj aplikację
+          <span class="app-nav-icons relative inline-flex items-center w-[30px] h-[20px] shrink-0" aria-hidden="true">
+            <span class="app-nav-phone absolute left-0 top-0 grid place-items-center w-[18px] h-[18px] rounded-[6px] bg-accent-50 text-accent-600 ring-1 ring-accent-500/15"><i data-lucide="smartphone" class="w-2.5 h-2.5"></i></span>
+            <span class="app-nav-palm absolute left-[13px] top-[2px] grid place-items-center w-[15px] h-[15px] rounded-full bg-leaf-500/10 text-leaf-500"><i data-lucide="palmtree" class="w-2.5 h-2.5"></i></span>
+          </span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-5">
+        <a href="/#pobierz" class="pressable hidden sm:inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white text-[13.5px] font-semibold px-4 py-2.5 rounded-full transition-colors duration-160">
+          Zapisz się do beta <span aria-hidden="true">→</span>
+        </a>
+        <button id="menuBtn" aria-label="Otwórz menu" aria-expanded="false" class="pressable xl:hidden grid place-items-center w-10 h-10 rounded-full border border-ink-900/10">
+          <i data-lucide="menu" class="w-4.5 h-4.5"></i>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div id="mobileMenu" class="xl:hidden absolute inset-x-0 top-full bg-[#faf8f3] border-b border-ink-900/[0.08] shadow-soft">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-2 pb-6">
+      <a class="sn-m-main" href="/newsy.html">Newsy<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/miejsca.html">Miejsca<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/ciekawostki.html">Ciekawostki<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/poradniki.html">Poradniki<span aria-hidden="true">→</span></a>
+      <a class="sn-m-main" href="/czytaj-offline.html">Czytaj offline<span aria-hidden="true">→</span></a>
+      <div class="sn-m-sec">
+        <a href="/poznaj-aplikacje.html">Poznaj aplikację</a>
+        <a href="/o-nas.html">O nas</a>
+        <a href="/kontakt.html">Kontakt</a>
+      </div>
+      <a href="/#pobierz" class="mt-6 block text-center bg-ink-900 text-white px-3 py-3.5 rounded-full font-semibold">Zapisz się do beta</a>
+    </div>
+  </div>
+  <script>
+    (function(){ var p=location.pathname.replace(/\/$/,'').replace(/\.html$/,''); if(!p) return;
+      document.querySelectorAll('#site-header a.sn-link, #site-header a.sn-m-main').forEach(function(a){ if(a.getAttribute('href').replace(/\.html$/,'')===p) a.setAttribute('aria-current','page'); }); })();
+  </script>
+  <div class="xmas-garland" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+</header>
+
+<main>
+  <article class="py-14 sm:py-20">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <a href="../newsy.html" class="flex w-fit items-center gap-2 text-[13px] font-semibold text-ink-500 hover:text-ink-900 transition-colors duration-160 mb-8">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+        Wróć do newsów
+      </a>
+
+      <span class="inline-block text-[11.5px] font-bold uppercase tracking-wide mb-3" style="color:#3454c7">Kierunki</span>
+      <h1 class="font-display font-extrabold tracking-tight text-[clamp(1.7rem,4.2vw,2.6rem)] leading-[1.12] text-ink-950 mb-4">Kirgistan otworzył pierwszy kurort Ala-Too: 47 km tras w dolinie Dżyrgałan, sezon od 5 grudnia</h1>
+      <div class="text-[12.5px] text-ink-400 uppercase tracking-wide mb-8">3 min · 18 grudnia 2026 · Redakcja OW</div>
+
+      <div class="relative aspect-[16/9] rounded-3xl overflow-hidden border border-ink-900/[0.07] mb-10" style="background-image:linear-gradient(160deg,#1f3a5f,#5d86a8 55%,#e6eef2);background-size:cover;">
+        <img src="https://images.pexels.com/photos/15207653/pexels-photo-15207653.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover">
+      </div>
+
+      <div class="prose-article text-[16px] leading-[1.75] text-ink-700 space-y-5">
+        <p>Kirgistan ma nowy kurort narciarski, który ma działać przez cały rok. Pierwszą część kompleksu Ala-Too Resort w dolinie Dżyrgałan (Jyrgalan), na wschód od jeziora Issyk-Kul, otwarto 1 grudnia 2026 roku podczas ceremonii z udziałem prezydenta Sadyra Dżaparowa. Sezon narciarski ruszył 5 grudnia, a więc trzy dni później, niż zakładano. Termin przesunięto z powodu pogody.</p>
+        <figure class="not-prose !my-8 rounded-3xl border border-ink-900/[0.08] bg-ink-50 p-4 sm:p-5"><div class="grid grid-cols-1 sm:grid-cols-2 gap-3"><div class="rounded-2xl overflow-hidden"><svg viewBox="0 0 380 300" role="img" aria-label="Mapa Azji Środkowej z zaznaczonym Kirgistanem i ramką na regionie Issyk-Kul" class="w-full h-auto block" xmlns="http://www.w3.org/2000/svg"><rect width="380" height="300" fill="#e6eef2"/><path d="M26,101.6L26.8,101.5L27.5,101.4L28.2,101.2L28.9,100.9L29.6,100.6L30.3,100.2L30.8,99.8L31.4,99.3L31.8,98.8L32.3,98.2L32.6,97.5L33,96.8L33.2,96.1L33.4,95.4L33.5,94.6L33.6,93.8L33.5,93.1L33.4,92.3L33.2,91.6L33,90.8L32.6,90.2L32.3,89.5L31.8,88.9L31.4,88.4L30.8,87.9L30.3,87.4L29.6,87L28.9,86.7L28.2,86.5L27.5,86.3L26.8,86.1L26,86.1L25.2,86.1L24.4,86.3L23.7,86.5L23,86.7L22.4,87L21.7,87.4L21.2,87.9L20.6,88.4L20.1,88.9L19.7,89.5L19.3,90.2L19,90.8L18.7,91.6L18.6,92.3L18.5,93.1L18.4,93.8L18.5,94.6L18.6,95.4L18.7,96.1L19,96.8L19.3,97.5L19.7,98.2L20.1,98.8L20.6,99.3L21.2,99.8L21.7,100.2L22.4,100.6L23,100.9L23.7,101.2L24.4,101.4L25.2,101.5ZM242.2,0L242.3,0L242.7,0.3L243.1,0.3L242.9,0L260.5,0L260.5,0L260.5,0.1L260.6,0.6L261,0.8L263.8,0.7L264.1,0.5L264.4,0L265.4,0L265.4,0L265.4,0L265.7,0.1L266,0L267.3,0L267.3,0L267.9,0.2L268.2,0.4L268.9,1.1L269.3,1.2L269.9,1.4L270.2,1.3L270.6,1.2L270.8,1L271.1,0.7L271.3,0.5L271.6,0.5L271.7,0.7L271.9,0.6L272.1,0.4L272.3,0.3L272.4,0.4L272.6,0.5L272.7,0.5L273.3,0.4L273.6,0.6L274.2,1.1L275.9,0L293.4,0L293.4,0L293.4,1L293.7,1.7L295.1,2.8L295.3,2.9L295.8,3.5L295.8,3.8L295.9,4.2L296,4.4L296.4,4.9L296.5,5.3L296.6,5.7L296.3,6.8L296.5,7.4L296.8,8L297.1,8.7L297.2,9.1L297.1,9.6L297.1,10L297.2,10.4L297.4,10.5L297.8,10.7L297.9,10.8L298,10.9L298.2,11.2L298.3,11.3L298.8,11.4L299.3,11L299.7,10.7L300.2,11.1L300.6,11.5L300.9,11.8L301.4,11.9L301.9,11.9L302.3,11.9L302.7,12.2L303,12.6L303.4,12.9L303.6,12.9L304,12.9L304.3,13L304.4,13.2L304.7,13.9L304.9,14.1L305.1,13.9L305.3,13.8L305.5,13.7L305.8,13.7L306.7,14.2L306.8,14.3L307.3,15L307.4,15.2L307.3,15.6L307.1,15.7L306.6,15.8L306.5,15.8L306.4,15.9L306.4,17L306.4,17.6L306.7,17.8L307.4,18L307.7,18.3L307.9,18.7L308,19.4L308.1,19.7L308.3,20.1L309.1,21L309.4,21.6L309.6,23.2L309.9,23.8L310.4,24.1L310.9,23.9L311.1,23.8L311.4,23.6L311.8,23.4L312,23.4L312.3,23.5L312.9,24L313.2,24.1L313.7,24L313.9,24L314.1,23.8L314.6,23.5L314.8,23.3L315,23.4L315.2,23.6L315.4,24.2L315.5,24.4L315.7,24.5L316,24.5L316.4,24.3L316.7,24.3L317,24.4L317.1,24.6L317.3,24.9L317.5,25L317.7,24.9L318.2,24.6L318.4,24.5L318.7,24.5L319.2,24.5L319.2,24.7L319.1,25.5L319.1,25.9L319.3,26.1L319.5,26.2L319.8,26.1L319.9,25.9L320.4,25.4L320.9,25.2L321.4,25.3L321.8,25.9L322.3,26.5L322.8,25.8L323.2,24.7L323.5,24.1L324.3,23.5L325.1,23.2L325.9,22.4L326.2,22.3L326.3,22.2L326.3,22L326.2,21.8L326.1,21.5L326.8,21.2L326.8,21.1L327,20.9L327.1,20.9L327.2,20.9L327.2,20.9L327.3,20.9L327.6,20.5L327.8,20.1L327.9,19.8L328.4,19.9L328.9,20.2L329.1,20.2L329.5,20.1L329.7,20.1L329.9,20.2L329.9,20.4L329.8,20.6L329.7,20.8L329.6,21L329.6,21.3L329.8,21.5L330.1,21.8L329.8,22.1L329.6,22.3L329.3,22.4L328.7,22.4L328.4,22.7L327.9,23.3L327.8,23.7L327.7,24L327.8,24.3L328,24.6L328.4,24.8L328.7,24.8L329.2,24.6L329.5,24.7L330.4,25.3L330.7,25.5L330.7,25.9L330.6,26.3L330.6,26.7L330.8,27.1L331.1,27.3L331.8,27.6L332.1,27.9L332.1,28.1L331.9,28.3L331.8,28.7L331.9,29L332.1,29.3L333,30L333.1,30.1L333.2,30.3L333.2,30.6L333.3,30.7L333.5,30.9L333.7,30.9L334,31L335.1,30.9L335.5,31L335.8,31.1L336.5,31.6L336.7,32L337,33.4L337.2,34L337.2,34L335.6,33.5L335.1,33.3L334.5,33.1L332.7,33.9L332.3,33.8L331.6,33.6L331.2,33.6L330.9,33.8L330.6,34.5L330.4,34.9L329.9,35.3L329.7,35.5L329.4,35.9L329.3,36.3L329.2,36.6L329.3,36.9L329.4,37.4L329.6,38.1L330.1,38.5L330.2,38.9L330,39.5L329.7,39.8L329.6,40L329.6,40.2L329.8,41L329.8,41.3L329.7,41.5L328.7,42.9L328.1,43.5L327.9,43.8L327.7,44.1L327.5,44.8L327.3,45L327.1,45.2L325.6,45.8L324.3,45.8L324,45.9L323.7,46.2L323.2,46.8L322.5,47.1L320.1,46.9L317.2,47.4L316.7,47.7L316.3,48.3L314.6,52.6L314.3,54.7L314.1,55.4L313.9,56L313.7,56.4L313.7,56.9L314.8,62.6L314.8,63.2L314.5,64.5L314.6,65.1L314.8,65.7L315.7,67.2L315.8,67.6L315.8,68L315.7,68.3L315.7,68.6L315.8,69L315.8,69.3L315.7,69.9L315.6,70.3L315.6,70.6L315.4,70.8L314.8,70.8L314.5,70.9L314.2,71.1L314.1,71.5L314.1,71.8L314,72.1L313.9,72.4L313.7,72.7L313.6,73L313.6,73.3L313.5,73.6L312.6,73.6L311,73.8L310.2,73.7L309.9,73.8L309.7,73.9L309.5,74.1L309.2,74.7L308.9,75L308,75.6L307.6,76.1L307.5,76.2L306.9,76.3L306.7,76.4L306.5,76.6L306.2,77.2L305.9,77.4L304.9,77.6L304,78L303.6,78.1L303.4,78L303.3,77.7L303.4,77.4L303.6,77.1L303.8,76.8L303.8,76.1L303.5,75.6L303.1,75.1L302.6,74.9L302,74.8L300.8,75.1L300.2,75L299.5,74.7L299.3,74.7L299.1,74.7L297.4,74.6L296.1,74.7L296,74.7L295.2,75.2L294.9,75.2L294,75L292.8,75.1L287.8,73.3L285.6,71.8L285.1,71.6L283.9,71.3L283.6,71.1L283,70.5L282.6,70.4L282.3,70.4L281.9,70.4L281.6,70.5L281.3,70.6L281.2,70.8L281.2,71.6L281.1,71.8L281,72.2L281,72.5L281,72.7L281.1,73L281.1,73.2L280.9,73.9L280.8,74.3L280.9,74.7L280.9,75L280.9,75.4L280.8,75.6L278.9,79.7L277.7,84.2L277.2,85.3L277.1,85.6L277,86.6L276.7,87.2L275.9,88.6L275.4,89.8L275.1,91L274.7,93.6L274.4,95.3L274.2,95.8L273.8,96.7L272.8,98.4L272.4,100.3L272,101.2L271.9,101.7L271.8,102.1L272.3,102.9L272.7,103.1L274.7,103.4L276,104L276.2,104.3L276.3,105L276.2,105.7L276,107.4L275.6,108.7L275,109.7L274.2,109.9L273.6,109.5L272.4,108.2L271.8,107.8L271.2,107.7L270.5,107.9L268,109.2L267.3,109.3L266.8,109.1L266.6,108.8L266.4,108.6L265.5,108.5L265.3,108.4L265.2,108.1L265.2,107.7L265.1,107.1L265,106.3L264.6,105.7L264.2,105.7L263.6,105.6L263.1,105.8L262.1,106.6L256.9,108.2L255.8,108.8L255.3,109L254.7,109L253.1,109.7L252.7,109.7L251.7,109.3L251.1,109.4L249,110.1L248.1,110L247.8,110.1L247.5,110.3L247.3,110.9L247.1,111.2L246.8,111.2L245.8,111.1L244.8,111.5L243.9,111.4L243.3,111.4L242.8,111.6L242.3,112.1L241,113.2L240.4,113.6L240.2,113.8L240,114.3L240.3,114.8L241.9,115.8L242.5,115.8L244.8,115.3L245.2,115.4L245.4,115.5L246.1,116L248.2,116.8L248.4,117L248.5,117.2L248.4,117.5L248.2,117.6L247.4,117.8L246.9,118L246.6,118.4L246.6,118.6L246.7,118.7L246.9,119L247,119.3L246.9,119.5L246.8,119.9L246.4,121.2L246.3,122L246.3,122.7L246.8,125.3L246.8,126L246.5,127.4L246.4,128L246.5,128.4L246.7,128.6L247.1,129L247.3,129.3L247.3,129.6L247.4,130L247.4,130.3L247.5,130.7L247.7,131.1L248.2,131.8L249.7,135.9L251.2,139.9L251.2,140.6L251,141.1L250.4,142.3L250.5,142.6L251.1,142.8L251.6,143L251.7,143.2L251.8,143.6L251.9,143.9L251.9,144.3L251.9,144.6L252.2,145.1L252.3,145.5L252.2,145.9L252,146.1L251.8,146.3L251.5,146.3L251.2,146.3L250.6,145.8L250,145.8L249.5,146L248.5,146.8L247.3,147.3L246.8,147.6L246.6,148.1L246.8,148.6L247.3,149L248.2,149.4L248.8,149.5L249,149.6L249.2,149.9L249.1,150.3L248.9,150.5L248.2,150.6L247.2,150.9L247,151.1L246.3,151.4L246.1,151.4L245.7,151.3L245.4,151.3L245.2,151.4L245,151.9L244.7,152.9L244.5,153.4L244,154.2L243.8,154.4L243.8,154.8L243.9,155.1L244,155.4L244.1,156.1L244.3,156.3L244.6,156.8L244.7,157.2L244.7,157.4L244.7,157.6L244.6,157.9L244.6,158.2L244.8,159.5L244.9,159.8L245.1,160.1L245.3,160.3L245.5,161.6L245.4,162L245.3,162.2L244.7,162.5L244.2,162.1L243.8,161.6L243.4,161L243,160.4L242.2,159.6L241.6,158.9L241.5,158.7L240.9,158.3L238,157.7L237.5,157.7L236.5,157.9L235.2,157.8L234.5,157.5L234.2,157L233.6,155.6L233.2,155.2L232.1,154.7L231.7,154.2L231.5,153.9L231.4,153.6L231.3,153.2L231.3,152.8L231.4,152.1L231.3,151.9L230.9,151.9L230.4,151.9L229.4,152.5L228.9,152.5L228.4,152.2L227.6,152.2L226.5,151.8L224.9,151.6L224.7,151.5L224.2,151.1L223.7,150.8L222.5,150.4L221.6,150.3L221,150.3L220.7,150.4L220.3,150.7L220,150.8L219.8,150.8L219.2,150.6L219,150.5L218.4,150.6L217.8,150.6L216.4,150.7L215.8,150.6L215.1,150.2L214.8,150.1L214.5,150L214.2,150.1L214.1,150.1L213.8,150.3L213.5,150.4L213.4,150.3L213.3,150.2L213.2,150.1L213.1,150L212.3,149.8L211.4,149.8L211.1,149.8L210.5,150.2L210.2,150.1L210,150L209.8,149.8L209.5,149.7L209,149.7L208.7,149.6L208.4,149.5L208.2,149.6L207.7,149.9L207.3,150L206,149.8L205.8,149.7L205.5,149.7L205.3,149.7L205.1,149.5L204.8,149L204.6,148.9L204.2,148.7L202.7,148.5L202.4,148.4L202.2,148.4L201.7,148.6L201.1,148.6L200.8,148.7L200.6,148.8L200.3,149.2L200.2,149.2L200.1,149.2L199.9,149.2L199.8,149.2L199.8,149.3L199.8,149.3L199.7,149.4L199.2,149.7L199,149.7L198.4,149.7L197.9,149.9L197.6,150L197.3,149.9L196.6,149.7L196.3,149.6L196,149.7L195.6,150.1L195.4,150.2L195.3,150.1L195.1,149.8L195,149.7L194.8,149.8L194.6,149.9L194.4,149.9L193.3,149.6L192.1,149.6L191.2,149.3L190.8,149.3L190,149.6L189.7,149.6L188.7,149.3L188.2,149.2L187.5,149.3L187.4,149.3L187.2,149.3L187,149.5L186.6,150.6L186.5,150.8L186.1,151.1L185.8,151.4L185.4,151.6L185.1,151.6L184.2,151.3L184,151.2L183.5,151.3L180.5,150.9L179.6,150.9L179.3,150.8L178.5,150.3L178.2,150.1L177.9,149.9L177.1,149.6L176.7,149.5L176.3,149.1L175.2,148.6L173.7,148.3L173.3,148.1L172,147.1L171.8,146.9L171.4,146.3L171.3,146.1L171,145.9L170.5,145.8L170,145.5L169.5,145.4L169.2,145.3L168.5,144.7L168.2,144.6L167.8,144.4L167.4,144.3L166.7,143.7L166.3,143.5L166.7,144L166.8,144.3L166.8,144.5L166.6,144.7L164.5,144.9L164.3,144.8L163.8,144.4L163.5,144.3L163.2,144.6L162.7,145.8L162.2,146.1L161.7,146.1L161.5,146.1L159.2,147L158.6,147.4L158.4,147.6L158.3,147.8L157.8,149.3L157.5,149.8L157.4,150L157.4,150.3L157.4,150.6L157.5,151.2L157.6,151.5L157.5,151.8L157.2,152.6L156.5,154.1L156.4,154.8L156.3,155.4L156.4,156L156.6,156.5L157.5,158.4L157.5,158.7L157.2,158.8L156.4,158.4L155.3,158.2L155.1,158L155.1,157.6L155.1,157.1L154.9,156.9L154.6,156.8L153.7,156.7L153.5,156.6L153.2,156.5L153,156.3L152.5,156.1L151.9,156.1L150.2,156.4L149.8,156.3L149.4,156.2L148.9,156L148.6,155.7L148.1,154.9L147.9,154.5L147.4,154.3L145.6,153.9L144.6,153.9L144.2,153.8L142.7,152.7L141.8,152.4L140.1,152.3L140,152.4L139.6,152.5L139.3,152.6L139,152.5L137.4,151.6L136.6,151.4L136.4,151.3L136.2,151.2L136,151.1L135.8,151.1L135.4,151.3L134.4,151.3L134,151.5L132.6,152.4L132.4,152.5L132.2,152.4L131.7,151.9L131.6,151.9L131.4,151.9L131.2,152L130.6,151.8L130.3,151.8L130,152L129.9,152.2L129.7,152.5L129.5,152.7L129.3,152.8L129,152.8L128.7,152.6L128.4,152.5L128.2,152.6L127.9,153.1L127.7,153.4L127.5,153.5L127,153.7L126.9,153.9L126.9,154.2L126.9,154.9L126.8,155.2L126.7,155.4L125.5,155.6L125,155.9L125.2,156.5L125.3,156.7L125.8,157.1L125.9,157.3L125.8,157.5L125.7,157.7L125.5,157.8L125.3,157.8L124.7,157.4L124.5,157.6L124.3,157.9L124.2,158.2L124.1,158.5L124.1,158.7L124.2,158.9L124.2,159L124.1,159.2L123.7,159.7L123.6,159.8L123.2,160.1L123.1,160.4L123.2,160.7L123.7,161.2L123.9,161.3L124.3,161.4L123.9,161.8L123.4,162.2L123.2,162.3L123,162.4L122.7,162.5L122.4,162.5L122.2,162.4L121.8,162.3L121.7,162.3L121.6,162.3L121.5,162.5L121.4,162.6L121.3,162.7L121.2,162.9L121.2,163L121.1,163.1L121,163.3L120.8,163.6L120.6,163.8L120.4,164.1L120.3,164.5L120.2,164.8L120.1,165L119.9,165.3L119.7,165.4L119.5,165.5L119.4,165.5L119.2,165.4L119.1,165.4L118.9,165.4L118.8,165.2L118.8,165.1L118.7,165L118.7,164.8L118.6,164.7L118.6,164.6L118.5,164.5L118.3,164.3L118.2,164.3L118.1,164.2L118,164.1L117.9,164.1L117.3,164.4L116.6,164.7L116.4,164.9L116.1,165.2L115.9,165.5L115.8,165.9L115.7,166L115.7,166.2L115.6,166.3L115.5,166.4L115.4,166.4L115.3,166.5L115.2,166.5L115.1,166.6L115,166.7L114.8,166.7L114.7,166.8L114.6,166.9L114.2,167.7L113.8,168.4L113.6,168.6L113.5,168.8L112.9,169.2L112.4,169.6L112,169.7L111.6,169.9L111.5,170L111.5,170L111.4,170.2L111.3,170.3L111.1,170.5L110.8,170.8L110.6,170.9L110.3,171L109.6,171L108.9,171.1L108,171.3L107.1,171.6L107,171.7L106.9,171.7L106.7,172L106.5,172.2L105.9,172.7L105.2,173.2L104.9,173.3L104.5,173.5L104.3,173.6L104.1,173.7L104.1,174L104,174.2L104,174.2L104,174.4L104.1,174.5L104.2,174.7L104.2,174.8L104.2,174.9L104.1,175L104.1,175L103.7,174.9L103.3,174.9L103.2,174.9L103.1,174.9L102.8,175.1L102.6,175.2L102.5,175.3L102.4,175.3L102.2,175.2L102,175.2L101.9,175.2L101.8,175.2L101.5,175.4L101.1,175.6L101,175.8L100.8,175.9L100.7,176.1L100.7,176.3L100.5,176.3L100.4,176.2L100.3,176.3L100.2,176.3L99.9,176.4L99.6,176.6L99.5,176.6L99.5,176.7L99.4,176.7L99.4,176.8L99.4,176.9L99.4,176.9L99.5,177L99.6,177.1L99.6,177.1L99.6,177.1L99.7,177.2L99.7,177.2L99.7,177.3L99.7,177.4L99.7,177.6L99.7,177.7L99.6,178.5L99.5,179.3L99.5,179.4L99.4,179.5L99.3,179.7L99.2,179.7L99,179.9L98.7,180.1L98.5,180.2L98.3,180.3L98,180.3L97.7,180.4L97.6,180.4L97.5,180.4L97.4,180.6L97.3,180.7L97.1,181L96.9,181.2L96.5,181.4L96.1,181.6L95.9,181.8L95.7,182L95.4,182.7L95.2,183.4L95.1,183.6L95,183.7L94.6,183.9L94.5,184L94.2,184.1L94,184.2L93.8,184.3L93.7,184.5L93.7,184.7L93.6,184.7L93.5,184.7L93.5,184.7L93.4,184.6L93.4,184.7L93.4,184.8L93.4,185L93.4,185.2L93.4,185.3L93.4,185.4L93.4,185.5L93.3,185.6L93.3,185.6L93.2,185.6L93.2,185.7L93.2,185.7L93.2,185.9L93.2,186L93.2,186.7L93.3,187.4L93.3,187.6L93.4,187.7L93.4,187.8L93.5,187.9L93.5,187.9L93.6,187.9L93.8,188L93.9,188L93.9,188.1L93.9,188.2L93.9,188.3L93.9,188.5L94,188.5L94,188.7L94.1,188.7L94.1,188.9L94.1,188.9L94.1,189L94,189.2L93.8,189.5L93.9,189.6L94.1,189.6L94,189.7L94,189.8L93.9,189.9L93.7,190L93.5,190L93.3,190L93.1,189.8L92.8,189.7L92.8,189.7L92.7,189.7L92.6,189.7L92.6,189.8L92.5,189.8L92.5,189.9L92.4,190L92.4,190L92.3,190L92.2,190L92.1,190.1L92,190.2L92,190.2L92,190.3L90.5,189.5L89.5,188.9L88.9,188.7L88.5,188.3L88,188L87.5,187.4L86.9,186.8L86.7,186.7L86.5,186.5L86.2,186.5L86,186.5L85.9,186.4L85.9,186.4L85.9,186.3L85.9,186.3L86,186.2L86,186.1L86.3,186.1L86.5,185.9L86.6,185.9L86.7,185.8L86.8,185.6L86.9,185.6L87,185.4L87.1,185.3L87.2,185.1L87.3,184.9L87.3,184.6L87.4,184.3L87.5,184L87.6,183.7L87.6,183.5L87.6,183.2L87.5,183.1L87.4,183L87.4,183L87.4,182.9L87.3,182.9L87.3,182.9L87.3,182.9L87.4,182.9L87.5,182.7L87.7,182.6L87.7,182.6L87.6,182.6L87.5,182.5L87.6,182.5L87.6,182.4L87.6,182.4L87.5,182.2L87.5,182L87.4,182L87.3,182L87.2,182.2L87.1,182.4L87,182.3L86.9,182.2L86.8,182.2L86.8,182.2L86.7,182.2L86.6,182.3L86.5,182.3L86.5,182.4L86.4,182.2L86.3,182.1L86.2,181.8L86.2,181.5L86.1,181.3L86,181.1L85.8,180.8L85.5,180.4L85.4,180.3L85.4,180.2L85.4,180.2L85.3,180.2L85.3,179.9L85.2,179.7L85,179.8L84.9,179.9L84.5,180.1L84.1,180.4L84,180.4L83.8,180.4L83.7,180.4L83.6,180.3L83.3,180.2L83,180L82.9,180L82.7,180L81.1,180.1L79.4,180.1L78.3,180.2L76.7,180.3L75.3,180.4L73.4,180.5L72.1,180.6L70.6,180.7L70.1,180.6L69.8,180.5L69.5,180.4L69.2,180.1L69,179.7L68.4,177.1L67.8,174.6L67.4,172.5L67,170.3L66.8,168.1L66.6,165.9L66.5,165.9L66.5,165.9L66.4,165.9L66.4,165.8L66.3,165.8L66.3,165.8L66.2,165.8L66.2,165.9L64.6,165.8L63.2,165.8L61.8,165.8L60.2,165.8L60.2,165.8L60.1,165.7L60.1,165.7L60.1,165.5L60.1,162.1L60.2,159.3L60.2,158.7L60.2,158.6L60.3,158.4L60.4,158.4L60.6,158.3L60.6,158.2L60.7,158L60.7,157.6L60.8,157.1L61,152.7L61.3,148.3L59.5,149.3L57.6,150.4L57.4,150.3L57.3,150.3L56.5,148.6L55.5,146.6L54.8,145.1L53.7,142.8L53.5,142.6L53.2,142.4L51.9,141.5L50.5,140.7L49.9,140L49.3,139.3L47.8,137.5L46.4,135.7L46.2,135.5L46,135.3L45.8,135.2L45.6,135.2L45.4,135.3L45.1,135.4L43.9,136.1L42.6,136.8L41.3,137.5L40,138.3L39.8,138.3L39.6,138.4L38.8,138.3L37,138.2L35.2,138L33.4,137.8L31.6,137.6L29.6,137.5L27.7,137.3L25.7,137.1L23.7,136.9L22.5,137.1L21.3,137.3L20.1,137.5L19,137.7L17.8,137.9L16.6,138.1L15.4,138.3L14.2,138.5L13.5,138.6L12.7,138.8L12,138.9L11.3,139L10.8,139.1L10.4,139.2L9.9,139.3L9.4,139.4L8.3,139.6L8.1,139.5L7.8,139.3L6.9,138.2L6.1,137.4L5.4,136.5L4.7,135.7L3.9,134.9L3.2,134L2.4,133.1L1.7,132.3L0.9,131.4L0,130.3L0,130.3L0,0Z" fill="#f1ece0" stroke="#b9b2a0" stroke-width="0.8"/><path d="M226,300L225.4,298.1L225.5,296.7L226.5,296.1L227.7,295.5L228.7,294.6L228.8,294.2L228.9,293.9L228.8,293.5L228.7,293.1L228.5,292.7L228.4,292.5L228,292.2L227.5,291.9L226.9,291.8L226.4,291.5L225.7,290.6L224.7,289.7L223.9,289.4L220.9,288.9L220.4,288.6L219.8,288.2L219.6,287.6L218.8,284.6L218.6,284.3L218.1,283.7L217.9,283.1L217.8,281.9L217.7,281.3L216.5,279.1L216,278L216.1,276.7L216.5,275.9L216.7,275L216.6,274.4L215.8,274.3L215.4,274.5L214.9,275.2L214.5,275.4L214.1,275.3L213.8,275L213.6,274.7L213.4,274.3L213.4,274.3L213.1,274.3L212.9,274.3L212.7,274.3L212.3,274.6L212,274.9L211.6,274.9L209.8,274.6L209.6,274.6L209.2,274.6L208.4,274.8L208,274.7L207.6,274.5L207,274L206.6,273.8L206.3,273.8L205.3,273.9L204.8,273.9L204.3,273.6L204.2,273.5L203.9,273.1L203.7,273L203.5,272.9L203.2,272.9L202.7,273L202.1,273L201.9,272.9L201.6,272.8L201.4,272.6L201.1,272.2L201,272L200.7,271.9L200.2,271.9L200.1,271.9L199.9,271.9L199.7,271.8L199.5,271.6L199.2,271.2L198.8,270.8L197.8,270.5L197.4,270.2L197.1,269.7L197.3,268.4L197.2,267.9L197,267.8L196.5,268.3L196.2,268.4L195.9,268.4L195.7,268.5L195.6,268.5L195.5,268.6L195.3,268.9L195.2,269L195,269L194.8,269L194.5,269L194.1,269.3L193.9,269.3L193.6,269.2L193.4,269.2L193.1,269.2L192.5,269.4L192.2,269.4L191.8,269L191.7,268.5L191.6,267.8L191.5,267.2L191.2,266.6L190.8,266.4L189.8,266.3L189.4,266.1L189,265.7L188.7,265.2L188.6,264.7L188.7,264.4L188.9,264.3L189.5,263.8L189.6,263.8L189.7,263.6L189.7,263.5L189.6,263.2L189.6,263L189.8,262.8L190,262.7L190.2,262.5L190.2,262.3L190,262L189.7,261.6L189.6,261.4L189.6,260.7L189.8,259.5L189.7,259.1L189.7,258.8L188.4,256.3L188.1,255.9L187.3,255.1L186.5,254.6L185.4,254.1L184.4,253.9L183.6,254.2L183.5,254.3L183.5,254.5L183.4,254.6L182.6,254.6L182.4,254.2L182.3,253.6L182.2,252.9L182.1,252.3L181.9,251.8L181.6,251.4L181.1,251.2L179.5,250.9L179.1,250.7L178.7,250.3L178.6,250.2L178.3,250.2L177.2,250.3L176.7,250.3L176.3,250.5L176,250.6L175.8,250.7L175.7,250.9L175.6,251.4L175.5,251.5L175.3,251.6L175.3,251.4L175.2,250.9L175.1,250.8L174.7,250.2L174.3,249.8L173.4,249.8L173,249.5L172.8,249.2L172.6,249.2L172.2,249.4L171.3,249.6L171.1,249.7L170.7,249.6L170.6,249.3L170.4,249L170.2,248.7L169.4,248.3L169,248L168.8,247.7L168.8,247.3L169,247.3L169.5,247.3L169.8,247.3L170,247.2L170.1,247L170.2,246.7L170.3,246.4L170.5,246.3L170.9,246.3L171.5,246.1L171.7,246.1L171.8,246.2L171.9,246.3L172,246.4L172.1,246.3L172.2,246.3L172.2,246.2L172.3,246L172.4,245.9L172.5,245.9L172.7,245.8L172.8,245.8L173.1,245.5L173.2,245.3L173.4,245.2L173.6,245.2L173.7,245.4L174.2,246.5L174.3,246.6L174.6,246.6L175.6,246.3L175.8,246.2L176,245.9L176.1,245.6L176.4,245.5L176.7,245.4L177.9,245L178,244.8L178,244.2L178.2,243.9L178.5,243.8L179.1,243.5L178.7,243.3L178.4,242.9L177.7,242L177.5,241.8L176.3,241.1L175.9,240.7L175.6,240.3L175.5,239.7L175.5,239.4L175.7,239.2L175.8,239L176,238.7L176,238.6L176.1,238.4L176.1,238.3L176.2,238.1L176.4,237.9L176.5,237.7L176.5,237.5L176.5,237.2L176.4,237.1L175.7,236.7L175.6,236.6L175.5,236.5L175.5,236.3L175.5,236.2L175.6,236.1L175.8,235.8L175.9,235.7L175.8,235.6L175.6,235.5L175.6,235.4L175.6,235.3L175.6,234.8L175.6,233.8L175.4,233.3L174.5,232.8L174.3,232.3L174,230.5L174,228.9L174.1,228.6L174.2,228.3L174.7,227.7L174.9,227.4L175,227.1L175,226.8L174.9,226.3L174.9,226.2L174.8,226L174.7,225.9L174.5,225.8L174.4,225.7L174.3,225.5L174.1,225.2L173.9,225.1L173.6,225L173.4,225L173,225L172.9,224.8L172.6,224.6L172.4,224.4L170.2,223.6L168.4,222.6L168.1,222.6L167.2,222.9L166.9,222.9L166.6,222.9L165.8,222.6L165.6,222.6L165.4,222.7L165.2,223L165.2,223.1L165.2,223.3L165.2,223.4L165.1,223.5L164.6,223.7L164.5,223.8L164.5,224.1L164.7,224.4L164.8,224.6L164.6,224.9L164.4,225L163.1,224.9L162.9,224.8L162.5,224.4L162.3,224.3L161.9,224.1L161.6,224L161.4,223.7L161.2,223.4L161.1,222.7L161.1,222.5L160.6,221.7L160.5,221.5L160.6,220.7L160.5,220.4L160.4,220.2L160,219.8L159.9,219.5L159.8,219.2L159.9,218.9L160.1,218.6L160.3,218.4L160.6,218.3L161.2,218.3L161.5,218.2L161.7,218L161.8,217.8L161.8,217.5L161.6,217.2L161.4,217.1L161,216.6L160.2,216L160.1,215.8L160,215.5L159.9,214.9L159.7,214.7L159.2,214.1L158.9,213.6L158.8,213.1L159,212.6L159.3,211.4L159.4,211.2L159.4,210.9L159.2,209.9L159.2,209.5L161.7,209.2L161.9,209.1L162,208.9L162.2,208.3L162.3,207.9L162.5,207.7L162.7,207.5L163,207.3L163.1,207.1L162.7,206.2L162.7,205.5L162.6,205.1L162.4,204.8L162.2,204.7L161.9,204.6L161.8,204.5L161.7,204.2L161.6,203.8L161.7,203.5L161.8,203.2L162,203L162.4,202.7L162.5,202.5L162.5,202.3L162.6,201.6L162.8,201.3L163.1,201L163.3,200.7L163.4,200.3L163.4,200.1L163.4,199.9L163.6,199.7L163.7,199.5L164.1,199.2L164.9,199.1L165.3,198.9L165.7,198.6L166.2,198.4L166.6,198.4L167.1,198.5L167.5,198.6L167.9,198.7L168.4,198.6L168.8,198.4L170.2,197.3L171.4,196L171.8,195.7L172.3,195.4L172.5,195.3L173.2,194.6L173.4,194.5L173.7,194.5L174.8,194.8L175.2,194.7L175.1,194.1L175,193.9L174.3,193.3L174.3,193.1L174.3,192.7L174.5,192.4L174.6,192L174.6,192L174.7,191.8L174.8,191.6L174.9,191.5L175.1,191.5L175.4,191.6L176.5,192.4L177,192.6L177.5,192.7L177.9,192.7L178.5,192.4L178.8,192.3L179,192.4L179.3,192.6L179.5,192.7L179.8,192.6L179.9,192.5L179.9,192.4L180,192.2L180.2,192.2L180.3,192.1L180.4,192L183.2,189.8L183.8,189.4L184.3,189.4L184.6,189.8L184.9,190.5L184.9,191.5L185,191.8L185.2,192L185.5,192.4L185.7,192.6L185.7,192.9L185.6,193.1L185.4,193.3L185.3,193.7L185.3,194L185.5,194.7L185.6,195L185.9,195.3L186.1,195.2L186.8,195L187,195L187.3,195L188.2,195.2L188.4,195.2L188.7,195.2L189,195L189.2,194.7L189.3,194.4L189.5,194.1L190.7,193.6L191,193.6L191.2,193.6L191.7,193.9L191.9,194L192.4,193.7L192.8,193.1L193.2,192.7L193.5,192.9L193.7,193.1L193.9,194.2L194.1,194.4L194.3,194.3L194.7,193.9L195.8,193.2L196.2,192.8L196.5,192.3L196.9,191.1L197.2,190.6L197.9,190.1L198.1,189.8L198.1,189.5L198.2,187.8L198.4,187.2L198.8,186.7L199.2,186.3L199.7,186L199.9,185.8L200,185.4L200,185.1L199.9,184.7L199.9,184.4L199.9,184.1L200.2,183.9L200.7,183.5L200.8,183.2L201.2,182.9L201.7,182.7L203.1,182.4L203.5,182.5L204.2,182.8L204.5,182.9L206.2,183L206.9,182.8L207.3,182.8L208,182.9L208.8,183.2L209.2,183.4L209.5,183.5L210.5,183.2L211.2,183.2L211.5,183.2L211.6,183.1L213.4,182.2L213.8,182L214.3,182L216,182.3L216.5,182.5L216.8,182.5L217,182.5L218.3,181.3L218.5,181.1L218.7,180.8L219,180.1L219.2,179.7L219.6,179.2L219.8,179L220.3,178.7L220.5,178.5L220.7,178.2L220.6,177.9L220.4,177.2L220.4,176.9L220.7,176.6L220.9,176.5L221.4,176.2L222.6,175.3L223.6,175.1L224.1,174.9L224.2,174.7L224.3,174.3L224.4,174.1L224.6,173.9L224.8,173.8L226.5,173.1L227.7,172.3L227.9,172.2L228.7,172L230.1,171L230.7,170.8L231.3,170.6L231.5,170.5L231.8,170.3L232.4,169.7L232.7,169.6L232.9,169.5L233.8,169.7L234.1,169.7L234.3,169.6L235.4,168.9L236.2,168.6L236.9,168.1L237.5,168L238.1,168L238.7,167.9L239.2,167.5L239.3,167.1L239.4,166.5L239.6,166.2L239.7,165.9L240,165.7L240.4,165.6L241.1,165.4L244.4,165.4L245,165.2L245.3,164.6L245.3,164.3L245.2,164.1L245.1,163.8L244.9,163.6L244.9,163.3L244.8,162.7L244.7,162.5L245.3,162.2L245.4,162L245.5,161.6L245.3,160.3L245.1,160.1L244.9,159.8L244.8,159.5L244.6,158.2L244.6,157.9L244.7,157.6L244.7,157.4L244.7,157.2L244.6,156.8L244.3,156.3L244.1,156.1L244,155.4L243.9,155.1L243.8,154.8L243.8,154.4L244,154.2L244.5,153.4L244.7,152.9L245,151.9L245.2,151.4L245.4,151.3L245.7,151.3L246.1,151.4L246.3,151.4L247,151.1L247.2,150.9L248.2,150.6L248.9,150.5L249.1,150.3L249.2,149.9L249,149.6L248.8,149.5L248.2,149.4L247.3,149L246.8,148.6L246.6,148.1L246.8,147.6L247.3,147.3L248.5,146.8L249.5,146L250,145.8L250.6,145.8L251.2,146.3L251.5,146.3L251.8,146.3L252,146.1L252.2,145.9L252.3,145.5L252.2,145.1L251.9,144.6L251.9,144.3L251.9,143.9L251.8,143.6L251.7,143.2L251.6,143L251.1,142.8L250.5,142.6L250.4,142.3L251,141.1L251.2,140.6L251.2,139.9L249.7,135.9L248.2,131.8L247.7,131.1L247.5,130.7L247.4,130.3L247.4,130L247.3,129.6L247.3,129.3L247.1,129L246.7,128.6L246.5,128.4L246.4,128L246.5,127.4L246.8,126L246.8,125.3L246.3,122.7L246.3,122L246.4,121.2L246.8,119.9L246.9,119.5L247,119.3L246.9,119L246.7,118.7L246.6,118.6L246.6,118.4L246.9,118L247.4,117.8L248.2,117.6L248.4,117.5L248.5,117.2L248.4,117L248.2,116.8L246.1,116L245.4,115.5L245.2,115.4L244.8,115.3L242.5,115.8L241.9,115.8L240.3,114.8L240,114.3L240.2,113.8L240.4,113.6L241,113.2L242.3,112.1L242.8,111.6L243.3,111.4L243.9,111.4L244.8,111.5L245.8,111.1L246.8,111.2L247.1,111.2L247.3,110.9L247.5,110.3L247.8,110.1L248.1,110L249,110.1L251.1,109.4L251.7,109.3L252.7,109.7L253.1,109.7L254.7,109L255.3,109L255.8,108.8L256.9,108.2L262.1,106.6L263.1,105.8L263.6,105.6L264.2,105.7L264.6,105.7L265,106.3L265.1,107.1L265.2,107.7L265.2,108.1L265.3,108.4L265.5,108.5L266.4,108.6L266.6,108.8L266.8,109.1L267.3,109.3L268,109.2L270.5,107.9L271.2,107.7L271.8,107.8L272.4,108.2L273.6,109.5L274.2,109.9L275,109.7L275.6,108.7L276,107.4L276.2,105.7L276.3,105L276.2,104.3L276,104L274.7,103.4L272.7,103.1L272.3,102.9L271.8,102.1L271.9,101.7L272,101.2L272.4,100.3L272.8,98.4L273.8,96.7L274.2,95.8L274.4,95.3L274.7,93.6L275.1,91L275.4,89.8L275.9,88.6L276.7,87.2L277,86.6L277.1,85.6L277.2,85.3L277.7,84.2L278.9,79.7L280.8,75.6L280.9,75.4L280.9,75L280.9,74.7L280.8,74.3L280.9,73.9L281.1,73.2L281.1,73L281,72.7L281,72.5L281,72.2L281.1,71.8L281.2,71.6L281.2,70.8L281.3,70.6L281.6,70.5L281.9,70.4L282.3,70.4L282.6,70.4L283,70.5L283.6,71.1L283.9,71.3L285.1,71.6L285.6,71.8L287.8,73.3L292.8,75.1L294,75L294.9,75.2L295.2,75.2L296,74.7L296.1,74.7L297.4,74.6L299.1,74.7L299.3,74.7L299.5,74.7L300.2,75L300.8,75.1L302,74.8L302.6,74.9L303.1,75.1L303.5,75.6L303.8,76.1L303.8,76.8L303.6,77.1L303.4,77.4L303.3,77.7L303.4,78L303.6,78.1L304,78L304.9,77.6L305.9,77.4L306.2,77.2L306.5,76.6L306.7,76.4L306.9,76.3L307.5,76.2L307.6,76.1L308,75.6L308.9,75L309.2,74.7L309.5,74.1L309.7,73.9L309.9,73.8L310.2,73.7L311,73.8L312.6,73.6L313.5,73.6L313.6,73.3L313.6,73L313.7,72.7L313.9,72.4L314,72.1L314.1,71.8L314.1,71.5L314.2,71.1L314.5,70.9L314.8,70.8L315.4,70.8L315.6,70.6L315.6,70.3L315.7,69.9L315.8,69.3L315.8,69L315.7,68.6L315.7,68.3L315.8,68L315.8,67.6L315.7,67.2L314.8,65.7L314.6,65.1L314.5,64.5L314.8,63.2L314.8,62.6L313.7,56.9L313.7,56.4L313.9,56L314.1,55.4L314.3,54.7L314.6,52.6L316.3,48.3L316.7,47.7L317.2,47.4L320.1,46.9L322.5,47.1L323.2,46.8L323.7,46.2L324,45.9L324.3,45.8L325.6,45.8L327.1,45.2L327.3,45L327.5,44.8L327.7,44.1L327.9,43.8L328.1,43.5L328.7,42.9L329.7,41.5L329.8,41.3L329.8,41L329.6,40.2L329.6,40L329.7,39.8L330,39.5L330.2,38.9L330.1,38.5L329.6,38.1L329.4,37.4L329.3,36.9L329.2,36.6L329.3,36.3L329.4,35.9L329.7,35.5L329.9,35.3L330.4,34.9L330.6,34.5L330.9,33.8L331.2,33.6L331.6,33.6L332.3,33.8L332.7,33.9L334.5,33.1L335.1,33.3L335.6,33.5L337.2,34L337.7,34.2L338.2,34.3L338.7,34.2L339.2,34L339.3,33.9L339.3,33.8L339.4,33.7L339.5,33.3L339.6,33.3L339.7,33.3L339.8,33.3L342.3,32.6L343.6,32.4L343.6,32.7L343.8,33.2L343.9,33.7L343.8,34L343.7,34.3L343.6,34.7L343.7,35.1L343.9,35.3L344.1,35.4L344.3,35.6L344.3,36.3L343.9,36.8L342.8,37.3L342.6,37.6L342.6,37.9L342.6,38.3L342.8,38.5L343.1,38.6L343.3,38.7L343.3,38.9L343.4,39L343.4,39.5L343.5,39.6L343.7,39.9L344,40L344.8,40.5L345.4,40.4L345.7,40.5L346.4,41L346.8,41.5L346.8,42L346.7,42.1L346.2,42.5L346.1,42.7L346,42.9L345.9,43.1L345.7,43.3L345.3,43.6L345.4,44.1L345.8,44.5L346.2,44.8L346.4,44.8L346.7,44.7L346.8,44.7L347,44.8L347.1,45L347.5,45.2L347.9,45.6L348.2,45.7L348.4,45.7L348.8,45.7L349.1,45.7L349.9,46.2L350.3,46.5L351,47.3L351.4,47.6L351.7,47.6L352,47.5L352.2,47.5L352.5,47.7L353.4,48.6L353.5,49L353.3,49.7L353.3,50.1L353.4,50.4L353.5,50.8L353.5,51.2L353.7,51.5L354.3,51.9L354.5,52L354.9,52L355.2,52.1L356.1,53L356.5,53.2L356.8,53.3L357.6,53.1L357.9,53.2L358.1,53.4L359.6,55.4L360,55.6L361.2,55.6L361.8,55.8L362.2,55.7L362.5,55.4L362.7,55.2L363.3,54.7L363.6,54.6L363.8,54.6L364.3,54.9L364.5,54.9L365.2,54.9L365.5,54.7L366,54.7L366.4,54.9L366.5,55.4L366.5,55.8L366.6,56.1L366.7,56.2L367,56.3L367.2,56.4L367.3,56.7L367.4,57L367.5,57.3L367.7,57.4L368.2,57.5L368.4,57.7L368.5,57.9L368.6,58.5L368.8,58.7L369.2,58.9L370.5,58.7L371,58.6L371.1,58.3L371.2,58.1L371.2,57.8L371.3,57.6L371.5,57.5L372,57.6L372.6,57.6L372.8,57.9L372.8,58.2L372.7,58.6L372.7,59L372.8,59.4L372.9,59.8L373.1,60L373.6,60.6L374.1,60.9L374.7,61.2L375.9,61.5L376.2,61.7L376.5,61.9L376.5,62.1L376.4,62.3L376.2,62.6L376.4,63L376.6,63.3L376.9,64.2L377.1,64.5L377.6,64.9L377.7,65.1L377.7,65.7L377.7,66.3L377.8,66.8L378.2,67.1L378.4,67.3L378.4,67.6L378.3,68L378.2,68.3L378.1,68.4L378.1,68.5L378.1,68.6L380,72.1L380,300Z" fill="#f1ece0" stroke="#b9b2a0" stroke-width="0.8"/><path d="M135.2,200.4L135.3,200.6L135,201.7L134.9,201.9L134.7,201.9L134.3,201.8L134.1,201.7L133.8,201.5L133.6,201.2L133.9,201L134.2,201L134.4,200.9L134.9,200.5ZM119.4,182.8L119.1,182.9L119.3,183.2L119.5,183.5L119.9,184L120.1,184.2L120.4,184.3L120.3,184L120.2,183.6L120,183.2L119.7,183ZM0,130.3L0,130.3L0.9,131.4L1.7,132.3L2.4,133.1L3.2,134L3.9,134.9L4.7,135.7L5.4,136.5L6.1,137.4L6.9,138.2L7.8,139.3L8.1,139.5L8.3,139.6L9.4,139.4L9.9,139.3L10.4,139.2L10.8,139.1L11.3,139L12,138.9L12.7,138.8L13.5,138.6L14.2,138.5L15.4,138.3L16.6,138.1L17.8,137.9L19,137.7L20.1,137.5L21.3,137.3L22.5,137.1L23.7,136.9L25.7,137.1L27.7,137.3L29.6,137.5L31.6,137.6L33.4,137.8L35.2,138L37,138.2L38.8,138.3L39.6,138.4L39.8,138.3L40,138.3L41.3,137.5L42.6,136.8L43.9,136.1L45.1,135.4L45.4,135.3L45.6,135.2L45.8,135.2L46,135.3L46.2,135.5L46.4,135.7L47.8,137.5L49.3,139.3L49.9,140L50.5,140.7L51.9,141.5L53.2,142.4L53.5,142.6L53.7,142.8L54.8,145.1L55.5,146.6L56.5,148.6L57.3,150.3L57.4,150.3L57.6,150.4L59.5,149.3L61.3,148.3L61,152.7L60.8,157.1L60.7,157.6L60.7,158L60.6,158.2L60.6,158.3L60.4,158.4L60.3,158.4L60.2,158.6L60.2,158.7L60.2,159.3L60.1,162.1L60.1,165.5L60.1,165.7L60.1,165.7L60.2,165.8L60.2,165.8L61.8,165.8L63.2,165.8L64.6,165.8L66.2,165.9L66.2,165.8L66.3,165.8L66.3,165.8L66.4,165.8L66.4,165.9L66.5,165.9L66.5,165.9L66.6,165.9L66.8,168.1L67,170.3L67.4,172.5L67.8,174.6L68.4,177.1L69,179.7L69.2,180.1L69.5,180.4L69.8,180.5L70.1,180.6L70.6,180.7L72.1,180.6L73.4,180.5L75.3,180.4L76.7,180.3L78.3,180.2L79.4,180.1L81.1,180.1L82.7,180L82.9,180L83,180L83.3,180.2L83.6,180.3L83.7,180.4L83.8,180.4L84,180.4L84.1,180.4L84.5,180.1L84.9,179.9L85,179.8L85.2,179.7L85.3,179.9L85.3,180.2L85.4,180.2L85.4,180.2L85.4,180.3L85.5,180.4L85.8,180.8L86,181.1L86.1,181.3L86.2,181.5L86.2,181.8L86.3,182.1L86.4,182.2L86.5,182.4L86.5,182.3L86.6,182.3L86.7,182.2L86.8,182.2L86.8,182.2L86.9,182.2L87,182.3L87.1,182.4L87.2,182.2L87.3,182L87.4,182L87.5,182L87.5,182.2L87.6,182.4L87.6,182.4L87.6,182.5L87.5,182.5L87.6,182.6L87.7,182.6L87.7,182.6L87.5,182.7L87.4,182.9L87.3,182.9L87.3,182.9L87.3,182.9L87.4,182.9L87.4,183L87.4,183L87.5,183.1L87.6,183.2L87.6,183.5L87.6,183.7L87.5,184L87.4,184.3L87.3,184.6L87.3,184.9L87.2,185.1L87.1,185.3L87,185.4L86.9,185.6L86.8,185.6L86.7,185.8L86.6,185.9L86.5,185.9L86.3,186.1L86,186.1L86,186.2L85.9,186.3L85.9,186.3L85.9,186.4L85.9,186.4L86,186.5L86.2,186.5L86.5,186.5L86.7,186.7L86.9,186.8L87.5,187.4L88,188L88.5,188.3L88.9,188.7L89.5,188.9L90.5,189.5L92,190.3L92,190.2L92,190.2L92.1,190.1L92.2,190L92.3,190L92.4,190L92.4,190L92.5,189.9L92.5,189.8L92.6,189.8L92.6,189.7L92.7,189.7L92.8,189.7L92.8,189.7L93.1,189.8L93.3,190L93.5,190L93.7,190L93.9,189.9L94,189.8L94,189.7L94.1,189.6L93.9,189.6L93.8,189.5L94,189.2L94.1,189L94.1,188.9L94.1,188.9L94.1,188.7L94,188.7L94,188.5L93.9,188.5L93.9,188.3L93.9,188.2L93.9,188.1L93.9,188L93.8,188L93.6,187.9L93.5,187.9L93.5,187.9L93.4,187.8L93.4,187.7L93.3,187.6L93.3,187.4L93.2,186.7L93.2,186L93.2,185.9L93.2,185.7L93.2,185.7L93.2,185.6L93.3,185.6L93.3,185.6L93.4,185.5L93.4,185.4L93.4,185.3L93.4,185.2L93.4,185L93.4,184.8L93.4,184.7L93.4,184.6L93.5,184.7L93.5,184.7L93.6,184.7L93.7,184.7L93.7,184.5L93.8,184.3L94,184.2L94.2,184.1L94.5,184L94.6,183.9L95,183.7L95.1,183.6L95.2,183.4L95.4,182.7L95.7,182L95.9,181.8L96.1,181.6L96.5,181.4L96.9,181.2L97.1,181L97.3,180.7L97.4,180.6L97.5,180.4L97.6,180.4L97.7,180.4L98,180.3L98.3,180.3L98.5,180.2L98.7,180.1L99,179.9L99.2,179.7L99.3,179.7L99.4,179.5L99.5,179.4L99.5,179.3L99.6,178.5L99.7,177.7L99.7,177.6L99.7,177.4L99.7,177.3L99.7,177.2L99.7,177.2L99.6,177.1L99.6,177.1L99.6,177.1L99.5,177L99.4,176.9L99.4,176.9L99.4,176.8L99.4,176.7L99.5,176.7L99.5,176.6L99.6,176.6L99.9,176.4L100.2,176.3L100.3,176.3L100.4,176.2L100.5,176.3L100.7,176.3L100.7,176.1L100.8,175.9L101,175.8L101.1,175.6L101.5,175.4L101.8,175.2L101.9,175.2L102,175.2L102.2,175.2L102.4,175.3L102.5,175.3L102.6,175.2L102.8,175.1L103.1,174.9L103.2,174.9L103.3,174.9L103.7,174.9L104.1,175L104.1,175L104.2,174.9L104.2,174.8L104.2,174.7L104.1,174.5L104,174.4L104,174.2L104,174.2L104.1,174L104.1,173.7L104.3,173.6L104.5,173.5L104.9,173.3L105.2,173.2L105.9,172.7L106.5,172.2L106.7,172L106.9,171.7L107,171.7L107.1,171.6L108,171.3L108.9,171.1L109.6,171L110.3,171L110.6,170.9L110.8,170.8L111.1,170.5L111.3,170.3L111.4,170.2L111.5,170L111.5,170L111.6,169.9L112,169.7L112.4,169.6L112.9,169.2L113.5,168.8L113.6,168.6L113.8,168.4L114.2,167.7L114.6,166.9L114.7,166.8L114.8,166.7L115,166.7L115.1,166.6L115.2,166.5L115.3,166.5L115.4,166.4L115.5,166.4L115.6,166.3L115.7,166.2L115.7,166L115.8,165.9L115.9,165.5L116.1,165.2L116.4,164.9L116.6,164.7L117.3,164.4L117.9,164.1L118,164.1L118.1,164.2L118.2,164.3L118.3,164.3L118.5,164.5L118.6,164.6L118.6,164.7L118.7,164.8L118.7,165L118.8,165.1L118.8,165.2L118.9,165.4L119.1,165.4L119.2,165.4L119.4,165.5L119.5,165.5L119.7,165.4L119.9,165.3L120.1,165L120.2,164.8L120.3,164.5L120.4,164.1L120.6,163.8L120.8,163.6L121,163.3L121.1,163.1L121.2,163L121.2,162.9L121.3,162.7L121.4,162.6L121.5,162.5L121.6,162.3L121.7,162.3L121.8,162.3L122.2,162.4L122.4,162.5L122.7,162.5L123,162.4L123.2,162.3L123.4,162.2L123.9,161.8L124.3,161.4L124.6,161.2L125.2,160.7L125.6,160.7L126,160.9L127.8,162.2L128.3,162.3L128.3,162.3L128.1,163L127.6,163.3L126.5,163.6L124.7,165L124.2,165.1L123.5,165.1L123,165.2L122.8,165.9L122.7,166.9L122.6,167.2L122.1,167.4L120.9,167.5L120.4,167.7L119.2,168.9L118.6,169.5L118.2,170.3L117.9,170.8L117.5,171.1L117.1,171.3L116.3,171.9L114.2,173.1L113.9,173.6L114.2,174.1L114.6,174.4L116.5,174.6L116.5,174.6L117,174.9L117.2,175.1L117.4,175.4L117.7,175.9L117.9,176.1L118.1,176.1L118.2,176.1L118.7,176L120.2,175.1L120.7,175L121,175.2L121.1,175.4L121.9,176.7L122,177.1L122,177.4L121.8,178.5L121.8,178.8L122,179L122.2,179L122.5,178.9L122.8,178.8L123,179L123.2,179.1L123.5,179.3L123.7,179.6L123.9,179.8L124.1,179.8L124.7,179.7L125.3,179.9L125.6,180L125.9,180.2L126.1,180.4L126.6,180.4L126.8,180.6L127.1,181.1L127.4,181.3L127.5,180.9L127.5,180.6L127.4,180.3L127.4,180L127.7,179.9L128,179.9L128.2,180.1L128.3,180.8L128.4,181L128.6,181.2L128.8,181.2L128.9,180.8L129.2,180.4L130.1,181.2L130.4,180.9L130.5,180.4L130.4,177.3L130.5,177.1L130.6,177.2L131.2,177.8L131.8,178L132.3,177.9L132.6,177.6L133,176.6L133.2,176L133.3,175.7L133.3,175.4L132.9,174.9L132.7,174.6L133,173.9L133.2,173.7L133.4,173.6L133.7,173.7L133.9,173.9L134,174.2L134,174.6L133.7,175.6L133.7,175.8L133.9,175.8L133.9,175.7L134,175.5L134.1,175.4L134.2,175.5L134.2,175.7L134.4,175.8L134.5,175.7L134.5,175.3L134.6,175.3L134.7,175.3L134.8,175.4L136,177.2L136.2,177.8L136.3,178.3L136.3,179L136.3,179.8L136.7,179.9L137.7,179.8L138,180L138.2,180.3L138.5,180.4L138.8,180.2L139.1,179.9L139.4,179.7L139.7,179.7L140,179.9L140.2,180.2L140.3,180.7L140.3,181.2L140.4,182.1L140.4,182.4L140.3,182.7L140.1,183.1L140.6,183L141.3,182.8L141.8,182.7L141.9,182.7L142,182.2L142.1,182.1L142.3,181.9L142.5,182L142.9,182.6L143.1,182.7L143.5,182.9L144.2,182.9L144.3,183L144.3,183.1L144.3,183.1L144.3,183.2L144.3,183.6L144.5,183.8L144.8,183.8L145.1,183.9L145.7,184.7L146,185.2L146.6,185.4L147.1,185.5L148.8,185.3L149.3,185.5L149.4,186L149.3,186.3L149.5,186.2L150.1,185.8L151,185.4L151.2,185.5L151.4,185.8L151.7,185.9L152.4,185.9L152.8,186L152.9,186L152.9,186.3L152.5,186.9L151.9,187.2L150.7,187.7L149.6,188.4L148.7,188.6L148.2,188.8L147.9,189.3L147.7,190.4L147.3,190.6L146.9,190.4L146.6,190.4L146.6,190.7L146.5,190.9L146.5,191.2L146.3,191.4L146.1,191.5L145.6,191.6L144.7,190.9L144.2,190.9L143.8,190.7L143.4,190.2L142.9,189.8L142.6,190L142.5,190.3L142.8,190.7L142.8,191L142.7,191.3L142.7,191.5L142.9,191.7L143.4,192.1L143.5,192.2L143.6,192.4L143.5,192.8L143.4,193.3L143.1,193.6L142.8,193.7L142.5,193.5L141.7,193.1L141.5,193L140.9,193.1L140.7,193L140.8,192.8L141,192.8L141.2,192.8L141.4,192.7L141.4,192.5L141.4,192.5L141.3,192.4L141.1,192.4L141,192.4L140.4,192.4L140.1,192.5L139.3,193L139.2,193.1L139.1,193.5L138.9,193.9L138.5,194.3L137.4,194.9L137.4,195.1L137.5,195.4L137.7,195.5L138.1,195.7L138.2,195.8L138.3,195.8L138.3,196L138.3,196.2L138.1,196.2L137.8,196.2L137.7,196.1L137.6,196.1L137.5,196.1L137.4,196.1L136.9,196.1L136.3,196L135.9,196L135.5,196.4L135.2,196.9L135.1,197.2L134.9,197.4L134.2,197.8L134,197.8L133.7,197.7L133.7,197.5L133.7,196.8L133.6,196.4L133.4,196L133.2,195.8L132.9,196L132.8,196.4L132.8,196.7L132.7,196.9L132.4,196.9L131.8,196.8L131.5,196.7L131.2,196.5L131,196.2L130.9,196L130.7,195.8L130.2,195.6L129.7,195.2L129.5,195.2L129.1,195.2L128.9,195.2L128.7,195.2L128.5,195L128.4,194.8L128.3,194.7L128.1,194.8L127.9,195.1L127.8,195.4L127.6,195.7L127.2,195.8L125.7,195.6L124.9,195.7L124.5,196.2L124.5,196.2L124.2,196.2L123.1,196.2L121.2,196.8L120.6,196.9L120.1,196.9L119.5,196.5L119.3,195.7L119.2,195L118.8,194.4L118.5,194.3L118.3,194.3L118,194.4L117.8,194.4L117.5,194.3L116.8,194L117,193.4L117,193.4L116.9,193.2L116.8,193.2L116.6,192.9L116.6,192.9L116.6,192.8L116.6,192.5L116.8,192.1L117.2,191.9L118.1,191.7L118.2,191.6L118.3,191.4L118.7,190.9L118.8,190.7L119,190.7L119.2,190.6L119.4,190.5L119.5,190.4L120,189.8L120.8,189.2L121,189L121.2,188.8L121.3,188.8L121.5,188.7L121.6,188.7L121.6,188.6L121.6,188.5L121.8,188.4L121.8,188.2L122,187.6L121.5,187.4L120.3,187.1L120.1,186.8L120.1,186.5L120.2,186.3L120.4,186.3L120.9,186.7L121.1,186.8L121.2,186.5L121,186.3L118.7,183.6L118.3,183.2L118.2,183.2L118.2,183.1L118,182.9L117.8,182.7L117.2,182.5L116.7,182.6L116.4,184.4L115.7,185.2L114.7,185.8L113.4,186.3L112.1,187.3L109.7,188.1L109.4,188.2L109.2,188.4L108.6,189.1L108.3,189.4L108,189.5L107.6,189.3L107.4,189.2L107.3,189L107.1,188.6L106.9,188.4L106.6,188.2L106.4,188.1L105.9,187.3L105.6,187L105.2,187L105,186.8L104.9,186.7L104.7,186.5L104.4,186.5L104,186.6L103.8,186.8L103.6,186.9L103.3,187.3L103.1,187.8L103,188.3L103,188.9L103.1,189.8L103,190.1L102.8,190.2L102,190.3L101.6,190.6L101.6,190.9L102.1,191.8L102.4,192.8L102.5,193.1L102.8,193.7L103,194L103.1,194.4L103,195.2L102.6,195.3L102,195.1L101.7,195.2L101.8,195.7L102.7,196.5L102.7,196.9L102.2,197.1L101.6,197.1L100.4,196.8L99.9,196.5L99.6,196.3L99.2,196.3L97.1,196.6L96.9,196.7L96.4,197L96.1,197L95.4,196.9L95.1,196.9L94.4,197.1L93.8,197.3L93.6,197.4L93.9,197.8L94.5,198.2L94.9,198.3L95.1,198.3L98.1,197.7L98.7,198.2L98.8,198.4L98.8,198.7L98.8,198.9L98.7,199.1L98.4,199.2L97.5,199L97.2,199.1L96.8,199.5L96.6,199.6L96.3,199L96.1,198.9L95.9,199.2L95.9,199.4L96.1,199.5L96.2,199.7L96.2,200L96.2,200.2L96.2,200.3L97.4,201.9L97.5,202.3L96.9,202.5L96.6,202.1L96.4,201.3L96.1,200.8L95.9,200.6L95.8,200.7L95.8,201L96,201.4L96.2,202L96.2,202.2L96.1,202.6L96,202.6L95.9,202.6L95.9,202.6L95.8,202.9L95.8,202.9L95.8,203L95.7,203.2L95.6,203.3L95.4,203.2L95.1,202.6L94.9,202.5L94.5,202.9L94.3,202.8L94.1,202.8L94,203.2L93.9,205.9L93.8,206.3L93.6,206.6L93.3,207L92.8,207.3L92.6,207.6L92.6,207.6L92.7,207.9L92.4,208L91.7,208.2L91,208.3L90.4,208.2L89.3,207.8L87.4,207.8L82.9,206.6L82.3,206.6L81.8,206.8L80.7,207.6L79.6,207.8L79.3,208L79.4,208.8L79.4,208.9L79.3,208.9L79.3,208.9L79.2,208.9L78.9,208.9L78.7,208.9L78.5,209.1L78.4,209.7L78.3,210.4L78.3,211L78.1,211.6L78,212.2L77.9,212.2L77.8,212.2L77.7,212.2L77.6,212.3L77.5,212.4L77.5,212.5L77.5,212.7L77.6,213.4L77.9,213.7L79.5,214.3L80.6,214.3L81.1,214.5L81.1,214.6L81.2,214.8L81.3,214.9L81.4,214.9L81.6,214.8L81.7,214.9L81.8,215.1L81.8,215.3L81.7,216.6L81.7,217L82,217.3L83.7,217.5L84,217.5L85,217.2L85.1,217.1L85.3,217.1L85.5,217.1L85.8,217.1L85.9,217.2L86,217.4L86.3,217.4L86.5,217.3L86.7,217.2L86.8,217.2L86.9,217.1L87,217.2L87.1,217.2L87.3,217.4L87.8,218.4L88,218.8L88.1,219L88.2,219.3L88.2,219.7L88.1,219.9L88,220.2L87.8,220.4L87.5,220.5L87.3,220.6L87,220.5L86.9,220.6L86.8,221L86.9,221.1L86.9,221.3L87,221.5L87,221.6L86.9,221.7L86.6,222L86.5,222.2L86.5,222.5L86.7,223.2L86.7,223.5L86.7,224.5L86.7,224.8L86.8,225L87.1,225.5L87.2,225.8L87.2,226.3L87.3,226.5L87.4,226.8L87.9,227.3L88.4,228.1L88.6,228.4L89.3,228.7L90.3,229.7L90.6,230.2L90.7,230.8L90.5,231.8L90.2,232.7L89.6,233.5L89.5,233.8L89.4,234.1L89.3,234.3L89.2,234.5L89.1,234.6L89,234.7L88.8,234.7L88.2,234.8L87.8,235L87.6,235.2L87,236.9L86.6,237.6L85.7,239L85,239.6L84.4,240.5L83.8,241.5L83.4,242.5L83.4,243.1L83.6,244.4L83.7,245.1L83.6,245.7L83.5,246.3L83.2,246.8L83.1,247L83.1,246.7L82.9,246.5L82.7,246.4L82.4,246.3L82,246.3L81.8,246.3L81.7,246.2L81.4,246L81.2,245.9L81.1,246L80.8,246L80.7,246L80.6,246.1L80.6,246.3L80.4,246.4L80.3,246.5L80.1,246.3L79.9,245.6L79.5,245.5L79.3,245.6L79,245.7L78.6,246.2L78.4,246.4L78.1,246.5L77.8,246.6L77.5,246.6L77.1,246.7L76.7,247L76.3,247.1L76.1,246.9L75.9,246.7L75.8,246.4L75.7,246.1L75.5,245.9L74.9,245.6L74.6,245.5L74.5,245.2L74.2,244.5L74.1,244.4L73.8,244.3L73.3,243.9L73.1,243.8L72.5,243.8L71.2,244.1L69.6,244.1L69.4,244.2L69.1,244.4L69,244.5L68.7,244.4L68.5,244.4L67.6,244.1L67.3,244L67,244.1L66.8,244.1L66.4,243.9L66.5,243.6L66.7,243.3L66.9,243.1L67.1,242.7L67,242.5L66.8,242.2L66.6,242L66.4,241.5L66.5,241L66.8,239.9L66.8,239.2L66.7,237.9L66.8,237.3L67.2,236.5L67.9,235.5L68.4,234.6L68.3,234.2L68.1,233.8L67.7,233.5L67.2,233.2L66.7,233.1L65.7,233.1L65.3,233L64,232.4L63.4,231.6L63,231.2L62.6,231L61.7,230.8L61,230.1L60.6,229.9L59.7,229.8L58.4,229.2L58,229.1L57.6,229.3L57,229.8L56.6,230L55.7,230.1L54.9,229.8L52.7,228.3L51.4,227.4L49.7,226.3L48.5,225.1L46.7,223.6L45.8,223L43.9,222.3L42.2,221.3L39.5,219L38.8,218.1L38.4,217.6L38.1,217.4L37.7,217.4L36.7,217.9L36.3,218L36,217.9L35.6,217.7L33.5,216.2L31.7,214.9L30.2,213.9L29.4,213.1L28.1,211.1L27.2,210.3L25.4,209L21.1,206L19,204.4L17.2,203.2L15.7,202.1L14.9,201.3L14.8,201.2L13.9,200.1L13.7,199.6L13.5,198.7L13.5,198.3L13.5,197.9L13.6,197.6L13.7,197.3L13.7,196.9L13.3,196.1L13.2,195.7L13.2,195.3L13.2,194.9L13,194.6L12.7,193.9L12.7,193.6L12.6,192.9L12.5,192.8L11.4,192.1L10.8,192L10.5,191.7L10.5,191.6L10.4,191.6L10.3,191.2L10.2,191L9.8,190.4L9.6,190L9.3,189L9.1,188.7L8.7,188.3L8.6,188L8.5,187.7L8.3,186.9L7.9,185.4L7.8,185.1L7.9,185L7.8,184.7L7.8,183.5L7.7,183.1L7.6,182.9L6.7,181.3L6.4,181L3.5,178.8L2.4,178.3L1.1,178L0.6,178L0.3,178.1L0.2,178.5L0,179.1L0,179.1L0,130.3ZM127.3,199.5L127.4,199.5L127.5,199.4L127.6,199.4L127.9,199.2L128.1,199.3L128.2,199.4L128.1,199.7L127.5,200.1L127.3,200.3L127.3,200.8L127.9,201.4L127.8,201.9L127.7,202.1L127.5,202.2L127.1,202.2L126.5,202.4L126.3,202.3L126.1,202.2L126.1,202L126.1,201.9L125.8,201.9L125.6,202L125.5,202.1L125.3,202.2L125.1,202.2L125.1,201.7L125.7,200.9L125.6,200.4L125.4,200.2L125.1,200.2L124.9,200.1L124.8,199.9L124.5,199.2L124.4,198.9L124.4,198.6L124.5,198.3L124.7,197.8L125.1,197.5L125.4,197.7L125.6,198.1L125.8,198.6L126,198.9L126.4,199.1L127.1,199.4L127.1,199.5L127.2,199.5Z" fill="#f1ece0" stroke="#b9b2a0" stroke-width="0.8"/><path d="M119.4,182.8L119.7,183L120,183.2L120.2,183.6L120.3,184L120.4,184.3L120.1,184.2L119.9,184L119.5,183.5L119.3,183.2L119.1,182.9ZM124.5,196.2L124.7,196.6L124.5,197L124.1,197.3L123.7,197.5L123,197.3L122.8,197.4L122.7,197.5L122.5,197.6L122.5,197.5L122.4,197.5L122.4,197.5L122.3,197.5L122.3,197.5L122.2,197.6L121.7,198.1L121.5,198.2L120.7,198.5L120.3,198.8L120.2,199.2L120.2,199.8L120.2,200.3L120,200.6L119.7,200.9L119.5,201L119.2,201.2L118.7,201.2L118.5,201.2L118.4,201.4L118.3,201.8L118.2,201.9L117.9,201.8L117.8,201.6L117.9,201.3L118,201L118.1,200.7L118.3,200.6L118.6,200.5L118.8,200.3L119,200L118.8,199.7L118.5,199.5L118.2,199.4L117.2,199.2L116.7,199L116.2,198.9L116,198.8L115.8,198.6L115.6,198.3L115.4,198.1L115.1,198L114.8,197.9L114.2,198L113.9,197.9L112.1,196.7L111.6,196.6L106.5,198.5L106.3,198.5L106.1,198.5L106,198.4L105.8,198.1L105.7,198.1L105.7,198.2L105.6,198.5L105.6,198.6L105.3,199L105.1,199.4L105,199.8L105.1,200.3L105.2,200.4L105.2,200.6L105.2,200.7L105.2,200.8L105.5,201.3L105.5,201.6L104.3,202L103.6,200.9L103.3,200.5L103.1,200.4L103,200.5L103,200.6L103,200.8L102.7,201.3L102.1,203.1L102,203.8L101.9,204.4L102,204.8L102.2,205L102.5,205.2L102.7,205.4L102.7,205.7L102.8,206L102.7,208L102.9,208.4L103.4,208.2L103.5,208.1L103.5,208L103.6,207.8L103.7,207.8L103.8,207.8L104.1,208.2L104.3,208.3L104.9,208.2L105.2,208.2L105.5,208.2L105.7,208.1L105.9,207.9L106.3,207.6L106.6,207.4L107.7,207.4L108.2,207.4L108.7,207.6L109.3,207.9L109.8,208.1L110.8,207.9L111.3,207.9L111.7,208.1L111.8,208L112.1,207.7L112.2,207.5L112.5,207.4L112.8,207.4L113.1,207.5L113.5,207.8L113.7,207.8L113.9,207.8L114,207.6L114.4,206.8L114.6,206.7L114.7,206.8L114.8,207.2L114.8,207.4L114.7,208L114.7,208.3L114.9,208.4L115.1,208.3L116.3,207.5L116.5,207.4L116.6,207.4L116.9,207.5L117,207.5L117.1,207.4L117.2,207.4L117.2,207.3L117.3,207.2L117.6,207.2L118,207L118.2,207L118.4,207L118.7,207.3L118.8,207.4L119.1,207.4L119.5,207.4L119.8,207.4L120.1,207.6L120.2,208L120.5,208.8L120.5,208.8L120.7,208.9L121,209L121.1,209.1L121.2,209.4L121.1,209.6L121.1,209.8L121.1,210.1L121.3,210.4L121.6,210.6L122,210.7L122.4,210.6L122.8,210.4L122.9,210.3L123.1,210.3L123.2,210.4L123.3,210.3L123.5,210.1L123.8,210L124,210.1L124.4,210.4L124.7,210.5L125.1,210.3L125.3,209.8L125.5,209.2L125.8,208.7L126.2,208.5L126.8,208.3L127.4,208.3L128.1,208.4L128.3,208.4L128.4,208.3L128.8,207.9L129,207.7L129.4,207.5L129.5,207.4L129.7,207.2L129.8,207.2L129.9,207.1L130.3,207L130.7,206.8L131,206.8L131.4,207.1L131.6,207.3L131.8,207.5L131.9,207.8L131.9,208L131.5,208.5L131.4,208.8L131.7,209.4L132.2,209.6L132.8,209.7L134.1,209.4L134.4,209.4L134.6,209.5L134.8,209.9L134.8,210.4L134.7,210.7L134.6,211L134.4,211.1L134.3,211.4L134.2,211.7L134.3,212L134.5,212.3L134.8,212.5L135,212.6L135.5,212.5L136,212.3L137.2,211.4L137.5,211.3L137.9,211.2L138.4,210.9L138.6,210.9L138.9,211.1L139,211.4L139.1,211.9L139.1,212.2L139.2,212.5L139.5,212.6L140,212.7L140.2,212.8L140.4,212.9L140.7,213L140.7,213.1L140.7,213.3L140.7,213.4L140.8,213.7L141,213.9L141.1,213.9L141.6,212.7L142,211.8L142.1,211.6L142.3,211.5L142.6,211.4L143.1,211.2L143.3,211.2L143.8,211.3L144,211.3L144.2,211.3L144.6,210.9L144.7,210.8L145,210.8L145.3,211L145.5,211L145.6,211L145.9,210.7L146,210.5L146.2,210.5L146.5,210.5L148.8,211.1L149.1,211.1L149.6,211L149.9,211L150.7,211.2L150.9,211.2L151.1,211.2L151.7,210.9L151.9,210.9L152.1,210.9L152.3,211L152.8,211.2L153.2,211.1L154.5,210.7L155.3,210.5L155.3,210.3L155.3,210.1L155.4,209.9L155.8,209.6L157.2,209.3L157.6,209.2L158.9,209.4L159.2,209.5L159.2,209.9L159.4,210.9L159.4,211.2L159.3,211.4L159,212.6L158.8,213.1L158.9,213.6L159.2,214.1L159.7,214.7L159.9,214.9L160,215.5L160.1,215.8L160.2,216L161,216.6L161.4,217.1L161.6,217.2L161.8,217.5L161.8,217.8L161.7,218L161.5,218.2L161.2,218.3L160.6,218.3L160.3,218.4L160.1,218.6L159.9,218.9L159.8,219.2L159.9,219.5L160,219.8L160.4,220.2L160.5,220.4L160.6,220.7L160.5,221.5L160.6,221.7L161.1,222.5L161.1,222.7L161.2,223.4L161.4,223.7L161.6,224L161.9,224.1L162.3,224.3L162.5,224.4L162.9,224.8L163.1,224.9L164.4,225L164.6,224.9L164.8,224.6L164.7,224.4L164.5,224.1L164.5,223.8L164.6,223.7L165.1,223.5L165.2,223.4L165.2,223.3L165.2,223.1L165.2,223L165.4,222.7L165.6,222.6L165.8,222.6L166.6,222.9L166.9,222.9L167.2,222.9L168.1,222.6L168.4,222.6L170.2,223.6L172.4,224.4L172.6,224.6L172.9,224.8L173,225L173.4,225L173.6,225L173.9,225.1L174.1,225.2L174.3,225.5L174.4,225.7L174.5,225.8L174.7,225.9L174.8,226L174.9,226.2L174.9,226.3L175,226.8L175,227.1L174.9,227.4L174.7,227.7L174.2,228.3L174.1,228.6L174,228.9L174,230.5L174.3,232.3L174.5,232.8L175.4,233.3L175.6,233.8L175.6,234.8L175.6,235.3L175.6,235.4L175.6,235.5L175.8,235.6L175.9,235.7L175.8,235.8L175.6,236.1L175.5,236.2L175.5,236.3L175.5,236.5L175.6,236.6L175.7,236.7L176.4,237.1L176.5,237.2L176.5,237.5L176.5,237.7L176.4,237.9L176.2,238.1L176.1,238.3L176.1,238.4L176,238.6L176,238.7L175.8,239L175.7,239.2L175.5,239.4L175.5,239.7L175.6,240.3L175.9,240.7L176.3,241.1L177.5,241.8L177.7,242L178.4,242.9L178.7,243.3L179.1,243.5L178.5,243.8L178.2,243.9L178,244.2L178,244.8L177.9,245L176.7,245.4L176.4,245.5L176.1,245.6L176,245.9L175.8,246.2L175.6,246.3L175.2,246.1L174.6,245.1L174.3,244.7L172.6,243.6L172.2,243.9L170.9,244L170.8,244L170.7,243.9L170.2,243.8L169.9,243.6L169.7,243.7L169.4,243.7L169.1,243.6L168.9,243.6L168.8,243.6L168.6,243.3L168.5,243.2L168.3,243.2L168.2,243.3L168.1,243.1L167.9,243.5L167.6,243.6L167.2,243.5L166.9,243.5L166.7,243.7L166.7,244.3L166.4,244.6L166.1,244.7L164.7,245L163.7,245.3L163.4,245.4L162.7,245.7L162.1,245.8L161.9,245.9L161.4,246.4L161.2,246.4L161,246.4L160.7,246.3L160.6,246.4L160.4,246.5L160.2,246.5L160.1,246.5L159.9,246.2L159.8,246.1L159.6,246.1L159,246.3L158.8,246.2L158.8,245.8L158.9,245.5L159.2,245.2L159.5,245.2L160,245.1L160.2,245L160.4,244.8L160.6,244.6L160.7,244.3L160.7,243.6L160.7,243.5L160.8,243.1L160.3,243L159.7,243L158.9,242.8L157.3,242.2L156.7,242.2L155.9,242.7L155.7,242.6L155.5,242.5L155.2,242.5L154.8,242.5L154.6,242.6L154.4,242.7L153.8,243.4L153.6,243.5L153.3,243.4L153.2,243.4L152.7,243.8L152.5,244.1L152.3,244.5L152.1,244.8L151.9,244.9L150.9,245L150,245.6L149.7,245.9L149.4,246L148.8,246.2L148.3,246.5L147.9,247L147.3,248.3L146.7,249.1L146.6,249.5L146.6,249.6L144.6,249.9L144.2,250.1L143.3,250L142.7,250.1L141.4,250.6L140.9,251L140.7,251.1L140.6,251.4L140.4,251.5L140,251.8L139.6,252.2L135.9,255L135.4,255.2L134.7,255.3L134.1,255.3L133.5,255.2L132.9,254.9L132.5,254.4L132.3,254.1L132.2,253.8L132.1,253.5L132,252.7L131.9,252.4L131.2,251.2L131,250.9L131,250.6L131,249.9L130.9,249.7L130.7,249.4L130.6,249.2L130.6,249L130.6,248L130.7,247.3L130.8,247.1L130.9,246.9L130.9,246.5L131.3,245.7L131.3,245.3L131.4,245.1L131.4,244.7L131.4,244L131.3,243.4L131.4,243.2L131.5,242.8L131.7,242.2L131.5,240.8L131.5,240.1L131.6,240L131.7,239.8L131.8,239.7L131.8,239.5L131.9,239L132,238.5L132,238.3L132,238.1L131.9,237.8L131.9,237.6L132,237.3L132.5,237L132.7,236.7L132.7,236.4L132.7,236.1L132.7,235.7L132.7,235.5L132.8,235.4L132.4,234.9L132,234.6L131.5,234.6L129.9,235.1L129.7,235.3L129.4,235.4L129.1,235.3L128.7,234.9L128.5,234.9L128.4,234.9L128.3,234.9L128.3,234.7L128.3,234.5L128.4,234.1L128.5,233.7L129,233L129.1,232.3L129.3,231.8L129.4,231.4L129.7,230.6L129.7,230.3L129.7,229.5L129.3,229.1L128.9,228.7L127.8,228.3L127,227.5L126.5,227.1L126.1,226.9L126,226.9L125.9,226.9L125.7,226.9L125.6,226.9L125.5,226.8L125.4,226.7L125.3,226.4L125.3,226.3L125.1,226.1L125,226L124.8,225.9L124.6,225.9L124.4,225.9L124.3,226L124.3,226.4L124.2,226.5L123.9,226.5L123.3,226.2L123.2,226.2L123.1,226.3L123.1,226.4L123,226.4L122.8,226.4L122.6,226.3L122.5,226.3L122.1,226.3L121.9,226.4L121.8,226.5L121.7,226.8L120.9,226.8L120.6,227L120.6,227.1L120.9,227.3L120.8,227.5L120.3,227.8L120.2,227.9L119.9,227.9L119.8,228L119.7,228.1L119.7,228.3L119.7,228.4L119.7,228.6L119.6,229.1L119.5,229.2L119.3,229.2L119.1,229.4L119,229.8L118.6,230.5L118.3,231.4L118.1,231.7L118,231.8L117.5,232L117.4,232.1L116.8,232.7L116.2,233.5L116.1,233.6L115.9,233.7L115.8,233.7L115.8,233.9L115.7,234L115.5,234L115.4,234.1L115.3,234.1L115.2,234.3L115.2,234.4L115.3,234.6L115.4,234.7L115.1,234.8L114.8,234.9L114.5,234.8L114.3,234.6L114.1,235L114.2,235.5L114.4,236L114.5,236.3L114.7,236.4L115.1,236.5L115.2,236.7L115.2,236.9L115.3,237.1L115.5,237.3L115.6,237.4L115.5,237.6L115.5,237.8L115.7,238.3L115.7,238.6L115.7,238.7L115.6,238.8L115.6,239L115.4,239.3L115.3,239.3L115.3,239.4L115.3,239.5L115.3,239.7L115.3,239.8L115.2,239.9L115.2,239.9L115.1,240L115.1,240L114.8,240L114.6,240.5L114.6,240.6L114.5,240.7L114.1,241.2L113.7,241.4L113.3,241.3L112.9,241.2L112.5,241.1L112.6,241.2L112.2,241.2L112.1,241.1L112.1,241.1L112,241L111.9,240.9L111.9,240.8L111.7,240.8L111.4,240.7L111.3,240.4L111.2,240.2L110.9,240L110.7,240L110.1,240.2L109.8,240.3L109.7,240.4L109.6,240.5L109.4,240.6L109.3,240.5L109.2,240.4L108.9,240.4L108.8,240.3L108.5,240.4L107.9,240.6L107.7,240.7L105.9,240.5L105.6,240.6L105.4,241.3L105.1,241.6L104.5,242L104.5,242.1L104.4,242.3L104.3,242.4L104.2,242.5L104.1,242.6L104,242.7L103.9,242.9L103.9,243.2L103.9,243.9L103.9,243.9L104.1,244L104.1,244L104.1,244.1L104.1,244.1L104,244.1L104,244.2L104,244.4L104,244.5L104.1,244.6L104.1,244.8L104.2,245L104.3,245.6L104.4,245.7L104.3,246.1L104.6,246.2L104.8,246.2L104.8,246.4L104.3,247.2L104.1,247.4L103.5,247.7L103.4,248L103.2,248.1L103.1,248.2L103,248.2L102.7,248.3L102.5,248.4L102.2,248.4L101,247.6L100.9,247.5L100.6,247.3L100.5,247.2L100.3,246.6L100,246.4L99.7,246.2L99.5,246L99.3,245.4L99,245.1L98.8,244.9L98.5,244.7L97.6,244.6L97.6,244.6L97.6,244.6L97.5,244.6L97.6,244.8L97.6,244.9L97.9,245.1L97.9,245.1L98,245.4L97.9,245.5L97.8,245.6L97.6,245.5L97.4,245.2L97.3,245L97.1,244.8L96.8,244.7L96.6,244.8L96.5,245L96.7,245.5L96.7,245.8L96.7,246L96.5,246L96,245.7L95.9,245.6L95.7,245.6L95.4,245.6L94.9,245.5L94.7,245.6L94.6,245.7L94.6,245.8L94.6,245.9L94.7,246L94.4,246.1L94.3,246.3L94.2,246.6L94.1,246.7L93.9,246.8L93.4,246.9L93.2,246.9L93.1,247L92.9,247.3L92.8,247.4L92.7,247.4L92.1,247.5L91.2,247.6L91.4,248L91.3,248.2L91.1,248.4L90.8,248.4L90.5,248.3L90.2,248.2L90,248.2L89.7,248.4L89.6,248.7L89.6,249L89.7,249.7L89.6,249.9L89.3,249.9L88.8,249.7L88.4,249.8L88.2,250L88,250.2L87.7,250.3L87.6,250.4L86.7,251.1L86.6,251.2L86.4,251.3L86.3,251.3L86.3,251.3L86.1,251.2L86.1,251.1L86,250.9L85.9,250.8L85.5,250.2L85.4,250.2L85.1,250L85,249.8L84.7,249.5L84.6,249.2L84.4,249L83.8,248.9L83.5,248.7L83.2,248.5L83,248.3L83,248L83.1,247L83.2,246.8L83.5,246.3L83.6,245.7L83.7,245.1L83.6,244.4L83.4,243.1L83.4,242.5L83.8,241.5L84.4,240.5L85,239.6L85.7,239L86.6,237.6L87,236.9L87.6,235.2L87.8,235L88.2,234.8L88.8,234.7L89,234.7L89.1,234.6L89.2,234.5L89.3,234.3L89.4,234.1L89.5,233.8L89.6,233.5L90.2,232.7L90.5,231.8L90.7,230.8L90.6,230.2L90.3,229.7L89.3,228.7L88.6,228.4L88.4,228.1L87.9,227.3L87.4,226.8L87.3,226.5L87.2,226.3L87.2,225.8L87.1,225.5L86.8,225L86.7,224.8L86.7,224.5L86.7,223.5L86.7,223.2L86.5,222.5L86.5,222.2L86.6,222L86.9,221.7L87,221.6L87,221.5L86.9,221.3L86.9,221.1L86.8,221L86.9,220.6L87,220.5L87.3,220.6L87.5,220.5L87.8,220.4L88,220.2L88.1,219.9L88.2,219.7L88.2,219.3L88.1,219L88,218.8L87.8,218.4L87.3,217.4L87.1,217.2L87,217.2L86.9,217.1L86.8,217.2L86.7,217.2L86.5,217.3L86.3,217.4L86,217.4L85.9,217.2L85.8,217.1L85.5,217.1L85.3,217.1L85.1,217.1L85,217.2L84,217.5L83.7,217.5L82,217.3L81.7,217L81.7,216.6L81.8,215.3L81.8,215.1L81.7,214.9L81.6,214.8L81.4,214.9L81.3,214.9L81.2,214.8L81.1,214.6L81.1,214.5L80.6,214.3L79.5,214.3L77.9,213.7L77.6,213.4L77.5,212.7L77.5,212.5L77.5,212.4L77.6,212.3L77.7,212.2L77.8,212.2L77.9,212.2L78,212.2L78.1,211.6L78.3,211L78.3,210.4L78.4,209.7L78.5,209.1L78.7,208.9L78.9,208.9L79.2,208.9L79.3,208.9L79.3,208.9L79.4,208.9L79.4,208.8L79.3,208L79.6,207.8L80.7,207.6L81.8,206.8L82.3,206.6L82.9,206.6L87.4,207.8L89.3,207.8L90.4,208.2L91,208.3L91.7,208.2L92.4,208L92.7,207.9L92.6,207.6L92.6,207.6L92.8,207.3L93.3,207L93.6,206.6L93.8,206.3L93.9,205.9L94,203.2L94.1,202.8L94.3,202.8L94.5,202.9L94.9,202.5L95.1,202.6L95.4,203.2L95.6,203.3L95.7,203.2L95.8,203L95.8,202.9L95.8,202.9L95.9,202.6L95.9,202.6L96,202.6L96.1,202.6L96.2,202.2L96.2,202L96,201.4L95.8,201L95.8,200.7L95.9,200.6L96.1,200.8L96.4,201.3L96.6,202.1L96.9,202.5L97.5,202.3L97.4,201.9L96.2,200.3L96.2,200.2L96.2,200L96.2,199.7L96.1,199.5L95.9,199.4L95.9,199.2L96.1,198.9L96.3,199L96.6,199.6L96.8,199.5L97.2,199.1L97.5,199L98.4,199.2L98.7,199.1L98.8,198.9L98.8,198.7L98.8,198.4L98.7,198.2L98.1,197.7L95.1,198.3L94.9,198.3L94.5,198.2L93.9,197.8L93.6,197.4L93.8,197.3L94.4,197.1L95.1,196.9L95.4,196.9L96.1,197L96.4,197L96.9,196.7L97.1,196.6L99.2,196.3L99.6,196.3L99.9,196.5L100.4,196.8L101.6,197.1L102.2,197.1L102.7,196.9L102.7,196.5L101.8,195.7L101.7,195.2L102,195.1L102.6,195.3L103,195.2L103.1,194.4L103,194L102.8,193.7L102.5,193.1L102.4,192.8L102.1,191.8L101.6,190.9L101.6,190.6L102,190.3L102.8,190.2L103,190.1L103.1,189.8L103,188.9L103,188.3L103.1,187.8L103.3,187.3L103.6,186.9L103.8,186.8L104,186.6L104.4,186.5L104.7,186.5L104.9,186.7L105,186.8L105.2,187L105.6,187L105.9,187.3L106.4,188.1L106.6,188.2L106.9,188.4L107.1,188.6L107.3,189L107.4,189.2L107.6,189.3L108,189.5L108.3,189.4L108.6,189.1L109.2,188.4L109.4,188.2L109.7,188.1L112.1,187.3L113.4,186.3L114.7,185.8L115.7,185.2L116.4,184.4L116.7,182.6L117.2,182.5L117.8,182.7L118,182.9L118.2,183.1L118.2,183.2L118.3,183.2L118.7,183.6L121,186.3L121.2,186.5L121.1,186.8L120.9,186.7L120.4,186.3L120.2,186.3L120.1,186.5L120.1,186.8L120.3,187.1L121.5,187.4L122,187.6L121.8,188.2L121.8,188.4L121.6,188.5L121.6,188.6L121.6,188.7L121.5,188.7L121.3,188.8L121.2,188.8L121,189L120.8,189.2L120,189.8L119.5,190.4L119.4,190.5L119.2,190.6L119,190.7L118.8,190.7L118.7,190.9L118.3,191.4L118.2,191.6L118.1,191.7L117.2,191.9L116.8,192.1L116.6,192.5L116.6,192.8L116.6,192.9L116.6,192.9L116.8,193.2L116.9,193.2L117,193.4L117,193.4L116.8,194L117.5,194.3L117.8,194.4L118,194.4L118.3,194.3L118.5,194.3L118.8,194.4L119.2,195L119.3,195.7L119.5,196.5L120.1,196.9L120.6,196.9L121.2,196.8L123.1,196.2L124.2,196.2ZM118.5,202.2L120.1,202.8L120.5,202.8L120.9,202.6L121.1,202.6L121.2,203L121.2,203.2L121,203.4L120.6,203.4L120.2,203.6L119.5,204.2L119.5,204.1L119.1,203.5L119,203.3L118.6,203L118.4,202.8L118.3,202.5L118.3,202.2Z" fill="#f1ece0" stroke="#b9b2a0" stroke-width="0.8"/><path d="M244.7,162.5L244.8,162.7L244.9,163.3L244.9,163.6L245.1,163.8L245.2,164.1L245.3,164.3L245.3,164.6L245,165.2L244.4,165.4L241.1,165.4L240.4,165.6L240,165.7L239.7,165.9L239.6,166.2L239.4,166.5L239.3,167.1L239.2,167.5L238.7,167.9L238.1,168L237.5,168L236.9,168.1L236.2,168.6L235.4,168.9L234.3,169.6L234.1,169.7L233.8,169.7L232.9,169.5L232.7,169.6L232.4,169.7L231.8,170.3L231.5,170.5L231.3,170.6L230.7,170.8L230.1,171L228.7,172L227.9,172.2L227.7,172.3L226.5,173.1L224.8,173.8L224.6,173.9L224.4,174.1L224.3,174.3L224.2,174.7L224.1,174.9L223.6,175.1L222.6,175.3L221.4,176.2L220.9,176.5L220.7,176.6L220.4,176.9L220.4,177.2L220.6,177.9L220.7,178.2L220.5,178.5L220.3,178.7L219.8,179L219.6,179.2L219.2,179.7L219,180.1L218.7,180.8L218.5,181.1L218.3,181.3L217,182.5L216.8,182.5L216.5,182.5L216,182.3L214.3,182L213.8,182L213.4,182.2L211.6,183.1L211.5,183.2L211.2,183.2L210.5,183.2L209.5,183.5L209.2,183.4L208.8,183.2L208,182.9L207.3,182.8L206.9,182.8L206.2,183L204.5,182.9L204.2,182.8L203.5,182.5L203.1,182.4L201.7,182.7L201.2,182.9L200.8,183.2L200.7,183.5L200.2,183.9L199.9,184.1L199.9,184.4L199.9,184.7L200,185.1L200,185.4L199.9,185.8L199.7,186L199.2,186.3L198.8,186.7L198.4,187.2L198.2,187.8L198.1,189.5L198.1,189.8L197.9,190.1L197.2,190.6L196.9,191.1L196.5,192.3L196.2,192.8L195.8,193.2L194.7,193.9L194.3,194.3L194.1,194.4L193.9,194.2L193.7,193.1L193.5,192.9L193.2,192.7L192.8,193.1L192.4,193.7L191.9,194L191.7,193.9L191.2,193.6L191,193.6L190.7,193.6L189.5,194.1L189.3,194.4L189.2,194.7L189,195L188.7,195.2L188.4,195.2L188.2,195.2L187.3,195L187,195L186.8,195L186.1,195.2L185.9,195.3L185.6,195L185.5,194.7L185.3,194L185.3,193.7L185.4,193.3L185.6,193.1L185.7,192.9L185.7,192.6L185.5,192.4L185.2,192L185,191.8L184.9,191.5L184.9,190.5L184.6,189.8L184.3,189.4L183.8,189.4L183.2,189.8L180.4,192L180.3,192.1L180.2,192.2L180,192.2L179.9,192.4L179.9,192.5L179.8,192.6L179.5,192.7L179.3,192.6L179,192.4L178.8,192.3L178.5,192.4L177.9,192.7L177.5,192.7L177,192.6L176.5,192.4L175.4,191.6L175.1,191.5L174.9,191.5L174.8,191.6L174.7,191.8L174.6,192L174.6,192L174.5,192.4L174.3,192.7L174.3,193.1L174.3,193.3L175,193.9L175.1,194.1L175.2,194.7L174.8,194.8L173.7,194.5L173.4,194.5L173.2,194.6L172.5,195.3L172.3,195.4L171.8,195.7L171.4,196L170.2,197.3L168.8,198.4L168.4,198.6L167.9,198.7L167.5,198.6L167.1,198.5L166.6,198.4L166.2,198.4L165.7,198.6L165.3,198.9L164.9,199.1L164.1,199.2L163.7,199.5L163.6,199.7L163.4,199.9L163.4,200.1L163.4,200.3L163.3,200.7L163.1,201L162.8,201.3L162.6,201.6L162.5,202.3L162.5,202.5L162.4,202.7L162,203L161.8,203.2L161.7,203.5L161.6,203.8L161.7,204.2L161.8,204.5L161.9,204.6L162.2,204.7L162.4,204.8L162.6,205.1L162.7,205.5L162.7,206.2L163.1,207.1L163,207.3L162.7,207.5L162.5,207.7L162.3,207.9L162.2,208.3L162,208.9L161.9,209.1L161.7,209.2L159.2,209.5L158.9,209.4L157.6,209.2L157.2,209.3L155.8,209.6L155.4,209.9L155.3,210.1L155.3,210.3L155.3,210.5L154.5,210.7L153.2,211.1L152.8,211.2L152.3,211L152.1,210.9L151.9,210.9L151.7,210.9L151.1,211.2L150.9,211.2L150.7,211.2L149.9,211L149.6,211L149.1,211.1L148.8,211.1L146.5,210.5L146.2,210.5L146,210.5L145.9,210.7L145.6,211L145.5,211L145.3,211L145,210.8L144.7,210.8L144.6,210.9L144.2,211.3L144,211.3L143.8,211.3L143.3,211.2L143.1,211.2L142.6,211.4L142.3,211.5L142.1,211.6L142,211.8L141.6,212.7L141.1,213.9L141,213.9L140.8,213.7L140.7,213.4L140.7,213.3L140.7,213.1L140.7,213L140.4,212.9L140.2,212.8L140,212.7L139.5,212.6L139.2,212.5L139.1,212.2L139.1,211.9L139,211.4L138.9,211.1L138.6,210.9L138.4,210.9L137.9,211.2L137.5,211.3L137.2,211.4L136,212.3L135.5,212.5L135,212.6L134.8,212.5L134.5,212.3L134.3,212L134.2,211.7L134.3,211.4L134.4,211.1L134.6,211L134.7,210.7L134.8,210.4L134.8,209.9L134.6,209.5L134.4,209.4L134.1,209.4L132.8,209.7L132.2,209.6L131.7,209.4L131.4,208.8L131.5,208.5L131.9,208L131.9,207.8L131.8,207.5L131.6,207.3L131.4,207.1L131,206.8L130.7,206.8L130.3,207L129.9,207.1L129.8,207.2L129.7,207.2L129.5,207.4L129.4,207.5L129,207.7L128.8,207.9L128.4,208.3L128.3,208.4L128.1,208.4L127.4,208.3L126.8,208.3L126.2,208.5L125.8,208.7L125.5,209.2L125.3,209.8L125.1,210.3L124.7,210.5L124.4,210.4L124,210.1L123.8,210L123.5,210.1L123.3,210.3L123.2,210.4L123.1,210.3L122.9,210.3L122.8,210.4L122.4,210.6L122,210.7L121.6,210.6L121.3,210.4L121.1,210.1L121.1,209.8L121.1,209.6L121.2,209.4L121.1,209.1L121,209L120.7,208.9L120.5,208.8L120.5,208.8L120.2,208L120.1,207.6L119.8,207.4L119.5,207.4L119.1,207.4L118.8,207.4L118.7,207.3L118.4,207L118.2,207L118,207L117.6,207.2L117.3,207.2L117.2,207.3L117.2,207.4L117.1,207.4L117,207.5L116.9,207.5L116.6,207.4L116.5,207.4L116.3,207.5L115.1,208.3L114.9,208.4L114.7,208.3L114.7,208L114.8,207.4L114.8,207.2L114.7,206.8L114.6,206.7L114.4,206.8L114,207.6L113.9,207.8L113.7,207.8L113.5,207.8L113.1,207.5L112.8,207.4L112.5,207.4L112.2,207.5L112.1,207.7L111.8,208L111.7,208.1L111.3,207.9L110.8,207.9L109.8,208.1L109.3,207.9L108.7,207.6L108.2,207.4L107.7,207.4L106.6,207.4L106.3,207.6L105.9,207.9L105.7,208.1L105.5,208.2L105.2,208.2L104.9,208.2L104.3,208.3L104.1,208.2L103.8,207.8L103.7,207.8L103.6,207.8L103.5,208L103.5,208.1L103.4,208.2L102.9,208.4L102.7,208L102.8,206L102.7,205.7L102.7,205.4L102.5,205.2L102.2,205L102,204.8L101.9,204.4L102,203.8L102.1,203.1L102.7,201.3L103,200.8L103,200.6L103,200.5L103.1,200.4L103.3,200.5L103.6,200.9L104.3,202L105.5,201.6L105.5,201.3L105.2,200.8L105.2,200.7L105.2,200.6L105.2,200.4L105.1,200.3L105,199.8L105.1,199.4L105.3,199L105.6,198.6L105.6,198.5L105.7,198.2L105.7,198.1L105.8,198.1L106,198.4L106.1,198.5L106.3,198.5L106.5,198.5L111.6,196.6L112.1,196.7L113.9,197.9L114.2,198L114.8,197.9L115.1,198L115.4,198.1L115.6,198.3L115.8,198.6L116,198.8L116.2,198.9L116.7,199L117.2,199.2L118.2,199.4L118.5,199.5L118.8,199.7L119,200L118.8,200.3L118.6,200.5L118.3,200.6L118.1,200.7L118,201L117.9,201.3L117.8,201.6L117.9,201.8L118.2,201.9L118.3,201.8L118.4,201.4L118.5,201.2L118.7,201.2L119.2,201.2L119.5,201L119.7,200.9L120,200.6L120.2,200.3L120.2,199.8L120.2,199.2L120.3,198.8L120.7,198.5L121.5,198.2L121.7,198.1L122.2,197.6L122.3,197.5L122.3,197.5L122.4,197.5L122.4,197.5L122.5,197.5L122.5,197.6L122.7,197.5L122.8,197.4L123,197.3L123.7,197.5L124.1,197.3L124.5,197L124.7,196.6L124.5,196.2L124.9,195.7L125.7,195.6L127.2,195.8L127.6,195.7L127.8,195.4L127.9,195.1L128.1,194.8L128.3,194.7L128.4,194.8L128.5,195L128.7,195.2L128.9,195.2L129.1,195.2L129.5,195.2L129.7,195.2L130.2,195.6L130.7,195.8L130.9,196L131,196.2L131.2,196.5L131.5,196.7L131.8,196.8L132.4,196.9L132.7,196.9L132.8,196.7L132.8,196.4L132.9,196L133.2,195.8L133.4,196L133.6,196.4L133.7,196.8L133.7,197.5L133.7,197.7L134,197.8L134.2,197.8L134.9,197.4L135.1,197.2L135.2,196.9L135.5,196.4L135.9,196L136.3,196L136.9,196.1L137.4,196.1L137.5,196.1L137.6,196.1L137.7,196.1L137.8,196.2L138.1,196.2L138.3,196.2L138.3,196L138.3,195.8L138.2,195.8L138.1,195.7L137.7,195.5L137.5,195.4L137.4,195.1L137.4,194.9L138.5,194.3L138.9,193.9L139.1,193.5L139.2,193.1L139.3,193L140.1,192.5L140.4,192.4L141,192.4L141.1,192.4L141.3,192.4L141.4,192.5L141.4,192.5L141.4,192.7L141.2,192.8L141,192.8L140.8,192.8L140.7,193L140.9,193.1L141.5,193L141.7,193.1L142.5,193.5L142.8,193.7L143.1,193.6L143.4,193.3L143.5,192.8L143.6,192.4L143.5,192.2L143.4,192.1L142.9,191.7L142.7,191.5L142.7,191.3L142.8,191L142.8,190.7L142.5,190.3L142.6,190L142.9,189.8L143.4,190.2L143.8,190.7L144.2,190.9L144.7,190.9L145.6,191.6L146.1,191.5L146.3,191.4L146.5,191.2L146.5,190.9L146.6,190.7L146.6,190.4L146.9,190.4L147.3,190.6L147.7,190.4L147.9,189.3L148.2,188.8L148.7,188.6L149.6,188.4L150.7,187.7L151.9,187.2L152.5,186.9L152.9,186.3L152.9,186L152.8,186L152.4,185.9L151.7,185.9L151.4,185.8L151.2,185.5L151,185.4L150.1,185.8L149.5,186.2L149.3,186.3L149.4,186L149.3,185.5L148.8,185.3L147.1,185.5L146.6,185.4L146,185.2L145.7,184.7L145.1,183.9L144.8,183.8L144.5,183.8L144.3,183.6L144.3,183.2L144.3,183.1L144.3,183.1L144.3,183L144.2,182.9L143.5,182.9L143.1,182.7L142.9,182.6L142.5,182L142.3,181.9L142.1,182.1L142,182.2L141.9,182.7L141.8,182.7L141.3,182.8L140.6,183L140.1,183.1L140.3,182.7L140.4,182.4L140.4,182.1L140.3,181.2L140.3,180.7L140.2,180.2L140,179.9L139.7,179.7L139.4,179.7L139.1,179.9L138.8,180.2L138.5,180.4L138.2,180.3L138,180L137.7,179.8L136.7,179.9L136.3,179.8L136.3,179L136.3,178.3L136.2,177.8L136,177.2L134.8,175.4L134.7,175.3L134.6,175.3L134.5,175.3L134.5,175.7L134.4,175.8L134.2,175.7L134.2,175.5L134.1,175.4L134,175.5L133.9,175.7L133.9,175.8L133.7,175.8L133.7,175.6L134,174.6L134,174.2L133.9,173.9L133.7,173.7L133.4,173.6L133.2,173.7L133,173.9L132.7,174.6L132.9,174.9L133.3,175.4L133.3,175.7L133.2,176L133,176.6L132.6,177.6L132.3,177.9L131.8,178L131.2,177.8L130.6,177.2L130.5,177.1L130.4,177.3L130.5,180.4L130.4,180.9L130.1,181.2L129.2,180.4L128.9,180.8L128.8,181.2L128.6,181.2L128.4,181L128.3,180.8L128.2,180.1L128,179.9L127.7,179.9L127.4,180L127.4,180.3L127.5,180.6L127.5,180.9L127.4,181.3L127.1,181.1L126.8,180.6L126.6,180.4L126.1,180.4L125.9,180.2L125.6,180L125.3,179.9L124.7,179.7L124.1,179.8L123.9,179.8L123.7,179.6L123.5,179.3L123.2,179.1L123,179L122.8,178.8L122.5,178.9L122.2,179L122,179L121.8,178.8L121.8,178.5L122,177.4L122,177.1L121.9,176.7L121.1,175.4L121,175.2L120.7,175L120.2,175.1L118.7,176L118.2,176.1L118.1,176.1L117.9,176.1L117.7,175.9L117.4,175.4L117.2,175.1L117,174.9L116.5,174.6L116.5,174.6L114.6,174.4L114.2,174.1L113.9,173.6L114.2,173.1L116.3,171.9L117.1,171.3L117.5,171.1L117.9,170.8L118.2,170.3L118.6,169.5L119.2,168.9L120.4,167.7L120.9,167.5L122.1,167.4L122.6,167.2L122.7,166.9L122.8,165.9L123,165.2L123.5,165.1L124.2,165.1L124.7,165L126.5,163.6L127.6,163.3L128.1,163L128.3,162.3L128.3,162.3L127.8,162.2L126,160.9L125.6,160.7L125.2,160.7L124.6,161.2L124.3,161.4L123.9,161.3L123.7,161.2L123.2,160.7L123.1,160.4L123.2,160.1L123.6,159.8L123.7,159.7L124.1,159.2L124.2,159L124.2,158.9L124.1,158.7L124.1,158.5L124.2,158.2L124.3,157.9L124.5,157.6L124.7,157.4L125.3,157.8L125.5,157.8L125.7,157.7L125.8,157.5L125.9,157.3L125.8,157.1L125.3,156.7L125.2,156.5L125,155.9L125.5,155.6L126.7,155.4L126.8,155.2L126.9,154.9L126.9,154.2L126.9,153.9L127,153.7L127.5,153.5L127.7,153.4L127.9,153.1L128.2,152.6L128.4,152.5L128.7,152.6L129,152.8L129.3,152.8L129.5,152.7L129.7,152.5L129.9,152.2L130,152L130.3,151.8L130.6,151.8L131.2,152L131.4,151.9L131.6,151.9L131.7,151.9L132.2,152.4L132.4,152.5L132.6,152.4L134,151.5L134.4,151.3L135.4,151.3L135.8,151.1L136,151.1L136.2,151.2L136.4,151.3L136.6,151.4L137.4,151.6L139,152.5L139.3,152.6L139.6,152.5L140,152.4L140.1,152.3L141.8,152.4L142.7,152.7L144.2,153.8L144.6,153.9L145.6,153.9L147.4,154.3L147.9,154.5L148.1,154.9L148.6,155.7L148.9,156L149.4,156.2L149.8,156.3L150.2,156.4L151.9,156.1L152.5,156.1L153,156.3L153.2,156.5L153.5,156.6L153.7,156.7L154.6,156.8L154.9,156.9L155.1,157.1L155.1,157.6L155.1,158L155.3,158.2L156.4,158.4L157.2,158.8L157.5,158.7L157.5,158.4L156.6,156.5L156.4,156L156.3,155.4L156.4,154.8L156.5,154.1L157.2,152.6L157.5,151.8L157.6,151.5L157.5,151.2L157.4,150.6L157.4,150.3L157.4,150L157.5,149.8L157.8,149.3L158.3,147.8L158.4,147.6L158.6,147.4L159.2,147L161.5,146.1L161.7,146.1L162.2,146.1L162.7,145.8L163.2,144.6L163.5,144.3L163.8,144.4L164.3,144.8L164.5,144.9L166.6,144.7L166.8,144.5L166.8,144.3L166.7,144L166.3,143.5L166.7,143.7L167.4,144.3L167.8,144.4L168.2,144.6L168.5,144.7L169.2,145.3L169.5,145.4L170,145.5L170.5,145.8L171,145.9L171.3,146.1L171.4,146.3L171.8,146.9L172,147.1L173.3,148.1L173.7,148.3L175.2,148.6L176.3,149.1L176.7,149.5L177.1,149.6L177.9,149.9L178.2,150.1L178.5,150.3L179.3,150.8L179.6,150.9L180.5,150.9L183.5,151.3L184,151.2L184.2,151.3L185.1,151.6L185.4,151.6L185.8,151.4L186.1,151.1L186.5,150.8L186.6,150.6L187,149.5L187.2,149.3L187.4,149.3L187.5,149.3L188.2,149.2L188.7,149.3L189.7,149.6L190,149.6L190.8,149.3L191.2,149.3L192.1,149.6L193.3,149.6L194.4,149.9L194.6,149.9L194.8,149.8L195,149.7L195.1,149.8L195.3,150.1L195.4,150.2L195.6,150.1L196,149.7L196.3,149.6L196.6,149.7L197.3,149.9L197.6,150L197.9,149.9L198.4,149.7L199,149.7L199.2,149.7L199.7,149.4L199.8,149.3L199.8,149.3L199.8,149.2L199.9,149.2L200.1,149.2L200.2,149.2L200.3,149.2L200.6,148.8L200.8,148.7L201.1,148.6L201.7,148.6L202.2,148.4L202.4,148.4L202.7,148.5L204.2,148.7L204.6,148.9L204.8,149L205.1,149.5L205.3,149.7L205.5,149.7L205.8,149.7L206,149.8L207.3,150L207.7,149.9L208.2,149.6L208.4,149.5L208.7,149.6L209,149.7L209.5,149.7L209.8,149.8L210,150L210.2,150.1L210.5,150.2L211.1,149.8L211.4,149.8L212.3,149.8L213.1,150L213.2,150.1L213.3,150.2L213.4,150.3L213.5,150.4L213.8,150.3L214.1,150.1L214.2,150.1L214.5,150L214.8,150.1L215.1,150.2L215.8,150.6L216.4,150.7L217.8,150.6L218.4,150.6L219,150.5L219.2,150.6L219.8,150.8L220,150.8L220.3,150.7L220.7,150.4L221,150.3L221.6,150.3L222.5,150.4L223.7,150.8L224.2,151.1L224.7,151.5L224.9,151.6L226.5,151.8L227.6,152.2L228.4,152.2L228.9,152.5L229.4,152.5L230.4,151.9L230.9,151.9L231.3,151.9L231.4,152.1L231.3,152.8L231.3,153.2L231.4,153.6L231.5,153.9L231.7,154.2L232.1,154.7L233.2,155.2L233.6,155.6L234.2,157L234.5,157.5L235.2,157.8L236.5,157.9L237.5,157.7L238,157.7L240.9,158.3L241.5,158.7L241.6,158.9L242.2,159.6L243,160.4L243.4,161L243.8,161.6L244.2,162.1ZM135.2,200.4L134.9,200.5L134.4,200.9L134.2,201L133.9,201L133.6,201.2L133.8,201.5L134.1,201.7L134.3,201.8L134.7,201.9L134.9,201.9L135,201.7L135.3,200.6ZM127.3,199.5L127.2,199.5L127.1,199.5L127.1,199.4L126.4,199.1L126,198.9L125.8,198.6L125.6,198.1L125.4,197.7L125.1,197.5L124.7,197.8L124.5,198.3L124.4,198.6L124.4,198.9L124.5,199.2L124.8,199.9L124.9,200.1L125.1,200.2L125.4,200.2L125.6,200.4L125.7,200.9L125.1,201.7L125.1,202.2L125.3,202.2L125.5,202.1L125.6,202L125.8,201.9L126.1,201.9L126.1,202L126.1,202.2L126.3,202.3L126.5,202.4L127.1,202.2L127.5,202.2L127.7,202.1L127.8,201.9L127.9,201.4L127.3,200.8L127.3,200.3L127.5,200.1L128.1,199.7L128.2,199.4L128.1,199.3L127.9,199.2L127.6,199.4L127.5,199.4L127.4,199.5ZM118.5,202.2L118.3,202.2L118.3,202.5L118.4,202.8L118.6,203L119,203.3L119.1,203.5L119.5,204.1L119.5,204.2L120.2,203.6L120.6,203.4L121,203.4L121.2,203.2L121.2,203L121.1,202.6L120.9,202.6L120.5,202.8L120.1,202.8Z" fill="#cfe3d6" stroke="#2f6b4f" stroke-width="1.6" stroke-linejoin="round"/><rect x="164.0" y="135.6" width="85.8" height="44.1" fill="none" stroke="#b34a22" stroke-width="2" rx="3"/><text x="171.8" y="178.0" font-size="13" fill="#2f6b4f" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" letter-spacing="1.5">KIRGISTAN</text><text x="99.0" y="89.7" font-size="12" fill="#6b6455" text-anchor="middle" font-family="Inter,system-ui,sans-serif"  letter-spacing="1.5">KAZACHSTAN</text><text x="66.5" y="179.7" font-size="11" fill="#6b6455" text-anchor="middle" font-family="Inter,system-ui,sans-serif"  letter-spacing="1.5">UZBEKISTAN</text><text x="294.0" y="208.7" font-size="12" fill="#6b6455" text-anchor="middle" font-family="Inter,system-ui,sans-serif"  letter-spacing="1.5">CHINY</text><text x="127.6" y="223.8" font-size="10.5" fill="#6b6455" text-anchor="middle" font-family="Inter,system-ui,sans-serif"  letter-spacing="1.5">TADŻYKISTAN</text></svg></div><div class="rounded-2xl overflow-hidden"><svg viewBox="0 0 380 300" role="img" aria-label="Mapa okolic jeziora Issyk-Kul: Biszkek, Karakol i dolina Dżyrgałan" class="w-full h-auto block" xmlns="http://www.w3.org/2000/svg"><rect width="380" height="300" fill="#e6eef2"/><path d="M357.2,0L357.3,1.5L359.5,12.9L359.5,15.8L358.1,21.4L357.7,24.3L357.9,25.7L358.7,26.8L360.5,28.6L361.2,29.9L361.4,31.2L361.6,32.6L361.6,34.1L362.2,35.7L363.2,37.5L365.2,40.5L371.8,57.8L378.1,74.9L378.1,77.4L377.1,79.7L374.3,85L375.1,86.1L377.3,86.8L379.5,87.8L380,88.6L380,101.8L380,101.8L379.3,102L378.1,101.7L375.3,99.6L373,99.6L370.6,100.6L366.4,103.9L361.4,105.9L359.3,107.5L358.5,109.6L359.5,111.5L361.4,113.1L365.2,114.8L367.6,115.2L368.8,115.9L369.6,117.3L369.2,118.8L368,119.5L365.2,119.9L361,121.5L360.1,122.3L357.3,123.4L356.3,123.5L354.5,123L353.5,123L352.5,123.5L351.5,125.4L350.3,129.8L349.3,132.1L347.3,135.2L346.8,136.3L346.6,137.9L347,139.2L347.3,140.3L347.9,143.2L348.5,144.4L349.9,146.5L350.5,147.9L350.5,148.8L350.3,149.7L349.7,151.2L349.7,152.1L350.9,158L351.3,159.3L351.9,160.3L352.7,161.4L353.7,166.7L353.3,168.3L352.7,169.2L350.5,170.4L348.1,169L346.4,166.7L345,164.1L343.2,161.7L339.6,158.4L337.4,155.2L336.6,154.4L334.4,152.8L322.1,150.2L319.7,150.1L315.4,151L310,150.6L307.2,149.4L305.7,147.4L303.3,141.4L301.5,139.6L297.1,137.4L295.1,135.5L294.3,134.1L293.7,132.7L293.5,131.2L293.3,129.4L293.7,126.5L293.3,125.8L292,125.4L289.8,125.8L285.4,128.1L283.4,127.9L281.2,127L277.7,126.9L273.1,125L266.5,124.4L265.5,123.9L263.6,122.2L261.4,120.9L256,119L252.2,118.7L249.9,118.8L248.7,119.3L246.7,120.6L245.7,120.9L244.7,120.8L242.3,120.1L241.3,119.8L238.7,120.2L236.2,120.1L230.2,120.6L227.8,120.2L224.6,118.3L223.5,117.8L222.3,117.6L220.9,117.9L220.5,118L219.5,118.7L218.1,119.3L217.5,118.9L217.1,118.4L216.9,117.9L216.5,117.5L212.7,116.6L209.2,116.5L208,116.6L205.2,118.2L204.2,118L203.2,117.5L202.2,116.6L201,116.1L198.8,116.1L197.4,115.6L196.5,115.5L195.7,115.7L193.3,116.9L191.5,117.4L186.1,116.5L185.1,116.4L184.1,116.4L183.3,116.2L182.6,115.5L181,113.3L180.4,112.7L178.4,112L172.2,111L171,110.5L170,110.6L167.9,111.5L165.3,111.5L164.3,111.8L163.3,112.6L162.1,114L161.7,114.2L161.3,114.2L160.3,114L159.9,114.1L159.7,114.3L159.7,114.7L159.5,115L157.3,116.1L156.3,116.4L153.8,116.4L151.8,117.3L150.6,117.5L149.2,117.3L146.2,116.1L144.8,115.9L143.8,116.4L142,117.9L141.1,118.3L140.7,118L140.1,116.8L139.5,116.4L138.7,116.5L137.7,117L137.1,117L132.3,115.6L127.4,115.6L123.4,114.6L121.8,114.6L118.2,115.9L117,115.7L112.7,114.5L110.5,114.2L107.7,114.5L107.1,114.5L106.3,114.7L105.7,115.2L103.9,120.1L103.3,121.1L101.9,122.3L100.4,123.5L98.8,124.2L97.4,124.2L93.8,122.9L92.8,122.7L90.6,122.9L78.1,121.2L74.3,121.3L73,120.9L69.6,118.9L68.4,117.9L66.8,117L63.4,116L61.8,115.2L60.2,113.8L55.7,111.4L49.3,110.4L47.3,109.6L41.8,105.3L41,104.3L39.6,102L38.8,101L37.8,100.3L35.4,99.7L33.4,98.4L31.3,98.2L30.1,97.6L27.3,95.2L25.7,94.4L23.9,93.9L22.3,93.3L19.5,90.7L18,89.8L19.3,91.9L19.9,93.3L19.7,94.3L18.9,94.8L10.2,95.9L9.2,95.6L7.2,93.7L6,93.3L4.5,94.6L2.7,99.8L0.5,100.8L0,100.8L0,0Z" fill="#f1ece0" stroke="#b9b2a0" stroke-width="0.8"/><path d="M51.6,300L51.9,298.8L52.5,297.2L52.9,295.9L53.1,295.6L53.3,294.9L53.9,293.9L54.1,293.7L55.3,293.6L56.5,294.2L61.2,297.5L63.2,298.3L65.2,298.8L66.8,298.6L69.4,297.3L70.8,297.1L71.8,297.5L72.8,298.2L73.7,298.7L74.9,298.5L75.3,297.8L75.5,297.2L75.7,296.6L76.5,296.4L77.1,296.2L77.7,295.9L89.6,286.2L92,284.8L94,284.8L95.6,286.3L96.6,289.5L96.8,293.6L97.2,294.9L97.8,295.9L99.4,297.3L100,298.1L100.2,299.4L99.8,300L51.6,300ZM130.6,300L131.7,298.7L133.3,299.3L133.7,300L130.6,300ZM143.7,300L144.6,299.1L145.8,297.1L147.6,292L149,289.8L152,287.4L152.6,286.4L152.8,285.2L153.2,277.8L154,275.3L155.6,273.1L157.3,271.5L159.5,270.2L160.3,269.2L160.9,267.8L160.7,266.3L160.3,264.9L160.1,263.4L160.5,262.1L161.5,261.2L163.5,259.7L164.3,258.5L165.9,257.2L167.9,256.2L173.8,254.8L175.4,255.2L178.4,256.7L180,257.3L186.9,257.7L190.1,256.7L191.9,256.5L194.9,257.3L198,258.5L199.6,259.4L201.2,259.5L205.4,258.3L208.4,258.4L209.4,258.3L210.2,258L217.5,254.1L219.3,253.5L221.3,253.5L228.4,254.4L230.6,255.4L231.8,255.6L232.8,255.2L238.3,250.4L239.1,249.5L239.9,248.3L241.3,245.4L242.3,243.4L243.7,241.3L244.7,240.5L246.9,239.1L247.9,238.2L248.5,237L248.3,235.8L247.3,232.9L247.5,231.5L248.5,230.4L249.5,229.8L251.6,228.7L256.8,224.7L260.8,224L262.8,223L263.4,222.4L263.8,220.5L264.2,219.6L265,219L265.7,218.6L273.1,215.6L278.1,212.1L279,211.6L282.4,210.9L288.6,206.4L290.8,205.7L293.3,205L294.5,204.5L295.7,203.7L298.3,201.2L299.3,200.5L300.5,200.2L304.1,201.3L305.3,201.3L306.4,200.8L310.8,197.8L314.4,196.4L317.4,194.3L319.9,193.7L322.5,193.7L324.9,193.4L326.9,191.5L327.5,190.2L328.1,187.4L328.7,186.2L329.3,185L330.3,184.3L332.3,183.5L335,182.8L348.9,182.9L351.7,181.9L353.1,179.6L353.1,178.1L352.5,177.1L351.9,176.3L351.3,175.1L351.1,173.9L350.9,171.5L350.5,170.4L352.7,169.2L353.3,168.3L353.7,166.7L352.7,161.4L351.9,160.3L351.3,159.3L350.9,158L349.7,152.1L349.7,151.2L350.3,149.7L350.5,148.8L350.5,147.9L349.9,146.5L348.5,144.4L347.9,143.2L347.3,140.3L347,139.2L346.6,137.9L346.8,136.3L347.3,135.2L349.3,132.1L350.3,129.8L351.5,125.4L352.5,123.5L353.5,123L354.5,123L356.3,123.5L357.3,123.4L360.1,122.3L361,121.5L365.2,119.9L368,119.5L369.2,118.8L369.6,117.3L368.8,115.9L367.6,115.2L365.2,114.8L361.4,113.1L359.5,111.5L358.5,109.6L359.3,107.5L361.4,105.9L366.4,103.9L370.6,100.6L373,99.6L375.3,99.6L378.1,101.7L379.3,102L380,101.8L380,300ZM380,88.6L379.5,87.8L377.3,86.8L375.1,86.1L374.3,85L377.1,79.7L378.1,77.4L378.1,74.9L371.8,57.8L365.2,40.5L363.2,37.5L362.2,35.7L361.6,34.1L361.6,32.6L361.4,31.2L361.2,29.9L360.5,28.6L358.7,26.8L357.9,25.7L357.7,24.3L358.1,21.4L359.5,15.8L359.5,12.9L357.3,1.5L357.2,0L380,0Z" fill="#f1ece0" stroke="#b9b2a0" stroke-width="0.8"/><path d="null" fill="#f1ece0" stroke="#b9b2a0" stroke-width="0.8"/><path d="null" fill="#f1ece0" stroke="#b9b2a0" stroke-width="0.8"/><path d="M133.7,300L133.3,299.3L131.7,298.7L130.6,300L99.8,300L99.8,300L100.2,299.4L100,298.1L99.4,297.3L97.8,295.9L97.2,294.9L96.8,293.6L96.6,289.5L95.6,286.3L94,284.8L92,284.8L89.6,286.2L77.7,295.9L77.1,296.2L76.5,296.4L75.7,296.6L75.5,297.2L75.3,297.8L74.9,298.5L73.7,298.7L72.8,298.2L71.8,297.5L70.8,297.1L69.4,297.3L66.8,298.6L65.2,298.8L63.2,298.3L61.2,297.5L56.5,294.2L55.3,293.6L54.1,293.7L53.9,293.9L53.3,294.9L53.1,295.6L52.9,295.9L52.5,297.2L51.9,298.8L51.6,300L0,300L0,100.8L0.5,100.8L2.7,99.8L4.5,94.6L6,93.3L7.2,93.7L9.2,95.6L10.2,95.9L18.9,94.8L19.7,94.3L19.9,93.3L19.3,91.9L18,89.8L19.5,90.7L22.3,93.3L23.9,93.9L25.7,94.4L27.3,95.2L30.1,97.6L31.3,98.2L33.4,98.4L35.4,99.7L37.8,100.3L38.8,101L39.6,102L41,104.3L41.8,105.3L47.3,109.6L49.3,110.4L55.7,111.4L60.2,113.8L61.8,115.2L63.4,116L66.8,117L68.4,117.9L69.6,118.9L73,120.9L74.3,121.3L78.1,121.2L90.6,122.9L92.8,122.7L93.8,122.9L97.4,124.2L98.8,124.2L100.4,123.5L101.9,122.3L103.3,121.1L103.9,120.1L105.7,115.2L106.3,114.7L107.1,114.5L107.7,114.5L110.5,114.2L112.7,114.5L117,115.7L118.2,115.9L121.8,114.6L123.4,114.6L127.4,115.6L132.3,115.6L137.1,117L137.7,117L138.7,116.5L139.5,116.4L140.1,116.8L140.7,118L141.1,118.3L142,117.9L143.8,116.4L144.8,115.9L146.2,116.1L149.2,117.3L150.6,117.5L151.8,117.3L153.8,116.4L156.3,116.4L157.3,116.1L159.5,115L159.7,114.7L159.7,114.3L159.9,114.1L160.3,114L161.3,114.2L161.7,114.2L162.1,114L163.3,112.6L164.3,111.8L165.3,111.5L167.9,111.5L170,110.6L171,110.5L172.2,111L178.4,112L180.4,112.7L181,113.3L182.6,115.5L183.3,116.2L184.1,116.4L185.1,116.4L186.1,116.5L191.5,117.4L193.3,116.9L195.7,115.7L196.5,115.5L197.4,115.6L198.8,116.1L201,116.1L202.2,116.6L203.2,117.5L204.2,118L205.2,118.2L208,116.6L209.2,116.5L212.7,116.6L216.5,117.5L216.9,117.9L217.1,118.4L217.5,118.9L218.1,119.3L219.5,118.7L220.5,118L220.9,117.9L222.3,117.6L223.5,117.8L224.6,118.3L227.8,120.2L230.2,120.6L236.2,120.1L238.7,120.2L241.3,119.8L242.3,120.1L244.7,120.8L245.7,120.9L246.7,120.6L248.7,119.3L249.9,118.8L252.2,118.7L256,119L261.4,120.9L263.6,122.2L265.5,123.9L266.5,124.4L273.1,125L277.7,126.9L281.2,127L283.4,127.9L285.4,128.1L289.8,125.8L292,125.4L293.3,125.8L293.7,126.5L293.3,129.4L293.5,131.2L293.7,132.7L294.3,134.1L295.1,135.5L297.1,137.4L301.5,139.6L303.3,141.4L305.7,147.4L307.2,149.4L310,150.6L315.4,151L319.7,150.1L322.1,150.2L334.4,152.8L336.6,154.4L337.4,155.2L339.6,158.4L343.2,161.7L345,164.1L346.4,166.7L348.1,169L350.5,170.4L350.5,170.4L350.9,171.5L351.1,173.9L351.3,175.1L351.9,176.3L352.5,177.1L353.1,178.1L353.1,179.6L351.7,181.9L348.9,182.9L335,182.8L332.3,183.5L330.3,184.3L329.3,185L328.7,186.2L328.1,187.4L327.5,190.2L326.9,191.5L324.9,193.4L322.5,193.7L319.9,193.7L317.4,194.3L314.4,196.4L310.8,197.8L306.4,200.8L305.3,201.3L304.1,201.3L300.5,200.2L299.3,200.5L298.3,201.2L295.7,203.7L294.5,204.5L293.3,205L290.8,205.7L288.6,206.4L282.4,210.9L279,211.6L278.1,212.1L273.1,215.6L265.7,218.6L265,219L264.2,219.6L263.8,220.5L263.4,222.4L262.8,223L260.8,224L256.8,224.7L251.6,228.7L249.5,229.8L248.5,230.4L247.5,231.5L247.3,232.9L248.3,235.8L248.5,237L247.9,238.2L246.9,239.1L244.7,240.5L243.7,241.3L242.3,243.4L241.3,245.4L239.9,248.3L239.1,249.5L238.3,250.4L232.8,255.2L231.8,255.6L230.6,255.4L228.4,254.4L221.3,253.5L219.3,253.5L217.5,254.1L210.2,258L209.4,258.3L208.4,258.4L205.4,258.3L201.2,259.5L199.6,259.4L198,258.5L194.9,257.3L191.9,256.5L190.1,256.7L186.9,257.7L180,257.3L178.4,256.7L175.4,255.2L173.8,254.8L167.9,256.2L165.9,257.2L164.3,258.5L163.5,259.7L161.5,261.2L160.5,262.1L160.1,263.4L160.3,264.9L160.7,266.3L160.9,267.8L160.3,269.2L159.5,270.2L157.3,271.5L155.6,273.1L154,275.3L153.2,277.8L152.8,285.2L152.6,286.4L152,287.4L149,289.8L147.6,292L145.8,297.1L144.6,299.1L143.7,300L133.7,300Z" fill="#cfe3d6" stroke="#2f6b4f" stroke-width="1.6" stroke-linejoin="round"/><text x="129.3" y="210.4" font-size="12" fill="#2f6b4f" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" letter-spacing="1.5">KIRGISTAN</text><text x="145.9" y="75.6" font-size="11" fill="#6b6455" text-anchor="middle" font-family="Inter,system-ui,sans-serif"  letter-spacing="1.5">KAZACHSTAN</text><text x="344.4" y="221.4" font-size="11" fill="#6b6455" text-anchor="end" font-family="Inter,system-ui,sans-serif"  letter-spacing="1.5">CHINY</text><circle cx="39.4" cy="119.1" r="4.5" fill="#33455e" stroke="#fff" stroke-width="2"/><text x="47.4" y="111.1" font-size="12.5" font-weight="600" fill="#1c2430" text-anchor="start" font-family="Inter,system-ui,sans-serif" paint-order="stroke" stroke="#fff" stroke-width="3" stroke-linejoin="round">Biszkek</text><circle cx="250.3" cy="147.9" r="4.5" fill="#33455e" stroke="#fff" stroke-width="2"/><text x="242.3" y="166.9" font-size="12.5" font-weight="600" fill="#1c2430" text-anchor="end" font-family="Inter,system-ui,sans-serif" paint-order="stroke" stroke="#fff" stroke-width="3" stroke-linejoin="round">Karakol</text><circle cx="284.4" cy="139.1" r="7" fill="#b34a22" stroke="#fff" stroke-width="2"/><text x="274.4" y="129.1" font-size="14" font-weight="800" fill="#1c2430" text-anchor="end" font-family="Inter,system-ui,sans-serif" paint-order="stroke" stroke="#fff" stroke-width="3" stroke-linejoin="round">Dżyrgałan</text></svg></div></div><figcaption class="mt-3 text-[12.5px] leading-snug text-ink-700/70">Po lewej Kirgistan w Azji Środkowej, po prawej okolice jeziora Issyk-Kul z doliną Dżyrgałan. Mapa: opracowanie własne na danych Natural Earth. Położenie orientacyjne.</figcaption></figure>
+        <h2 class="font-display font-extrabold tracking-tight text-[1.35rem] leading-snug text-ink-950 !mt-9 !mb-0">Co już działa w pierwszym etapie</h2>
+        <p>Na start do dyspozycji jest około 47 km tras, sześć kolei linowych i 36 chalet. To około 39 proc. tras, które mają docelowo działać w samej dolinie Dżyrgałan. Gotowe są też wypożyczalnia sprzętu i zaplecze administracyjne. Budowa ruszyła w 2025 roku, a wartość całej inwestycji wstępnie szacuje się na 1,2 mld euro. To projekt państwowy: pomysł wyszedł od prezydenta, drogi, prąd i zabezpieczenia przeciwlawinowe finansuje państwo, a hotele i restauracje mają stawiać prywatni inwestorzy. Prezydent powiedział na otwarciu, że przez dziesięciolecia kraj nie wykorzystywał w pełni potencjału swoich zasobów naturalnych. Zapowiedzi mówią o około dwóch milionach gości rocznie, choć szacunki bywają różne.</p>
+        <p>Do okolicy dociera się z Biszkeku samolotem lub drogą, a do Dżyrgałanu dalej samochodem. Wygodną bazą jest Karakol, miasto, z którego zwykle wyjeżdża się w rejon Issyk-Kul. Stamtąd do doliny jest około 35 km na wschód, czyli 45–60 minut taksówką albo współdzielonym samochodem. Zimą drogę powinni pokonywać tylko doświadczeni kierowcy, a bezpośrednio pod kurort dojedzie wyłącznie samochód terenowy z wysokim zawieszeniem i napędem na cztery koła. Kto jedzie bez własnego samochodu, powinien przed wyjazdem sprawdzić, czym naprawdę dojedzie, bo informacje o regularnych busach z Karakolu nie są spójne.</p>
+        <p>Dżyrgałan nie powstał na pustym miejscu. To dawna radziecka osada górnicza, w której wydobywano węgiel, położona na wysokości około 2300–2400 m n.p.m. Po rozpadzie ZSRR zabrakło tam pracy, a dziś mieszka tu około tysiąca osób. W ostatnich latach gospodarze zaczęli budować pensjonaty z myślą o trekkerach i narciarzach skiturowych, którzy przyjeżdżają od grudnia do marca. Skituring poleca się tu z przewodnikiem i ze świadomością zagrożenia lawinowego. Po drodze z Karakolu leży kompleks termalny Ak-Suu z basenami z podgrzewaną wodą mineralną, a w tej części regionu jest też wąwóz Dżety-Ögüz z czerwonymi skałami.</p>
+        <p>Kurort ma działać także poza sezonem narciarskim. W planach są wędrówki, jazda konna i rower górski, a szlaki wokół doliny już istnieją: czterodniowa pętla Keskenkiya (64 km) i trzydniowy trek do jezior Boz-Uchuk. Latem to więc żadna nowość, tylko kolejna oferta w miejscu, które trekkerzy znali, zanim stanęły tam wyciągi.</p>
+        <figure class="!my-8"><div class="relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink-900/5"><img src="https://images.pexels.com/photos/12077027/pexels-photo-12077027.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Dolina Dżety-Ögüz w regionie Issyk-Kul, zdjęcie poglądowe, nie pokazuje kurortu" loading="lazy" onerror="this.closest('figure').remove()" class="absolute inset-0 w-full h-full object-cover"></div><figcaption class="mt-2 text-[13px] leading-snug text-ink-700/70">Dolina Dżety-Ögüz w regionie Issyk-Kul, zdjęcie poglądowe, nie pokazuje kurortu · Zdjęcie: Evgeny Kochurov / <a href="https://www.pexels.com" target="_blank" rel="noopener" class="underline">Pexels</a></figcaption></figure>
+        <h2 class="font-display font-extrabold tracking-tight text-[1.35rem] leading-snug text-ink-950 !mt-9 !mb-0">Co dalej i co sprawdzić przed rezerwacją</h2>
+        <p>Dżyrgałan to dopiero początek. Docelowo w samej dolinie ma być 120 km tras i 12 kolei linowych, a cały kompleks obejmie jeszcze doliny Ak-Bułak i Boz-Uczuk, pomyślane jako miejsca na rodzinny wypoczynek i wellness. Ak-Bułak zaplanowano na 2027 rok. W przyszłym roku zarząd kurortu zapowiada też etniczną wioskę, apartamenty o standardzie dwóch gwiazdek i kilka hoteli pięciogwiazdkowych. Terminy i rozmiary kolejnych etapów w różnych zapowiedziach się różnią, więc przed zakupem biletu lotniczego warto sprawdzić, jakie trasy i wyciągi działają w danym tygodniu, i zarezerwować nocleg z wyprzedzeniem, zwłaszcza na zimowe weekendy. Dla polskiego podróżnika to na razie kierunek dla ciekawskich: infrastruktura dopiero się rozkręca, a większość hoteli dopiero powstanie.</p>
+        <div class="not-prose !my-8 rounded-3xl border border-ink-900/[0.08] bg-ink-50 p-5 sm:p-7"><div class="text-[11.5px] font-bold uppercase tracking-wide mb-2" style="color:#3454c7">Czytaj dalej</div><a href="jezioro-kaindy-kazachstan-zatopiony-las-trzesienie-ziemi.html" class="block font-display font-bold text-ink-950 underline underline-offset-4 mb-4">Jezioro Kaindy w Kazachstanie: zatopiony las, którego historię przepisały słoje drzew</a><div class="flex flex-wrap gap-3"><a href="../miejsca.html" class="pressable inline-flex items-center gap-2 bg-ink-900 text-white font-semibold text-[13px] px-4 py-2.5 rounded-full">Więcej miejsc</a><a href="../ciekawostki.html" class="pressable inline-flex items-center gap-2 bg-white border border-ink-900/12 text-ink-900 font-semibold text-[13px] px-4 py-2.5 rounded-full">Ciekawostki</a></div></div>
+        <p><span class="ow-note block text-[12.5px] text-ink-400 leading-relaxed">Źródła (dostęp 18 grudnia 2026): <a href="https://www.euronews.com/2026/12/13/kyrgyzstan-expands-mountain-tourism-with-a-new-year-round-ski-resort" class="underline" target="_blank" rel="noopener">Euronews Travel, 13.12.2026</a>, <a href="https://timesca.com/kyrgyzstan-opens-first-phase-of-1-3-billion-mountain-resort/" class="underline" target="_blank" rel="noopener">Times of Central Asia, 1–2.12.2026</a>, <a href="https://www.rustourismnews.com/2026/12/02/kyrgyzstan-opens-first-phase-of-e1-2-billion-mountain-resort-ahead-of-ski-season/" class="underline" target="_blank" rel="noopener">Rus Tourism News, 2.12.2026</a>, <a href="https://24.kg/english/329297_Construction_of_largest_ski_resort_in_Central_Asia_-_Ala-Too_Resort_-_begins/" class="underline" target="_blank" rel="noopener">24.kg, 16.05.2025</a>, <a href="https://visitkyrgyzstan.org/destinations/jyrgalan" class="underline" target="_blank" rel="noopener">Visit Kyrgyzstan, Dżyrgałan (aktualizacja VII 2026)</a>, <a href="https://www.wildfrontierstravel.com/en_US/blog/jyrgalan-hope-in-a-forgotten-corner-of-kyrgyzstan" class="underline" target="_blank" rel="noopener">Wild Frontiers, 5.12.2024</a>, <a href="https://en.wikivoyage.org/wiki/Jyrgalan" class="underline" target="_blank" rel="noopener">Wikivoyage, Jyrgalan</a>. Zapowiedzi dotyczące rozmiaru i terminów kolejnych etapów różnią się między źródłami (np. koszt inwestycji, liczba tras), podano wartości zgodne w co najmniej dwóch. Mapa: współrzędne Dżyrgałanu z Wikivoyage, położenie orientacyjne. Zdjęcia: <a href="https://www.pexels.com/photo/15207653/" class="underline" target="_blank" rel="noopener">Collab Media</a> (główne, poglądowe), <a href="https://www.pexels.com/photo/12077027/" class="underline" target="_blank" rel="noopener">Evgeny Kochurov</a> / <a href="https://www.pexels.com" class="underline" target="_blank" rel="noopener">Pexels</a>.</span></p>
+      </div>
+
+      <div class="mt-14 pt-8 border-t border-ink-900/[0.08] flex flex-wrap items-center justify-between gap-4">
+        <a href="../newsy.html" class="pressable inline-flex items-center gap-2 bg-ink-900 hover:bg-ink-950 text-white font-semibold text-[13.5px] px-5 py-3 rounded-full transition-colors duration-160">
+          Zobacz więcej newsów
+        </a>
+        <a href="../index.html#pobierz" class="pressable inline-flex items-center gap-2 bg-white hover:bg-ink-50 border border-ink-900/12 text-ink-900 font-semibold text-[13.5px] px-5 py-3 rounded-full transition-colors duration-160">
+          Pobierz aplikację
+        </a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="border-t border-ink-900/[0.07] py-12">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-wrap items-center justify-between gap-6 mb-8">
+      <a href="../index.html" class="flex items-center gap-2.5">
+        <img src="..//logo.svg" alt="OgarnijWakacje.pl" class="h-11 w-auto" />
+      </a>
+      <div class="flex flex-wrap gap-x-7 gap-y-2 text-[12.5px] font-medium text-ink-500">
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/newsy.html'>Newsy</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/miejsca.html'>Miejsca</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/ciekawostki.html'>Ciekawostki</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/poradniki.html'>Poradniki</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/o-nas.html'>O nas</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/kontakt.html'>Kontakt</a>
+        <a class='hover:text-ink-900 transition-colors duration-160' href='/poznaj-aplikacje.html'>Poznaj aplikację</a>
+        <a href="../index.html#pobierz" class="hover:text-ink-900 transition-colors duration-160">Beta</a>
+      </div>
+    </div>
+    <div class="pt-6 border-t border-ink-900/[0.07] flex flex-wrap justify-between gap-3 text-[12px] text-ink-400">
+      <span>© 2026 OgarnijWakacje.pl. Wszelkie prawa zastrzeżone.</span>
+      <span class="flex gap-4"><a class='hover:text-ink-700 transition-colors duration-160' href='/o-nas.html'>Redakcja</a><a class='hover:text-ink-700 transition-colors duration-160' href='/kontakt.html'>Reklama</a><a class='hover:text-ink-700 transition-colors duration-160' href='/regulamin.html'>Regulamin</a><a class='hover:text-ink-700 transition-colors duration-160' href='/polityka-prywatnosci.html'>RODO</a><a href="#" id="cookieSettingsLink" class="hover:text-ink-700 transition-colors duration-160">Ustawienia cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });
+  window.addEventListener('load', () => { if (window.lucide) lucide.createIcons(); });
+  (function () {
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    if (!btn || !menu) return;
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.innerHTML = open ? '<i data-lucide="x" class="w-4.5 h-4.5"></i>' : '<i data-lucide="menu" class="w-4.5 h-4.5"></i>';
+      if (window.lucide) lucide.createIcons();
+    });
+  })();
+  document.querySelectorAll('.pressable').forEach(function (el) {
+    el.classList.add('transition-transform');
+  });
+</script>
+</body>
+</html>
