@@ -724,5 +724,34 @@
       "powod": "news o otwarciu kurortu, bez aktywności GetYourGuide"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-18",
+    "slug": "jaskinia-postojna-slowenia-zywe-jaselka-zamek-predjama",
+    "temat": "Jaskinia Postojna i zamek Predjama (Słowenia): pociąg pod ziemią, żywe jasełka 25-30.12.2026, 24 120 m korytarzy, zamek w 123-metrowej ścianie, dojazd",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "wariant": "Miejsce w liczbach + oś czasu + mapka-schemat",
+    "forma": "scena",
+    "otwarcie": "Pociąg wjeżdża w skałę i przez 3,5 kilometra nie widać nieba.",
+    "ciekawostka": "Zamek Predjama stoi w połowie 123-metrowej ściany klifu i ma ponad 35 m wysokości (Guinness World Records); legenda o śmierci Erazma w toalecie jest niepotwierdzona, kronikarz Unrest pisał o pocisku z broni ręcznej (potwierdzone w 3 źródłach)",
+    "zrodla": [
+      "https://www.postojnska-jama.eu/en/postojna-cave/the-living-nativity-in-postojna-cave",
+      "https://www.postojnska-jama.eu/en/information/how-to-reach-us/",
+      "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/6499-postojna-cave-marks-almost-200-years-but-offers-new-stories",
+      "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/5812-postojna-cave-longer-by-3-5-km",
+      "https://www.slovenia.info/en/business/trade-news/8746-in-the-land-of-baby-dragons",
+      "https://www.slovenia.info/en/stories/200-years-of-cave-tourism-for-postojna-cave",
+      "https://www.guinnessworldrecords.com/world-records/113417-largest-cave-castle",
+      "https://en.wikipedia.org/wiki/Predjama_Castle",
+      "https://rtvslo.si/news-in-english/predjama-castle-the-largest-cave-castle-in-the-world/449172",
+      "https://www.showcaves.com/english/si/showcaves/PredjamskiGrad.html"
+    ],
+    "zdjecie": "Pexels 35391002 Carlo Giovanni Ghiardelli (główne); 39890144 Fábio Rocha; 6594360 detait",
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "nie sprawdzano aktywności GetYourGuide: w tym uruchomieniu nie było dostępu do serwisu; brak karty"
+    },
+    "tryb": "AUTO"
   }
 ]
