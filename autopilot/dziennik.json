@@ -701,5 +701,28 @@
     },
     "afiliacja": null,
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-18",
+    "slug": "kirgistan-ala-too-resort-otwarcie-47-km-tras-dzyrgalan-sezon-od-5-grudnia",
+    "temat": "Kirgistan: otwarcie pierwszej części kurortu Ala-Too Resort w dolinie Dżyrgałan (1.12.2026), 47 km tras, 6 kolei linowych, 36 chalet, sezon od 5.12, plan 120 km i 12 kolei, dojazd z Karakolu",
+    "tag": "Kierunki",
+    "kategoria": "newsy",
+    "wariant": "10 Region i okolica",
+    "forma": "",
+    "otwarcie": "Kirgistan ma nowy kurort narciarski, który ma działać przez cały rok.",
+    "ciekawostka": "",
+    "zdjecie": "Pexels 15207653 Collab Media (główne); 12077027 Evgeny Kochurov",
+    "zrodla": [
+      "https://www.euronews.com/2026/12/13/kyrgyzstan-expands-mountain-tourism-with-a-new-year-round-ski-resort",
+      "https://timesca.com/kyrgyzstan-opens-first-phase-of-1-3-billion-mountain-resort/",
+      "https://www.rustourismnews.com/2026/12/02/kyrgyzstan-opens-first-phase-of-e1-2-billion-mountain-resort-ahead-of-ski-season/",
+      "https://visitkyrgyzstan.org/destinations/jyrgalan"
+    ],
+    "afiliacja": {
+      "decyzja": "NIE",
+      "powod": "news o otwarciu kurortu, bez aktywności GetYourGuide"
+    },
+    "tryb": "AUTO"
   }
 ]
