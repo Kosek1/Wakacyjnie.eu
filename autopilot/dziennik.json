@@ -753,5 +753,29 @@
       "powod": "nie sprawdzano aktywności GetYourGuide: w tym uruchomieniu nie było dostępu do serwisu; brak karty"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-19",
+    "slug": "tarragona-muzeum-archeologiczne-otwarte-po-8-latach-wstep-bezplatny-do-6-stycznia",
+    "temat": "Tarragona: Narodowe Muzeum Archeologiczne (MNAT) otwarte 4.12.2026 po 8 latach remontu, 1050 eksponatów, wstęp bezpłatny do 6.01.2027 z rezerwacją",
+    "tag": "Odkrycia",
+    "kategoria": "newsy",
+    "wariant": "3 Pytania i odpowiedzi",
+    "forma": "",
+    "otwarcie": "Narodowe Muzeum Archeologiczne w Tarragonie (MNAT) znów przyjmuje zwiedzających.",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://www.diaridetarragona.com/tarragona/273343/mnat-vuelve-casa-4-diciembre-reabre-edificio-placa-rei.html",
+      "https://www.diaridetarragona.com/tarragona/277438/historico-museu-arqueologic-tarragona-vuelve-casa.html",
+      "https://en.ara.cat/culture/tarragona-rediscovers-its-origins_1_5932657.html",
+      "https://www.diarimes.com/ca/tarragona/261204/museu-arqueologic-tarraco-reobre-vuit-anys-despres-amb-nova-mirada-deu-segles-d-historia_245778.html",
+      "https://www.travelerstoday.com/articles/61584/20261203/tarragonas-roman-museum-reopens-placa-del-rei-after-eight-years-free-entry-until-epiphany.htm"
+    ],
+    "zdjecie": "Pexels 6113162 Santiago Boada (główne); 35709176 Magda Ehlers",
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "nie sprawdzano GetYourGuide w tym uruchomieniu; brak karty"
+    },
+    "tryb": "AUTO"
   }
 ]
