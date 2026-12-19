@@ -777,5 +777,33 @@
       "powod": "nie sprawdzano GetYourGuide w tym uruchomieniu; brak karty"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-19",
+    "slug": "noc-rzodkiewek-oaxaca-23-grudnia-10-ton-rzodkiewek-konkurs-od-1897",
+    "temat": "Noche de Rábanos w Oaxace: konkurs rzeźb z rzodkiewek od 1897 roku, ok. 10 ton rzodkiewek, 23 grudnia",
+    "tag": "Trendy",
+    "kategoria": "ciekawostki",
+    "wariant": "",
+    "forma": "liczba-szok",
+    "otwarcie": "Dziesięć ton rzodkiewek rośnie co roku na jednym polu po to, żeby w ciągu jednego wieczoru zamienić się w szopki, katedry i sceny z życia miasta.",
+    "ciekawostka": "Konkurs rzeźb z rzodkiewek w Oaxace ogłoszono w 1897 roku (Smithsonian, México Desconocido, Mexico News Daily); rzodkiewki rosną na wyznaczonym polu, ok. 10 ton w sezonie (Smithsonian).",
+    "zrodla": [
+      "https://www.smithsonianmag.com/travel/why-radish-carving-has-become-popular-holiday-event-oaxaca-180971096/",
+      "https://www.mexicodesconocido.com.mx/noche-de-rabanos-oaxaca-tradicion-diciembre.html",
+      "https://mexiconewsdaily.com/news/christmas-in-oaxaca-means-its-time-for-radishes"
+    ],
+    "afiliacja": {
+      "decyzja": "NIE"
+    },
+    "zdjecie": {
+      "id": 14815836,
+      "fotograf": "Jhovani Morales",
+      "w_tresci": {
+        "id": 4328201,
+        "fotograf": "Laura McCormac"
+      }
+    },
+    "tryb": "AUTO"
   }
 ]
