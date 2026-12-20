@@ -805,5 +805,29 @@
       }
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-20",
+    "slug": "cancun-riviera-maya-swieta-2026-plaze-bez-sargassum-3-mln-gosci",
+    "temat": "Karaiby Meksykańskie na święta: gubernatorka Quintana Roo (11.12.2026) zapewnia o czystych plażach, ok. 3 mln gości, obłożenie >80%, Semar sprząta codziennie 11 plaż; rekordowy rok sargassum, prognoza podobna na 2027",
+    "tag": "Pogoda",
+    "kategoria": "newsy",
+    "wariant": "6 Było i będzie",
+    "forma": "",
+    "otwarcie": "Gubernatorka stanu Quintana Roo Mara Lezama ogłosiła 11 grudnia, że plaże Karaibów Meksykańskich są czyste i wolne od sargassum",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://www.caribjournal.com/2026/12/13/mexican-caribbean-visitors-winter/",
+      "https://grupoanimal.mx/quintana-roo/sociedad/mara-lezama-playas-limpias-sargazo-quintana-roo-3-millones-turistas/",
+      "https://www.excelsior.com.mx/nacional/sargazo-quintana-roo-record-historico-playas-afectadas-2026",
+      "https://www.poresto.com/quintana-roo/2026/10/31/sargazo-quintana-roo-marina-refuerza-limpieza-playas-vacaciones-diciembre.html",
+      "https://grupoanimal.mx/quintana-roo/sociedad/sargazo-cede-norte-quintana-roo-record-recoleccion"
+    ],
+    "zdjecie": "Pexels 8437275 Tellez Erik (główne); 32865198 Karim Hallab",
+    "afiliacja": {
+      "decyzja": "NIE",
+      "powod": "news o plażach i sargassum, brak miejsca kulturalnego"
+    },
+    "tryb": "AUTO"
   }
 ]
