@@ -887,5 +887,38 @@
       "powod": "news o awarii i opóźnieniu, przeciwwskazanie z bramki p. 3"
     },
     "tryb": "na prośbę Wojtka"
+  },
+  {
+    "data": "2026-12-21",
+    "slug": "capillas-de-marmol-chile-marmurowe-jaskinie-jezioro-general-carrera",
+    "temat": "Capillas de Mármol na jeziorze General Carrera (Chile, Patagonia)",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "pytanie",
+    "otwarcie": "Czy da się wpłynąć do wnętrza marmuru?",
+    "ciekawostka": "Marmur grot ma około 300 mln lat, a sanktuarium pomaga naukowcom badać dawne zmiany klimatu (Consejo de Monumentos Nacionales)",
+    "zrodla": [
+      "https://www.monumentos.gob.cl/monumentos/santuarios-de-la-naturaleza/capillas-de-marmol",
+      "https://es.wikipedia.org/wiki/Capilla_de_M%C3%A1rmol",
+      "https://chileestuyo.cl/catedrales-de-marmol-carretera-austral/",
+      "https://www.diarioregionalaysen.cl/noticia/turismo/2021/06/la-inconmensurable-belleza-de-las-capillas-de-marmol",
+      "https://en.wikipedia.org/wiki/General_Carrera_Lake",
+      "https://lakepedia.com/lake/buenos-aires.html",
+      "https://www.visitchile.org/blog/marble-caves-guide",
+      "https://www.laidbacktrip.com/posts/marble-caves-rio-tranquilo-chile",
+      "https://atlasobscura.com/places/marble-caves-of-chile-chico",
+      "https://www.memoriachilena.gob.cl/602/w3-article-620.html",
+      "https://www.nationalgeographic.com/travel/article/patagonia-aysen-region-chile",
+      "https://www.chile.travel/en/atws-2025-chile-aysen",
+      "https://www.rutadelosparques.org/parque-nacional-laguna-san-rafael/",
+      "https://en.wikipedia.org/wiki/Carretera_Austral"
+    ],
+    "zdjecie": "Pexels 30427242 Armelle Bernard (główne); 1136935 Rodrigo Molina; 14546399 Diego Gonzalez; 36718305 Consuelo Bravo; 8446266 Diego Ortiz (karta)",
+    "afiliacja": {
+      "partner": "getyourguide",
+      "q": "Puerto Rio Tranquilo Marble Caves",
+      "cmp": "www_capillas_de_marmol_chile_marmurowe_jaskinie_jezioro_general_"
+    },
+    "tryb": "AUTO"
   }
 ]
