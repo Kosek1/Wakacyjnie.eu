@@ -858,5 +858,34 @@
       "powod": "wizyty są bezpłatne i tylko przez Vivaticket, wycieczki partnera ich nie obejmują; tekst zawiera zmianę cen"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-21",
+    "slug": "turcja-zamarzniete-drzwi-samolotu-erzurum-minus-21-stopni",
+    "temat": "Erzurum: drzwi samolotu Pegasus (PC2552, A321neo) zamarzły 19.12.2026 przy -21 stopniach, pasażerowie czekali na rozmrożenie",
+    "tag": "Loty",
+    "kategoria": "newsy",
+    "forma": "",
+    "otwarcie": "Samolot linii Pegasus wylądował w sobotę 19 grudnia w Erzurum na wschodzie Turcji, ale pasażerowie nie mogli z niego wysiąść",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://www.airturkhaber.com/manset/erzurumda-a321in-kapisi-dondu/",
+      "https://havahaber.com/pegasus-ucaginin-kapisi-erzurumda-dondu-yolcular-ucaktan-indirilemedi/",
+      "https://anlatilaninotesi.com.tr/20261220/erzuruma-inen-yolcu-ucaginin-kapisi-eksi-21-derecede-dondu-yolcular-mahsur-kaldi-1111146498.html",
+      "https://btvnovinite.bg/svetut/stud-do-minus-31-gradusa-v-turcija-zamrazna-dori-vratata-na-patnicheski-samolet.html",
+      "https://fakti.bg/world/1113254-minus-31-gradusa-v-turcia-zamrazna-vrata-na-samolet",
+      "https://www.milliyet.com.tr/7718723",
+      "https://www.dha.com.tr/foto-galeri/palandoken-kayak-sezonunu-ayna-ile-acti-2995017",
+      "https://www.airbus.com/en/newsroom/stories/2023-03-a321xlr-programme-completes-second-cold-weather-testing-campaign",
+      "https://amp.cbc.ca/news/canada/newfoundland-labrador/united-179-goose-bay-1.4985858",
+      "https://weather.com/news/news/2019-01-21-united-flight-stuck-14-hours",
+      "https://amp.cbc.ca/news/canada/kitchener-waterloo/cold-weather-waterloo-region-westjet-flight-frozen-cargo-1.4471849"
+    ],
+    "zdjecie": "Pexels 11165120 Zuzanna Musial (główne); 36955715 Kürşad Ç.",
+    "afiliacja": {
+      "decyzja": "NIE",
+      "powod": "news o awarii i opóźnieniu, przeciwwskazanie z bramki p. 3"
+    },
+    "tryb": "na prośbę Wojtka"
   }
 ]
