@@ -829,5 +829,34 @@
       "powod": "news o plażach i sargassum, brak miejsca kulturalnego"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-21",
+    "slug": "pompeje-insula-occidentalis-otwarty-plac-robot-od-22-grudnia-2026",
+    "temat": "Pompeje: od 22.12.2026 bezpłatne zwiedzanie z przewodnikiem placu robót w Insula Occidentalis (Casa di Marco Fabio Rufo i Casa di Maio Castricio), wtorki 22 i 29.12, 5 i 12.01, godz. 11:00, Vivaticket",
+    "tag": "Kierunki",
+    "kategoria": "newsy",
+    "wariant": "8 Co to dla ciebie",
+    "forma": "",
+    "otwarcie": "Park Archeologiczny w Pompejach od wtorku 22 grudnia wpuszcza zwiedzających na plac robót w Insula Occidentalis",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://www.ansa.it/campania/notizie/2026/12/18/a-pompei-apre-al-pubblico-il-cantiere-dellinsula-occidentalis_9c78f97d-d8bf-428e-b85b-829fe2e82b35.html",
+      "https://www.madeinpompei.it/2026/12/16/il-natale-2026-al-parco-archeologico-di-pompei-tra-cultura-musica-archeologia-e-inclusione/",
+      "https://www.metropolisweb.it/2026/12/18/insula-occidentalis-aprono-i-cantieri-a-pompei-visite-tra-le-domus-a-picco-sul-golfo/",
+      "https://www.sbircialanotizia.it/articoli/2026/12/18/pompei-insula-occidentalis-cantieri-22-dicembre-2026-t8k4w/",
+      "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/",
+      "https://pompeiisites.org/en/visiting-info/regulations-for-visitors/",
+      "https://www.ilpost.it/2026/12/16/rincaro-prezzo-biglietti-musei-2027/",
+      "https://deeparrival.com/news/pompeii-single-ticket-26-euros-30-days-january-1-2027/",
+      "https://www.pompeiiitaly.org/en/blog/naples-to-pompeii-day-trip-guide/",
+      "https://www.pompeionline.net/en/pompeii-info/get-to-pompeii"
+    ],
+    "zdjecie": "Pexels 33289741 Benni Fish (główne); 35663051 Elijah Cobb",
+    "afiliacja": {
+      "decyzja": "NIE",
+      "powod": "wizyty są bezpłatne i tylko przez Vivaticket, wycieczki partnera ich nie obejmują; tekst zawiera zmianę cen"
+    },
+    "tryb": "AUTO"
   }
 ]
