@@ -947,5 +947,35 @@
       "powod": "news o cenach biletów, nie o ciekawym miejscu lub wydarzeniu kulturalnym"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-22",
+    "slug": "kazimierz-nowak-rowerem-przez-afryke-1931-1936-40-tysiecy-km",
+    "temat": "Kazimierz Nowak: rowerem przez Afrykę 1931–1936, ok. 40 tys. km, powrót do Polski 22/23 grudnia 1936 (90. rocznica)",
+    "tag": "Trendy",
+    "kategoria": "ciekawostki",
+    "wariant": "",
+    "forma": "oś czasu",
+    "otwarcie": "W nocy z 22 na 23 grudnia 1936 roku, czyli dokładnie dziewięćdziesiąt lat temu, granicę niemiecko-polską przekroczył człowiek, który ponad pięć lat wcześniej wyjechał do Afryki z siedmioletnim rowerem.",
+    "ciekawostka": "Nowak wyruszył z Trypolisu 26 listopada 1931, dotarł do Przylądka Igielnego 30 kwietnia 1934 i wrócił zachodnią stroną Afryki do Algieru; łącznie ok. 40 tys. km (National Geographic Traveler, National Geographic Historia, Culture.pl, Wikipedia, kazimierznowak.pl).",
+    "zrodla": [
+      "https://www.national-geographic.pl/traveler/kierunki/pierwszy-backpacker-ii-rzeczypospolitej/",
+      "https://www.national-geographic.pl/historia/kazimierz-nowak-podroznik-i-zapalony-cyklista-kim-byl-zapomniany-pionier-polskiego-reportazu/",
+      "https://culture.pl/en/article/kazmierz-nowak-polish-adventurer-in-africa",
+      "https://en.wikipedia.org/wiki/Kazimierz_Nowak",
+      "https://kazimierznowak.pl/blog/2000/01/01/biography/"
+    ],
+    "afiliacja": {
+      "decyzja": "NIE"
+    },
+    "zdjecie": {
+      "id": 35373033,
+      "fotograf": "Małgorzata Anna",
+      "w_tresci": {
+        "id": 8934535,
+        "fotograf": "Pack2Ride"
+      }
+    },
+    "tryb": "AUTO"
   }
 ]
