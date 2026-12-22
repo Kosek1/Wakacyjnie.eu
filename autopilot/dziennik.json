@@ -920,5 +920,32 @@
       "cmp": "www_capillas_de_marmol_chile_marmurowe_jaskinie_jezioro_general_"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-22",
+    "slug": "kioto-autobus-dwie-ceny-360-jenow-turysci-200-mieszkancy-od-2027",
+    "temat": "Kioto: rada miejska (8.12.2026) uchwaliła dwie ceny w autobusach, 360 jenów dla turystów i 200 dla mieszkańców, od roku fiskalnego 2027, po zgodzie rządu",
+    "tag": "Trendy",
+    "kategoria": "newsy",
+    "forma": "",
+    "otwarcie": "",
+    "ciekawostka": "",
+    "wariant": "1 Przewodnik",
+    "zdjecie": [
+      "Pexels 16514702 Ayyeee Ayyeee (główne)",
+      "36717832 Irina Senti"
+    ],
+    "zrodla": [
+      "https://www.nippon.com/en/articles/-/58558",
+      "https://www.alojapan.com/1574389/kyoto-approves-dual-pricing-bus-fares-to-tackle-overtourism/",
+      "https://www.timeout.com/tokyo/news/kyoto-wants-to-raise-bus-fares-for-visitors-121026",
+      "https://scmp.com/week-asia/economics/article/3378074/how-much-extra-will-tourists-pay-japan-kyotos-bus-fare-hike-tests-limits",
+      "https://kyoto.travel/en/travel-inspiration/limited-express-buses-increased-frequency-of-city-buses-useful-for-sightseeing/"
+    ],
+    "afiliacja": {
+      "decyzja": "NIE",
+      "powod": "news o cenach biletów, nie o ciekawym miejscu lub wydarzeniu kulturalnym"
+    },
+    "tryb": "AUTO"
   }
 ]
