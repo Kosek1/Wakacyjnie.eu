@@ -1,1013 +1,1127 @@
 [
-  {
-    "data": "2026-12-07",
-    "slug": "lot-2027-hanoi-i-ibiza-nowe-trasy-z-warszawy",
-    "temat": "LOT: Hanoi od 31.03.2027 i Ibiza od 7.07.2027",
-    "tag": "Loty",
-    "zrodla": [
-      "https://biuroprasowe.lot.com/search?page=2",
-      "https://business.pblink.pl/nowe-po%C5%82%C4%85czenie-pll-lot-warszawa-hanoi-od-marca-2027",
-      "https://www.waszaturystyka.pl/z-warszawy-polecimy-na-ibize-lot-zapowiada-nowosc-na-lato-2027/"
-    ],
-    "tryb": "PR"
+ {
+  "data": "2026-12-07",
+  "slug": "lot-2027-hanoi-i-ibiza-nowe-trasy-z-warszawy",
+  "temat": "LOT: Hanoi od 31.03.2027 i Ibiza od 7.07.2027",
+  "tag": "Loty",
+  "zrodla": [
+   "https://biuroprasowe.lot.com/search?page=2",
+   "https://business.pblink.pl/nowe-po%C5%82%C4%85czenie-pll-lot-warszawa-hanoi-od-marca-2027",
+   "https://www.waszaturystyka.pl/z-warszawy-polecimy-na-ibize-lot-zapowiada-nowosc-na-lato-2027/"
+  ],
+  "tryb": "PR"
+ },
+ {
+  "data": "2026-12-07",
+  "slug": "nowe-trasy-z-polski-zima-2026-27-gdansk-prowadzi",
+  "temat": "44 nowe trasy Ryanaira i Wizz Aira z Polski, zima 2026/27",
+  "tag": "Loty",
+  "zrodla": [
+   "https://jakdofrune.pl/aktualnosci/nowe-trasy-z-polski-zima-2026-2027-pelna-lista/",
+   "https://www.wroclaw.pl/komunikacja/rozklad-lotow-z-wroclawia-zimowy-2026-2027-nowosci-ceny",
+   "https://www.tanie-loty.com.pl/czytelnia/city-break/zima-z-lotniska-katowice-nowe-loty-neapol-turyn-egipt-2026-2027/"
+  ],
+  "tryb": "PR"
+ },
+ {
+  "data": "2026-12-07",
+  "slug": "lotnisko-wroclaw-rekordowy-listopad-2026-360-tysiecy-pasazerow",
+  "temat": "Rekordowy listopad 2026 na lotnisku Wrocław: 360 334 pasażerów",
+  "tag": "Trendy",
+  "zrodla": [
+   "https://wroclife.pl/pl/artykul/8803/rekordowy-listopad-i-ponad-56-mln-pasazerow-od-poczatku-roku/",
+   "https://wroclaw.tvp.pl/96851733/port-lotniczy-wroclaw-z-rekordem-w-listopadzie-odprawiono-ponad-360-tys-pasazerow"
+  ],
+  "tryb": "PR"
+ },
+ {
+  "data": "2026-12-07",
+  "slug": "oplata-turystyczna-2027-amsterdam-16-proc-wieden-8-proc",
+  "temat": "Opłaty turystyczne 2027: Amsterdam 12→16% od 1.01, Wiedeń 5→8% od 1.07",
+  "tag": "Formalności",
+  "zrodla": [
+   "https://turystyka.wp.pl/amsterdam-podnosi-podatek-turystyczny-tyle-zaplaca-turysci-od-2027-r-7351635916072992a",
+   "https://bezprawnik.pl/koniec-taniego-zwiedzania-europy-od-2027-r-zaplacisz-nawet-za-sam-nocleg-w-miescie/",
+   "https://ttgpolska.pl/turystyka-w-europie-w-2027-roku-nowe-oplaty-przepisy-i-kierunki-rozwoju/"
+  ],
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-07",
+  "slug": "skad-pochodzi-swiety-mikolaj-korvatunturi-rovaniemi-jak-dojechac",
+  "temat": "Skąd pochodzi Św. Mikołaj: Korvatunturi, Rovaniemi i jak tam dolecieć",
+  "tag": "Kierunki",
+  "zrodla": [
+   "https://www.visitrovaniemi.fi/love/santa-claus-magic-of-christmas/",
+   "https://www.lifeinlapland.com/lapland-travel-tips/real-home-santa-korvatunturi.html",
+   "https://tueuropa.pl/blog/2750/wizyta-u-sw-mikolaja-adres-jak-dojechac-z-polski-i-ile-kosztuje-taka-wycieczka",
+   "https://halotu.polsat.pl/styl-zycia/news-mozesz-spac-w-hotelu-z-lodu-i-spotkac-swietego-mikolaja-loty,nId,23567547",
+   "https://turcjatravel.pl/bazylika-sw-mikolaja-w-demre-historia-i-zwiedzanie/"
+  ],
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-07",
+  "slug": "sapporo-snow-festival-2027-4-11-lutego-rzezby-sniegu-i-lodu",
+  "temat": "Sapporo Snow Festival 2027: 4-11 lutego, trzy lokalizacje, historia i praktyczne wskazówki",
+  "tag": "Kierunki",
+  "zrodla": [
+   "https://www.snowfes.com/",
+   "https://www.sapporo.travel/en/event/event-list/?cssn%5B%5D=m-02",
+   "https://www.japan-guide.com/e/e5311.html",
+   "https://travelbinger.com/sapporo-snow-festival-returns-february-4-to-11-2027-with-giant-sculptures-and-glowing-ice",
+   "https://blog.wego.com/sapporo-snow-festival/"
+  ],
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "etias-nie-ruszy-w-2026-komisja-liczy-na-2027-oplata-20-euro",
+  "temat": "ETIAS nie ruszy w 2026: Komisja Europejska liczy na 2027, opłata 20 euro",
+  "tag": "Formalności",
+  "kategoria": "newsy",
+  "zrodla": [
+   "https://www.euronews.com/2026/11/30/planning-a-european-holiday-in-2027-these-are-the-new-travel-rules-and-taxes-to-know-about",
+   "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
+   "https://www.government.nl/topics/holidays-and-travels/etias",
+   "https://rynek-turystyczny.pl/artykul/58702/nowe-granice-europy-ees-juz-dziala-etias-nadchodzi/"
+  ],
+  "zdjecie": "Pexels 29402986, Marta Branco",
+  "tryb": "TEST-RĘCZNY"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "islandia-komary-pierwszy-raz-w-historii-wstazka-z-winem",
+  "temat": "Islandia i pierwsze komary w historii (Culiseta annulata, Kjós, październik 2025)",
+  "tag": "Natura",
+  "kategoria": "ciekawostki",
+  "forma": "scena",
+  "otwarcie": "Wyobraź sobie kraj z jeziorami",
+  "ciekawostka": "Komary złapano na wstążce nasączonej winem; wcześniej tylko jeden okaz w samolocie w 1986 roku",
+  "zrodla": [
+   "https://www.sciencenews.org/article/mosquitoes-iceland-survive-winter",
+   "https://www.opb.org/article/2025/10/23/mosquitoes-appear-in-iceland-for-the-first-time/",
+   "https://www.livescience.com/animals/mosquitos/are-there-any-countries-with-no-mosquitoes",
+   "https://www.snopes.com/fact-check/no-mosquitoes-in-iceland/",
+   "https://unric.org/en/the-last-mosquito-free-bastion-has-fallen/",
+   "https://en.wikipedia.org/wiki/M%C3%BDvatn"
+  ],
+  "zdjecie": "Pexels 32806186, Oliver Wagenblatt",
+  "tryb": "TEST-RĘCZNY"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "gasadalur-wyspy-owcze-wies-wodospad-do-oceanu-tunel",
+  "temat": "Gásadalur (Wyspy Owcze): wieś, tunel, wodospad Múlafossur i okolica Vágar",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "oś czasu",
+  "otwarcie": "Listonosz szedł górą",
+  "ciekawostka": "Nazwa 'dolina gęsi', schody w skale z 1940, jezioro Sørvágsvatn jak nad oceanem",
+  "zrodla": [
+   "https://en.wikipedia.org/wiki/G%C3%A1sadalur",
+   "https://atlasobscura.com/places/gasadalur-village-2",
+   "https://visitfaroeislands.com/en/whatson/places/place/gasadalur0",
+   "https://en.wikipedia.org/wiki/G%C3%A1sadalstunnilin",
+   "https://en.wikipedia.org/wiki/V%C3%A1gar",
+   "https://en.wikipedia.org/wiki/V%C3%A1gar_Airport",
+   "https://en.wikipedia.org/wiki/Mykines,_Faroe_Islands"
+  ],
+  "zdjecie": "Pexels 15773846 Marco Casella; 14481699 Marco Casella; 38755609 Rino Adamo; 2581847 Tomáš Malík",
+  "tryb": "TEST-RĘCZNY"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "nowy-rozklad-pkp-intercity-13-grudnia-2026-warszawa-od-17-stycznia",
+  "temat": "Nowy rozkład PKP Intercity od 13.12.2026; przebudowa Warszawy Wschodniej od 17.01.2027",
+  "tag": "Kolej",
+  "kategoria": "newsy",
+  "zrodla": [
+   "https://www.intercity.pl/pl/nowy-sposob-organizacji-polaczen-dalekobieznych-pkp-intercity/",
+   "https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/komunikaty/zmiana-terminu-rozpoczecia-remontu-stacji-warszawa-wschodnia.html",
+   "https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/pkp-intercity:-nowy-rozklad-jazdy-2026/2027-dla-wojewodztwa-dolnoslaskiego.html",
+   "https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/rozklad-jazdy-2026/2027-dla-wojewodztwa-wielkopolskiego.html",
+   "https://naszakolej.gov.pl/aktualnosci/regularnie-i-czesciej-w-grudniu-nowy-rozklad-pkp-intercity/",
+   "https://www.rynek-kolejowy.pl/wiadomosci/pkp-intercity-od-grudnia-59-pociagow-za-granice-sa-spore-zmiany-154844.html",
+   "https://obserwatorlogistyczny.pl/2026/12/01/kolejowa-rewolucja-w-warszawie-pasazerow-czekaja-dwa-lata-utrudnien/"
+  ],
+  "zdjecie": "Pexels 41311300, Angus Duncan",
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "fly-geyser-nevada-gejzer-z-pomylki-przy-wierceniu",
+  "temat": "Fly Geyser (Nevada): gejzer powstały przez odwierty z 1916 i 1964 roku; Crystal Geyser (Utah)",
+  "tag": "Natura",
+  "kategoria": "ciekawostki",
+  "forma": "mit kontra fakt",
+  "otwarcie": "Kolorowe, parujące kopce na pustyni",
+  "ciekawostka": "Fly Geyser to skutek wierceń z 1964 roku (Burning Man Project, 2016); we wnętrzu kwarc typowy dla gejzerów liczących ok. 10 tys. lat (KUNR, 2018)",
+  "zrodla": [
+   "https://journal.burningman.org/2016/06/news/official-announcements/we-bought-fly-ranch/",
+   "https://travelnevada.com/nevada-magazine/only-in-your-state-fly-geyser/",
+   "https://en.wikipedia.org/wiki/Fly_Geyser",
+   "https://www.kunr.org/energy-and-environment/2018-04-06/fly-geyser-opens-to-public-for-first-time-in-two-decades",
+   "https://www.snopes.com/fact-check/fly-geyser/",
+   "https://www.visitrenotahoe.com/articles/fly-geyser-one-of-nevadas-little-surprises",
+   "https://geology.utah.gov/map-pub/survey-notes/geosights/crystal-geyser/",
+   "https://travelnevada.com/event/fly-ranch-nature-walks/"
+  ],
+  "zdjecie": "Pexels 9857650, Michael Herren; 20861561 Robert Schrader",
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-09",
+  "slug": "hallstatt-austria-740-mieszkancow-milion-turystow-kopalnia-soli",
+  "temat": "Hallstatt (Austria): 740 mieszkańców i 1,2 mln odwiedzających w 2019 r., najstarsza kopalnia soli, kostnica z malowanymi czaszkami, kopia w Chinach, ograniczenia ruchu turystycznego",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "liczba-szok",
+  "otwarcie": "Na jednego mieszkańca Hallstatt",
+  "ciekawostka": "Ostatnią czaszkę dołożono do kostnicy w 1995 r. (Atlas Obscura/Slate); 610 z ok. 1200 czaszek jest malowanych (Salzkammergut.at)",
+  "zrodla": [
+   "https://www.salzwelten.at/en/hallstatt/mine/history/",
+   "https://www.salzwelten.at/en/hallstatt/prices-opening-times/",
+   "https://www.salzkammergut.at/en/oesterreich-poi/detail/400341/beinhaus-in-der-michaelskapelle.html",
+   "https://www.nhm-wien.ac.at/hallstatt/en/burial_site/discovery/early_excavations",
+   "https://theparliamentmagazine.eu/news/article/paradise-lost-how-overtourism-is-changing-europes-holiday-destinations",
+   "https://www.nbcnews.com/news/world/hallstatt-austrian-village-protests-tourism-rcna102096",
+   "https://www.npr.org/transcripts/795660984",
+   "https://www.rferl.org/a/24604310.html"
+  ],
+  "zdjecie": "Pexels 356807 Daniel Frank; 34923450 Ilya B; 10777098 Onkel Ramirez",
+  "tryb": "RĘCZNIE (na prośbę właściciela)"
+ },
+ {
+  "data": "2026-12-09",
+  "slug": "guggenheim-abu-dhabi-otwarcie-11-grudnia-2026-88-metrowe-stozki-gehry",
+  "temat": "Guggenheim Abu Dhabi otwiera się 11.12.2026 na Saadiyat: stożki Gehry'ego do 88 m, 11 600 m2 galerii, bilet Dh70",
+  "tag": "Kierunki",
+  "kategoria": "newsy",
+  "wariant": "4 Kluczowe liczby",
+  "forma": "",
+  "otwarcie": "W piątek 11 grudnia 2026 roku dla zwiedzających otwiera się Guggenheim Abu Dhabi",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-and-tourism-abu-dhabi-announces-opening-of-guggenheim-abu-dhabi-on-11-december-2026/",
+   "https://www.thenationalnews.com/arts-culture/art-design/2026/09/18/guggenheim-abu-dhabi-tickets-go-on-sale-with-prices-revealed/",
+   "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-tickets-sale-ahead-december-11-opening",
+   "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-collection-500-artists-from-over-80-countries",
+   "https://gulfnews.com/uae/guggenheim-abu-dhabi-opening-date-ticket-prices-artists-and-all-you-need-to-know-1.500681249"
+  ],
+  "zdjecie": "Pexels 28448972 Sergey Guk; 39648675 Sergei Gussev",
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-09",
+  "slug": "matera-sassi-z-hanby-wloch-na-liste-unesco",
+  "temat": "Matera (Basilicata): Sassi od osad neolitycznych przez wysiedlenie 1952 r. i wpis na UNESCO 9.12.1993 po ESK 2019; Palombaro Lungo, filmy (Pasolini, Pasja, Bond), Park Murgia, żywa szopka 2026/27, dojazd z Bari",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "pytanie",
+  "otwarcie": "Czy da się w ciągu jednego pokolenia",
+  "ciekawostka": "Most, z którego skacze Bond w 'Nie czas umierać', jest w Gravinie in Puglia, nie w Materze (The James Bond Dossier); pod Piazza Vittorio Veneto jest cysterna na ponad 5 mln litrów (Matera Welcome)",
+  "zrodla": [
+   "https://www.italia.it/en/basilicata/matera/guide-history-facts",
+   "https://sassidimatera.it/en/history-curiosities-of-matera/",
+   "https://pshares.org/blog/the-sociopolitical-impact-of-christ-stopped-at-eboli/",
+   "https://www.materawelcome.it/en/luogo/palombaro-lungo",
+   "https://www.thejamesbonddossier.com/films/no-time-to-die/locations/italy.htm",
+   "https://www.italia.it/en/basilicata/murgia-materana-park",
+   "https://www.presepematera.it/",
+   "https://siviaggia.it/notizie/natale-basilicata-2026/611431/",
+   "https://climatestotravel.com/climate/italy/matera"
+  ],
+  "zdjecie": "Pexels 30417073 AXP Photography; 12464265 K 8; 16830273 David Pryke",
+  "tryb": "RĘCZNIE (na prośbę właściciela)"
+ },
+ {
+  "data": "2026-12-09",
+  "slug": "lencois-maranhenses-brazylia-wydmy-laguny-ryby-pod-piaskiem",
+  "temat": "Lençóis Maranhenses (Maranhão, Brazylia): dekret 1981, UNESCO lipiec 2024, laguny na wydmach, ryba wolf fish uśpiona w błocie, kalendarz poziomu wody, dojazd przez São Luís i Barreirinhas",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "porównanie",
+  "otwarcie": "Ten sam fragment brazylijskiego wybrzeża w grudniu wygląda jak pustynia",
+  "ciekawostka": "Ryba wolf fish (Hoplias malabaricus) przeczekuje porę suchą uśpiona w wilgotnym błocie pod piaskiem (Smithsonian, Wikipedia); Lagoa do Clone nazwana od telenoweli O Clone (ICMBio)",
+  "zrodla": [
+   "https://www.icmbio.gov.br/parnalencoismaranhenses/visitant-guide.html",
+   "https://www.planalto.gov.br/cCivil_03/Atos/decretos/1981/D86060.html",
+   "https://agenciagov.ebc.com.br/noticias/202407/parque-nacional-dos-lencois-maranhenses-e-reconhecido-como-patrimonio-natural-da-humanidade",
+   "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+   "https://www.smithsonianmag.com/travel/Lencois-maranhenses-brazil-thousands-clear-blue-lagoons-in-sand-dunes-180951756/",
+   "https://www.livescience.com/planet-earth/rivers-oceans/lencois-maranhenses-brazils-dune-filled-expanse-that-sits-at-the-intersection-of-3-biomes",
+   "https://www.frommers.com/destinations/lencois-maranhenses/",
+   "https://www.bucketlistly.blog/posts/lencois-maranhenses-complete-travel-guide"
+  ],
+  "zdjecie": "Pexels 27688572 Renato Nascimento (główne); 33755553 Laurence FUSCO; 27990187 Glauco de Souza Santos; 39538467 Leandro Bezerra",
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-10",
+  "slug": "zacmienie-slonca-2-sierpnia-2027-luksor-hiszpania-tunezja-noclegi",
+  "temat": "Zaćmienie Słońca 2.08.2027: Luksor 6 min 22 s, Andaluzja do 4 min 48 s (Ceuta), Tunezja, noclegi wyprzedawane; Polska częściowe 23-40%",
+  "tag": "Natura",
+  "kategoria": "newsy",
+  "wariant": "3 Pytania i odpowiedzi",
+  "forma": "",
+  "otwarcie": "Do całkowitego zaćmienia Słońca w poniedziałek 2 sierpnia 2027 roku zostało niespełna osiem miesięcy",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://www.travelweekly.com/Middle-East-Africa-Travel/Insights/luxors-six-minutes-of-darkness-preparing-for-solar-eclipse-tourism-in-egypt",
+   "https://www.itaka.pl/blog/zacmienie-slonca/",
+   "https://eclipses.ign.es/en/eclipse-total-sol-de-2-de-agosto-2027.html",
+   "https://www.euronews.com/2026/08/27/2027-eclipse-sends-prices-soaring-up-to-33129-a-night-in-el-palmar",
+   "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=583060",
+   "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=578553"
+  ],
+  "zdjecie": "Pexels 38993601 Jerry Butler; 18934596 AXP Photography",
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-10",
+  "slug": "port-lockroy-antarktyda-poczta-50-tys-kartek-przez-falklandy",
+  "temat": "Poczta w Port Lockroy na Antarktydzie: baza z 1944, sezon 2025/26 i trasa kartek przez Falklandy",
+  "tag": "Natura",
+  "kategoria": "ciekawostki",
+  "forma": "trzy rzeczy",
+  "otwarcie": "Pięćdziesiąt tysięcy kartek pocztowych w jeden sezon, każda ostemplowana ręcznie na wyspie, na której ludzie mieszkają tylko od listopada do marca.",
+  "ciekawostka": "W sezonie 2025/26 poczta w Port Lockroy przerobiła ok. 50 tys. kartek (366,5 kg); kartka idzie przez Falklandy i RAF Brize Norton 3-6 tygodni (UKAHT, BAT).",
+  "zrodla": [
+   "https://ukaht.org/latest-news/port-lockroy-2026-vital-statistics/",
+   "https://www.britishantarcticterritory.org.uk/blog-port-lockroys-postmaster/",
+   "https://www.pbs.org/wnet/nature/penguin-post-office-port-lockroy-history-timeline/11557"
+  ],
+  "zdjecie": "12909463 Intrepid Travel; w treści 35705734 Jan Tang (Pexels)",
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-11",
+  "slug": "les-3-vallees-sezon-2026-27-karnet-6-dni-w-cenie-5-rabat-grudzien",
+  "temat": "Les 3 Vallées: start sezonu 2026/27, rabaty ok. 10% do 18 XII, karnet 6 dni w cenie 5, Family Flex 310 euro",
+  "tag": "Kierunki",
+  "kategoria": "newsy",
+  "wariant": "6 Było i będzie",
+  "forma": "",
+  "otwarcie": "Francuskie Les 3 Vallées ruszyły z sezonem 2026/27 i według oficjalnej strony obszaru zmieniły zasady sprzedaży karnetów",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://www.les3vallees.com/en/news/skipass-early-december-special-rates",
+   "https://france.fr/en/article/linked-ski-resorts-french-speciality",
+   "https://courchevel.com/en/le-domaine-skiable-des-3-vallees/"
+  ],
+  "zdjecie": "Pexels 37044660 MetaX Studios (główne); 2411714 Michiel",
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-11",
+  "slug": "kambodza-phnom-penh-kampot-koh-rong-tonle-sap-trasa",
+  "temat": "Kambodża poza Angkor Wat: Phnom Penh, Tonle Sap (odwracający się nurt), Kampot (pieprz ChOG), Koh Rong, bambusowy pociąg w Battambang, wizy i MSZ",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "mini-reportaż",
+  "otwarcie": "Dzień pierwszy zaczyna się 20 kilometrów za Phnom Penh",
+  "ciekawostka": "Tonle Sap dwa razy w roku zmienia kierunek, jezioro rośnie z 2500–3000 do 16 000 km²; pieprz z Kampotu spadł z ok. 8000 t do 4 t rocznie",
+  "zrodla": [
+   "https://rfa.org/english/cambodia/2025/09/09/airport-cambodia-techo-phnom-penh/",
+   "https://en.wikipedia.org/wiki/Wat_Phnom",
+   "https://en.wikipedia.org/wiki/Tuol_Sleng_Genocide_Museum",
+   "https://en.wikipedia.org/wiki/Tonl%C3%A9_Sap",
+   "https://en.wikipedia.org/wiki/Bon_Om_Touk",
+   "https://en.wikipedia.org/wiki/Kampot_pepper",
+   "https://en.wikipedia.org/wiki/Koh_Rong",
+   "https://en.wikipedia.org/wiki/Bamboo_train",
+   "https://en.wikipedia.org/wiki/Climate_of_Cambodia",
+   "https://tropicalmed.pl/ambasady/kambodza",
+   "https://abckambodza.pl/newsy-z-kambodzy/walki-na-granicy-tajlandzko-kambodzanskiej-o-co-wlasciwie-chodzi.html",
+   "https://r.pl/wytyczne/kambodza"
+  ],
+  "zdjecie": "Pexels 19063414 K; 39026892 Roger Madura; 35245615 Phon PhaNith; 12001665 allPhoto Bangkok",
+  "tryb": "RĘCZNY"
+ },
+ {
+  "data": "2026-12-11",
+  "slug": "deadvlei-namibia-sossusvlei-martwy-las-big-daddy-kiedy-jechac",
+  "temat": "Namibia: Deadvlei i Sossusvlei – martwy las na białym dnie, Big Daddy 325 m, spór źródeł o wiek drzew, dojazd i pora roku",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "mit kontra fakt",
+  "otwarcie": "Internet lubi powtarzać, że Deadvlei to „martwa dolina”.",
+  "ciekawostka": "Deadvlei znaczy „martwe bagno”, a nie „dolina”; drzewa według Wikipedii zginęły 600–700 lat temu, inne źródła podają ok. 900 i ponad 1000 lat (Wikipedia, Discover Wildlife, Atlas Obscura, Rough Guides)",
+  "zrodla": [
+   "https://en.wikipedia.org/wiki/Sossusvlei",
+   "https://en.wikipedia.org/wiki/Deadvlei",
+   "https://science.nasa.gov/earth/earth-observatory/namib-sand-sea-149130/",
+   "https://www.discoverwildlife.com/environment/deadvlei-namibia",
+   "https://www.atlasobscura.com/places/dead-vlei",
+   "https://www.roughguides.com/destinations/africa/namibia/southwest/namib-naukluft-national-park",
+   "https://www.safaribookings.com/blog/visiting-sossusvlei-guide-visiting-sand-dunes-namibia",
+   "https://www.viatu.com/en/b/namibia/a-complete-guide-to-sossusvlei",
+   "https://nwrnamibia.com/sesriem-best-time-to-visit.htm"
+  ],
+  "zdjecie": "Pexels 35220450 Hub JACQU (główne); 40092618 Yassen Kounchev; 6738141 Dick Hoskins; 40092625 Yassen Kounchev",
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-12",
+  "slug": "geminidy-nad-kanarami-13-14-grudnia-pogoda-teneryfa-teide",
+  "temat": "Geminidy 2026 nad Kanarami: maksimum 14.12 ok. 15:00 czasu polskiego, DANA i prognoza deszczu wyspa po wyspie, punkty widokowe pod Teide",
+  "tag": "Natura",
+  "kategoria": "newsy",
+  "wariant": "7 Sezon na miejscu",
+  "otwarcie": "Geminidy, jeden z najbogatszych rojów meteorów w roku, osiągną maksimum w poniedziałek 14 grudnia",
+  "ciekawostka": "Źródłem Geminidów jest planetoida 3200 Faeton, wykryta w 1983 r. przez satelitę IRAS (EarthSky, IGN)",
+  "zrodla": [
+   "https://astronomia.ign.es/en/web/guest/geminidas",
+   "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+   "https://diariodeavisos.elespanol.com/canariasenred/viene-una-dana/",
+   "https://diariodeavisos.elespanol.com/2026/12/aemet-dana-canarias-lluvias/",
+   "https://diariodeavisos.elespanol.com/canariasenred/calima-y-lluvia-95/",
+   "https://www.webtenerife.co.uk/blog/2019/06/the-best-places-to-stargaze-in-tenerife/",
+   "https://queverentenerife.es/en/stargazing-teide/",
+   "https://www.volcanoteide.com/en/the_sky_of_teide/stargazing"
+  ],
+  "zdjecie": "Pexels 3903948 Xavier Mestdag (główne); 8738531 Marek Piwnicki",
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-12",
+  "slug": "slonica-tuffi-wyskoczyla-z-kolejki-wiszacej-wuppertal",
+  "temat": "Słonica Tuffi skacze z kolejki wiszącej w Wuppertalu 21.07.1950; fotomontaż, grzywna, Kaiserwagen, ślady Tuffi w mieście",
+  "tag": "Trendy",
+  "kategoria": "ciekawostki",
+  "forma": "scena",
+  "otwarcie": "Wagon rusza, pod podłogą płynie rzeka Wupper, a między ławkami stoi słonica.",
+  "ciekawostka": "Tuffi wyskoczyła z jadącego wagonu do rzeki i skończyła z zadrapaniem; słynne zdjęcie skoku to fotomontaż (zdfheute.de, news.de/dpa).",
+  "zdjecie": "Pexels 20674720 Jakub Zerdzicki (główne); 20677429 Jakub Zerdzicki",
+  "zrodla": [
+   "https://www.zdfheute.de/panorama/tuffi-elefant-wuppertaler-schwebebahn-100.html",
+   "https://www.news.de/reisen-und-leben/858794692/wuppertal-erhaelt-von-zirkusfamilie-album-zum-tuffi-sturz-tourismus-news-der-dpa-aktuell-zu-kommune-verkehr-und-reise/1/",
+   "https://schwebebahn.de/en/neuigkeiten/75-years-of-the-tuffi-jump",
+   "https://www.ingenieur.de/tuffi-wie-der-sprung-des-elefanten-aus-der-schwebebahn-zur-legende-wurde-cf1dc6b5-bd90-4ef7-9967-a34d95f60531/",
+   "https://www.smithsonianmag.com/travel/when-germany-built-a-flying-train-125-years-ago-a-city-coalesced-beneath-it-it-has-moved-royalty-commuters-and-touristsand-one-elephantever-since-180989072/"
+  ],
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-13",
+  "slug": "machu-picchu-bilety-2027-sprzedaz-od-15-grudnia",
+  "temat": "Machu Picchu: sprzedaż biletów na 2027 od 15.12 partiami do 25.12, od 1.01.2027 sprzedaż do 365 dni wcześniej, nowe ceny dla cudzoziemców",
+  "tag": "Kierunki",
+  "kategoria": "newsy",
+  "wariant": "8 Co to dla ciebie",
+  "otwarcie": "We wtorek 15 grudnia 2026 roku Peru otwiera sprzedaż biletów do Machu Picchu na przyszły rok.",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://andina.pe/agencia/noticia-venta-boletos-para-visitar-machu-picchu-2027-comienza-este-15-diciembre-1103129.aspx",
+   "https://andina.pe/agencia/noticia-peru-new-machu-picchu-ticket-system-announced-allowing-bookings-up-to-one-year-ahead-1102681.aspx",
+   "https://elperuano.pe/noticia/310649--machupicchu-venta-de-boletos-de-ingreso-empieza-el-15-de-diciembre-revisa-aqui-el-cronograma",
+   "https://www.infobae.com/peru/2026/12/08/machu-picchu-permitira-comprar-entradas-con-un-ano-de-anticipacion-desde-cuando-estara-disponible-el-nuevo-sistema/",
+   "https://www.infobae.com/america/agencias/2026/12/03/la-visita-a-machu-picchu-costara-163-soles-4861-dolares-a-turistas-extranjeros-en-2027/",
+   "https://elcomercio.pe/peru/cusco/entradas-a-machu-picchu-incrementan-precio-de-los-tickets-desde-el-1-de-enero-del-2027-ultimas-noticia/"
+  ],
+  "zdjecie": "Pexels 5503219 Mike van Schoonderwalt (główne); 4835354 Viajante Dibujero",
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-14",
+  "slug": "luksor-grobowiec-teti-nefera-obok-swiatyni-hatszepsut",
+  "temat": "Luksor: misja SCA i Fundacji Zahiego Hawassa odkryła w Asasif grobowiec namiestnika Teti Nefera z XVII dynastii (ogłoszenie 12.12.2026), meble, urny kanopskie; polska misja przy świątyni Hatszepsut",
+  "tag": "Odkrycia",
+  "kategoria": "newsy",
+  "wariant": "5 Oś czasu",
+  "otwarcie": "Egipscy archeolodzy ogłosili w sobotę 12 grudnia odkrycie grobowca",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585714",
+   "https://www.egypttoday.com/Article/4/151096/Complete-3-500-Year-Old-Tomb-of-Teti-Nefer-Discovered",
+   "https://dailynewsegypt.com/2026/12/12/egypt-discovers-intact-3500-year-old-tomb-of-17th-dynasty-official-in-luxor/",
+   "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/",
+   "https://exploreluxor.org/tomb-of-teti-nefer/",
+   "https://dzieje.pl/dziedzictwo-kulturowe/kolejna-czesc-swiatyni-hatszepsut-udostepniona-dla-turystow"
+  ],
+  "zdjecie": "Pexels 18934706 AXP Photography (główne); 29487501 hayriyenur",
+  "tryb": "AUTO",
+  "afiliacja": {
+   "partner": "getyourguide",
+   "q": "Luxor Hatshepsut Temple",
+   "cmp": "www_luksor_grobowiec_teti_nefera_obok_swiatyni_hatszepsut"
   },
-  {
-    "data": "2026-12-07",
-    "slug": "nowe-trasy-z-polski-zima-2026-27-gdansk-prowadzi",
-    "temat": "44 nowe trasy Ryanaira i Wizz Aira z Polski, zima 2026/27",
-    "tag": "Loty",
-    "zrodla": [
-      "https://jakdofrune.pl/aktualnosci/nowe-trasy-z-polski-zima-2026-2027-pelna-lista/",
-      "https://www.wroclaw.pl/komunikacja/rozklad-lotow-z-wroclawia-zimowy-2026-2027-nowosci-ceny",
-      "https://www.tanie-loty.com.pl/czytelnia/city-break/zima-z-lotniska-katowice-nowe-loty-neapol-turyn-egipt-2026-2027/"
-    ],
-    "tryb": "PR"
+  "aktualizacja": "2026-12-14: przepisany według kroku 2a (źródła poza narracją, 600+ słów), karta partnerska GetYourGuide"
+ },
+ {
+  "data": "2026-12-14",
+  "slug": "meghalaya-zywe-mosty-z-korzeni-nongriat-indie",
+  "temat": "Indie, Meghalaya: żywe mosty z korzeni figowca (Nongriat, Sohra), zgłoszone do UNESCO",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "oś czasu",
+  "otwarcie": "Rok zerowy wygląda niepozornie.",
+  "ciekawostka": "W badaniu Ludwiga i in. (Scientific Reports, 2019) jeden z mostów po 66 latach wciąż nie był w pełni gotowy; przysłowie Khasi zabrania młodym sadzić figowce (eTropic 2025).",
+  "zrodla": [
+   "https://www.nature.com/articles/s41598-019-48652-w",
+   "https://www.tum.de/en/news-and-events/all-news/press-releases/details/35782",
+   "https://journals.jcu.edu.au/index.php/etropic/article/download/4139/3913/10067",
+   "https://www.cca.qc.ca/en/articles/100326/siej-jri-bramon-and-other-plants",
+   "https://www.meghalayatourism.in/explore/destinations/by-region/khasi-hills/nongriat/",
+   "https://en.wikipedia.org/wiki/Cherrapunji",
+   "https://themeghalayanexpress.com/world-heritage-status-review-for-living-root-bridges-in-2027/"
+  ],
+  "zdjecie": [
+   "Pexels 27820314 Pushkar Sarkar (główne)",
+   "5036291 Shobhit Bajpai",
+   "12233686 Nitesh Mehera",
+   "38488599 Sruthik Koneti"
+  ],
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-14",
+  "slug": "teide-teneryfa-park-narodowy-wulkan-gwiazdy-kolejka",
+  "temat": "Park Narodowy Teide na Teneryfie: wulkan, legenda Guanczów, gwiazdy, kolejka, dojazd z Polski",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "liczba-szok",
+  "otwarcie": "Siedem i pół kilometra.",
+  "ciekawostka": "Od dna oceanu Teide mierzy ok. 7500 m i uchodzi za trzecią najwyższą budowlę wulkaniczną na Ziemi (UNESCO).",
+  "zrodla": [
+   "https://whc.unesco.org/en/list/1258",
+   "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/teide/historia.html",
+   "https://www.webtenerife.co.uk/tenerife/the-island/geology/erupciones-históricas/",
+   "https://www.tenerifeon.es/en/routes/hiking/sa-pnt-03-sendero-accesible-roques-de-garcia",
+   "https://www.pasazer.com/news/470913/lot,mniej,lotow,na,teneryfe,polaczenie,wystartuje,dopiero,na,swieta.html"
+  ],
+  "afiliacja": {
+   "partner": "getyourguide",
+   "q": "Mount Teide sunset stargazing",
+   "cmp": "www_teide_teneryfa_park_narodowy_wulkan_gwiazdy_kolejka"
   },
-  {
-    "data": "2026-12-07",
-    "slug": "lotnisko-wroclaw-rekordowy-listopad-2026-360-tysiecy-pasazerow",
-    "temat": "Rekordowy listopad 2026 na lotnisku Wrocław: 360 334 pasażerów",
-    "tag": "Trendy",
-    "zrodla": [
-      "https://wroclife.pl/pl/artykul/8803/rekordowy-listopad-i-ponad-56-mln-pasazerow-od-poczatku-roku/",
-      "https://wroclaw.tvp.pl/96851733/port-lotniczy-wroclaw-z-rekordem-w-listopadzie-odprawiono-ponad-360-tys-pasazerow"
-    ],
-    "tryb": "PR"
+  "tryb": "PR"
+ },
+ {
+  "data": "2026-12-14",
+  "slug": "disneyland-paris-czy-tropical-islands-dwa-parki-dla-polakow",
+  "temat": "Porównanie: Disneyland Paris (Disney Adventure World, World of Frozen) i Tropical Islands pod Berlinem",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "porównanie",
+  "otwarcie": "Zamek Śpiącej Królewny pod Paryżem i plaża z palmami pod dachem",
+  "ciekawostka": "Tropical Islands mieści się w hangarze zbudowanym dla sterowca CL160, który nigdy nie powstał (tropical-islands.de, Designing Buildings Wiki).",
+  "zrodla": [
+   "https://thewaltdisneycompany.com/news/disneyland-paris-adventure-world-opening/",
+   "https://www.nbcnewyork.com/news/national-international/disney-world-of-frozen-paris-park/6482932/",
+   "https://www.bonjour-ratp.fr/en/gares/marne-la-vallee-chessy/",
+   "https://www.tropical-islands.de/en/press/company-profile/",
+   "https://tropical-islands.de/en/planen-sie-ihren-besuch/relevante-informationen/anfahrt"
+  ],
+  "afiliacja": {
+   "partner": "getyourguide",
+   "q": "Disneyland Paris tickets",
+   "cmp": "www_disneyland_paris_czy_tropical_islands_dwa_parki_dla_polakow"
   },
-  {
-    "data": "2026-12-07",
-    "slug": "oplata-turystyczna-2027-amsterdam-16-proc-wieden-8-proc",
-    "temat": "Opłaty turystyczne 2027: Amsterdam 12→16% od 1.01, Wiedeń 5→8% od 1.07",
-    "tag": "Formalności",
-    "zrodla": [
-      "https://turystyka.wp.pl/amsterdam-podnosi-podatek-turystyczny-tyle-zaplaca-turysci-od-2027-r-7351635916072992a",
-      "https://bezprawnik.pl/koniec-taniego-zwiedzania-europy-od-2027-r-zaplacisz-nawet-za-sam-nocleg-w-miescie/",
-      "https://ttgpolska.pl/turystyka-w-europie-w-2027-roku-nowe-oplaty-przepisy-i-kierunki-rozwoju/"
-    ],
-    "tryb": "AUTO"
+  "tryb": "PR"
+ },
+ {
+  "data": "2026-12-15",
+  "slug": "denali-alaska-most-pretty-rocks-autobusy-cala-droga-2027",
+  "temat": "Denali (Alaska): most Pretty Rocks za ok. 230 mln USD, pełna obsługa autobusowa drogi parkowej w 2027, rezerwacje na lato 2027 od 1.12.2026, Eielson zamknięty od 2027",
+  "tag": "Natura",
+  "kategoria": "newsy",
+  "wariant": "1 Przewodnik",
+  "otwarcie": "Droga przez Park Narodowy Denali na Alasce, odcięta osuwiskiem w sierpniu 2021 roku, ma latem 2027 znów dojść do swojego końca.",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://www.nps.gov/dena/learn/news/pretty-rocks-bridge-complete-090226.htm",
+   "https://www.nps.gov/dena/planyourvisit/conditions.htm",
+   "https://www.nps.gov/dena/planyourvisit/basicinfo.htm",
+   "https://www.nps.gov/dena/planyourvisit/kennels.htm",
+   "https://www.nps.gov/dena/blogs/august-28-2026.htm",
+   "https://alaskapublic.org/news/outdoors/2026-09-04/with-pretty-rocks-bridge-completed-full-road-use-in-alaskas-denali-national-park-set-to-resume",
+   "https://www.travelalaska.com/explore-alaska/articles/denali-national-park-road-reopening-2027-what-visitors-need-know",
+   "https://www.afar.com/magazine/denali-national-parks-only-road-to-fully-reopen"
+  ],
+  "zdjecie": "Pexels 14929764 Dean Chen (główne); 20420758 Lindsey Willard",
+  "afiliacja": {
+   "partner": "brak",
+   "powod": "news o drodze i rezerwacjach w parku, bez atrakcji do zarezerwowania u partnera"
   },
-  {
-    "data": "2026-12-07",
-    "slug": "skad-pochodzi-swiety-mikolaj-korvatunturi-rovaniemi-jak-dojechac",
-    "temat": "Skąd pochodzi Św. Mikołaj: Korvatunturi, Rovaniemi i jak tam dolecieć",
-    "tag": "Kierunki",
-    "zrodla": [
-      "https://www.visitrovaniemi.fi/love/santa-claus-magic-of-christmas/",
-      "https://www.lifeinlapland.com/lapland-travel-tips/real-home-santa-korvatunturi.html",
-      "https://tueuropa.pl/blog/2750/wizyta-u-sw-mikolaja-adres-jak-dojechac-z-polski-i-ile-kosztuje-taka-wycieczka",
-      "https://halotu.polsat.pl/styl-zycia/news-mozesz-spac-w-hotelu-z-lodu-i-spotkac-swietego-mikolaja-loty,nId,23567547",
-      "https://turcjatravel.pl/bazylika-sw-mikolaja-w-demre-historia-i-zwiedzanie/"
-    ],
-    "tryb": "AUTO"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-15",
+  "slug": "swieta-w-tropikach-koledy-od-wrzesnia-junkanoo-wigilia-na-plazy",
+  "temat": "Święta w tropikach: Filipiny (sezon od 1 września, parol, Giant Lantern Festival, Simbang Gabi), Junkanoo na Bahamach (26.12 i 1.01, UNESCO 2023), Australia (grill, Carols by Candlelight od 1938)",
+  "tag": "Zwyczaje",
+  "kategoria": "ciekawostki",
+  "forma": "trzy rzeczy",
+  "otwarcie": "Choinka stoi w salonie od września, a kolędy lecą w radiu, kiedy w Polsce jeszcze kopie się ziemniaki.",
+  "ciekawostka": "Filipiny świętują Boże Narodzenie ponad cztery miesiące, od 1 września",
+  "zrodla": [
+   "https://www.cnbc.com/2021/12/21/philippines-the-longest-christmas-celebrations-in-the-world-.html",
+   "https://ich.unesco.org/en/decisions/18.COM/8.B.22",
+   "https://bahamas.gov.bs/wps/wcm/connect/MOF_Content/internet/The+Government/Residents/Culture/Junkanoo",
+   "https://carols.visionaustralia.org/about-us/our-history"
+  ],
+  "zdjecie": "Pexels 9523768 Karen Laårk Boshoff (główne); 36740657 Ryan Verances",
+  "afiliacja": {
+   "partner": "brak",
+   "powod": "zwyczaje w kilku krajach, bez jednego miejsca do zarezerwowania"
   },
-  {
-    "data": "2026-12-07",
-    "slug": "sapporo-snow-festival-2027-4-11-lutego-rzezby-sniegu-i-lodu",
-    "temat": "Sapporo Snow Festival 2027: 4-11 lutego, trzy lokalizacje, historia i praktyczne wskazówki",
-    "tag": "Kierunki",
-    "zrodla": [
-      "https://www.snowfes.com/",
-      "https://www.sapporo.travel/en/event/event-list/?cssn%5B%5D=m-02",
-      "https://www.japan-guide.com/e/e5311.html",
-      "https://travelbinger.com/sapporo-snow-festival-returns-february-4-to-11-2027-with-giant-sculptures-and-glowing-ice",
-      "https://blog.wego.com/sapporo-snow-festival/"
-    ],
-    "tryb": "AUTO"
+  "tryb": "Wojtek w rozmowie"
+ },
+ {
+  "data": "2026-12-15",
+  "slug": "peru-ferrocarril-central-4781-m-polak-malinowski-najwyzsza-kolej",
+  "temat": "Ferrocarril Central Andino w Peru: stacja Galera 4781 m, Ticlio 4818 m, linia wytyczona przez polskiego inżyniera Ernesta Malinowskiego, ponad sto lat najwyższa kolej świata",
+  "tag": "Trendy",
+  "kategoria": "ciekawostki",
+  "forma": "pytanie",
+  "otwarcie": "Jak wciągnąć pociąg na wysokość, na której człowiekowi brakuje tchu, i to w XIX wieku?",
+  "ciekawostka": "Stacja Galera w Peru leży na 4781 m n.p.m., a kolej z Limy zaprojektował i nadzorował Polak Ernest Malinowski; przez ponad sto lat była najwyższą koleją świata (potwierdzone w 3 źródłach)",
+  "zrodla": [
+   "https://en.wikipedia.org/wiki/Ferrocarril_Central_Andino",
+   "https://en.wikipedia.org/wiki/Ernest_Malinowski",
+   "https://polonika.pl/en/polonik-tygodnia/centralna-kolej-transandyjska",
+   "https://larepublica.pe/mundo/2026/05/02/el-tren-que-atraviesa-69-tuneles-y-58-puentes-para-subir-a-la-estacion-mas-alta-de-sudamerica-a-casi-5000-metros-en-los-andes-126514"
+  ],
+  "zdjecie": "Pexels 16975510 Braulio Espinoza Sánchez (główne); 36974146 Joshuan Barboza",
+  "afiliacja": {
+   "partner": "brak",
+   "powod": "kolej w Andach bez rezerwowalnej atrakcji GetYourGuide"
   },
-  {
-    "data": "2026-12-08",
-    "slug": "etias-nie-ruszy-w-2026-komisja-liczy-na-2027-oplata-20-euro",
-    "temat": "ETIAS nie ruszy w 2026: Komisja Europejska liczy na 2027, opłata 20 euro",
-    "tag": "Formalności",
-    "kategoria": "newsy",
-    "zrodla": [
-      "https://www.euronews.com/2026/11/30/planning-a-european-holiday-in-2027-these-are-the-new-travel-rules-and-taxes-to-know-about",
-      "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
-      "https://www.government.nl/topics/holidays-and-travels/etias",
-      "https://rynek-turystyczny.pl/artykul/58702/nowe-granice-europy-ees-juz-dziala-etias-nadchodzi/"
-    ],
-    "zdjecie": "Pexels 29402986, Marta Branco",
-    "tryb": "TEST-RĘCZNY"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-16",
+  "slug": "nara-on-matsuri-2026-pochod-1000-osob-50-koni",
+  "temat": "Nara (Japonia): 891. festiwal Kasuga Wakamiya On-Matsuri 15-18.12.2026, pochód ok. 1000 osób i 50 koni 17.12, nocny rytuał w ciemności, program i dojazd",
+  "tag": "Kierunki",
+  "kategoria": "newsy",
+  "wariant": "9 Program",
+  "forma": "",
+  "otwarcie": "Festiwal On-Matsuri w Narze rozpoczął się we wtorek 15 grudnia 2026 roku i potrwa do piątku 18 grudnia.",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://onmatsuri.kasugataisha.or.jp/gyouji/",
+   "https://onmatsuri.kasugataisha.or.jp/owatarishiki/",
+   "https://onmatsuri.kasugataisha.or.jp/otabisyosai/",
+   "https://onmatsuri.kasugataisha.or.jp/wakamiya/",
+   "https://narashikanko.or.jp/feature/onmatsuri",
+   "https://yamatoji.nara-kankou.or.jp/01shaji/01jinja/01north_area/kasugataisha/event/w5wbr6xzmy/",
+   "https://narashikanko.or.jp/en/feature/world-heritage",
+   "https://www.kansai-airport.or.jp/en/node/22026"
+  ],
+  "zdjecie": "Pexels 31569902 Francesco Albanese (główne); 30670640 Sheldon Li",
+  "afiliacja": null,
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-16",
+  "slug": "jezioro-kaindy-kazachstan-zatopiony-las-trzesienie-ziemi",
+  "temat": "Jezioro Kaindy (Kazachstan): zatopiony las świerków i spór o datę powstania (1911 kontra 1889)",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "mit kontra fakt",
+  "otwarcie": "Pod powierzchnią jeziora Kaindy stoi las.",
+  "ciekawostka": "Słoje zatopionych świerków wskazują, że jezioro powstało po 1888 i przed 1898 r., być może przez trzęsienie z 1889 r., a nie 1911 (Miramont i in., Natural Hazards 2025, ideas.repec.org).",
+  "zdjecie": [
+   "Pexels 34635345 Mohd Atir (główne)",
+   "39859807 Necip Duman",
+   "7597908 Erke Baytokaeva",
+   "39859358 Necip Duman",
+   "33452167 Naimish Verma (karta partnerska)"
+  ],
+  "zrodla": [
+   "https://en.wikipedia.org/wiki/Lake_Kaindy",
+   "https://ideas.repec.org/a/spr/nathaz/v121y2025i3d10.1007_s11069-024-06927-0.html",
+   "https://en.wikipedia.org/wiki/1911_Kebin_earthquake",
+   "https://www.discoverwildlife.com/trees/lake-kaindy-kazakhstan",
+   "https://www.iflscience.com/kaindy-lake-the-eerie-underwater-forest-in-the-tian-shan-mountains-82494",
+   "https://uvu.kz/en/guides/kaindy-lake/",
+   "https://about-kazakhstan.com/kolsai-lakes/",
+   "https://pressoffice.lot.com/460214-from-the-tian-shan-mountains-to-the-steppes-of-asia-lot-polish-airlines-launches-flights-to-almaty"
+  ],
+  "afiliacja": {
+   "partner": "getyourguide",
+   "q": "Kaindy Lake Almaty",
+   "cmp": "www_jezioro_kaindy_kazachstan_zatopiony_las_trzesienie_ziemi"
   },
-  {
-    "data": "2026-12-08",
-    "slug": "islandia-komary-pierwszy-raz-w-historii-wstazka-z-winem",
-    "temat": "Islandia i pierwsze komary w historii (Culiseta annulata, Kjós, październik 2025)",
-    "tag": "Natura",
-    "kategoria": "ciekawostki",
-    "forma": "scena",
-    "otwarcie": "Wyobraź sobie kraj z jeziorami",
-    "ciekawostka": "Komary złapano na wstążce nasączonej winem; wcześniej tylko jeden okaz w samolocie w 1986 roku",
-    "zrodla": [
-      "https://www.sciencenews.org/article/mosquitoes-iceland-survive-winter",
-      "https://www.opb.org/article/2025/10/23/mosquitoes-appear-in-iceland-for-the-first-time/",
-      "https://www.livescience.com/animals/mosquitos/are-there-any-countries-with-no-mosquitoes",
-      "https://www.snopes.com/fact-check/no-mosquitoes-in-iceland/",
-      "https://unric.org/en/the-last-mosquito-free-bastion-has-fallen/",
-      "https://en.wikipedia.org/wiki/M%C3%BDvatn"
-    ],
-    "zdjecie": "Pexels 32806186, Oliver Wagenblatt",
-    "tryb": "TEST-RĘCZNY"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-17",
+  "slug": "newgrange-przesilenie-zimowe-2026-slonce-w-grobowcu-transmisja",
+  "temat": "Newgrange (Irlandia): przesilenie zimowe 18-22.12.2026, loteria 38 osób z 34 263 zgłoszeń, transmisja OPW 21.12 o 8:40 (9:40 w Polsce), dojazd i zwiedzanie zimą",
+  "tag": "Natura",
+  "kategoria": "newsy",
+  "wariant": "4 Kluczowe liczby",
+  "forma": "",
+  "otwarcie": "Od piątku 18 do wtorku 22 grudnia 2026 roku wschodzące słońce ma szansę wejść do wnętrza Newgrange",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://heritageireland.ie/visit/newgrange-winter-solstice/",
+   "https://heritageireland.ie/visit/places-to-visit/bru-na-boinne-visitor-centre-newgrange-knowth-and-dowth/",
+   "https://droghedalife.com/newgrange-winter-solstice-lottery-2026/",
+   "https://www.irishamerica.com/2026/12/watch-the-winter-solstice-live-from-irish-heritage-site-without-leaving-your-home/",
+   "https://museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Irish-Antiquities-Articles/The-Winter-solstice-at-Newgrange",
+   "https://en.wikipedia.org/wiki/Newgrange",
+   "https://www.myirishcousin.com/blog/newgrange-winter-solstice"
+  ],
+  "zdjecie": "Pexels 29508354 Phil Evenden (główne); 37786260 Anna Lupa",
+  "afiliacja": {
+   "partner": "brak",
+   "powod": "bramka p. 4: w wyszukiwaniu potwierdzono tylko jedną konkretną wycieczkę z Newgrange (wymagane 3)"
   },
-  {
-    "data": "2026-12-08",
-    "slug": "gasadalur-wyspy-owcze-wies-wodospad-do-oceanu-tunel",
-    "temat": "Gásadalur (Wyspy Owcze): wieś, tunel, wodospad Múlafossur i okolica Vágar",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "oś czasu",
-    "otwarcie": "Listonosz szedł górą",
-    "ciekawostka": "Nazwa 'dolina gęsi', schody w skale z 1940, jezioro Sørvágsvatn jak nad oceanem",
-    "zrodla": [
-      "https://en.wikipedia.org/wiki/G%C3%A1sadalur",
-      "https://atlasobscura.com/places/gasadalur-village-2",
-      "https://visitfaroeislands.com/en/whatson/places/place/gasadalur0",
-      "https://en.wikipedia.org/wiki/G%C3%A1sadalstunnilin",
-      "https://en.wikipedia.org/wiki/V%C3%A1gar",
-      "https://en.wikipedia.org/wiki/V%C3%A1gar_Airport",
-      "https://en.wikipedia.org/wiki/Mykines,_Faroe_Islands"
-    ],
-    "zdjecie": "Pexels 15773846 Marco Casella; 14481699 Marco Casella; 38755609 Rino Adamo; 2581847 Tomáš Malík",
-    "tryb": "TEST-RĘCZNY"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-17",
+  "slug": "parowozy-furka-wietnam-powrot-do-szwajcarii-1990",
+  "temat": "Parowozy zębate z kolei Furka: sprzedane w 1947 do Indochin, odzyskane z Wietnamu w 1990; składany most Steffenbach",
+  "tag": "Trendy",
+  "kategoria": "ciekawostki",
+  "forma": "mini-reportaż",
+  "otwarcie": "Sierpień 1990 roku, środkowy Wietnam, godziny po północy.",
+  "ciekawostka": "Statek z parowozami wypłynął 20.09.1990 jako enerdowski i zmienił banderę na morzu po zjednoczeniu Niemiec (DFB, Back to Switzerland); most Steffenbach jest co jesień składany przed lawinami (gourmetmedia.ch, geoblog.ch).",
+  "zrodla": [
+   "https://www.dfb.ch/en/stories/backtoswitzerland",
+   "https://www.dfb.ch/en/stories/lok-1-geschichte",
+   "https://en.wikipedia.org/wiki/Furka_Steam_Railway",
+   "https://en.wikipedia.org/wiki/Furka_Oberalp_Railway",
+   "https://gourmetmedia.ch/artikel/seit-30-jahren-befahren-historische-zuege-die-furka-bergstrecke",
+   "https://geoblog.ch/854-steffenbachtobel/"
+  ],
+  "zdjecie": {
+   "id": 36206780,
+   "fotograf": "Oskar Gross",
+   "w_tresci": {
+    "id": 6617613,
+    "fotograf": "Nam Phong Bùi"
+   }
   },
-  {
-    "data": "2026-12-08",
-    "slug": "nowy-rozklad-pkp-intercity-13-grudnia-2026-warszawa-od-17-stycznia",
-    "temat": "Nowy rozkład PKP Intercity od 13.12.2026; przebudowa Warszawy Wschodniej od 17.01.2027",
-    "tag": "Kolej",
-    "kategoria": "newsy",
-    "zrodla": [
-      "https://www.intercity.pl/pl/nowy-sposob-organizacji-polaczen-dalekobieznych-pkp-intercity/",
-      "https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/komunikaty/zmiana-terminu-rozpoczecia-remontu-stacji-warszawa-wschodnia.html",
-      "https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/pkp-intercity:-nowy-rozklad-jazdy-2026/2027-dla-wojewodztwa-dolnoslaskiego.html",
-      "https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/rozklad-jazdy-2026/2027-dla-wojewodztwa-wielkopolskiego.html",
-      "https://naszakolej.gov.pl/aktualnosci/regularnie-i-czesciej-w-grudniu-nowy-rozklad-pkp-intercity/",
-      "https://www.rynek-kolejowy.pl/wiadomosci/pkp-intercity-od-grudnia-59-pociagow-za-granice-sa-spore-zmiany-154844.html",
-      "https://obserwatorlogistyczny.pl/2026/12/01/kolejowa-rewolucja-w-warszawie-pasazerow-czekaja-dwa-lata-utrudnien/"
-    ],
-    "zdjecie": "Pexels 41311300, Angus Duncan",
-    "tryb": "AUTO"
+  "afiliacja": null,
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-18",
+  "slug": "kirgistan-ala-too-resort-otwarcie-47-km-tras-dzyrgalan-sezon-od-5-grudnia",
+  "temat": "Kirgistan: otwarcie pierwszej części kurortu Ala-Too Resort w dolinie Dżyrgałan (1.12.2026), 47 km tras, 6 kolei linowych, 36 chalet, sezon od 5.12, plan 120 km i 12 kolei, dojazd z Karakolu",
+  "tag": "Kierunki",
+  "kategoria": "newsy",
+  "wariant": "10 Region i okolica",
+  "forma": "",
+  "otwarcie": "Kirgistan ma nowy kurort narciarski, który ma działać przez cały rok.",
+  "ciekawostka": "",
+  "zdjecie": "Pexels 15207653 Collab Media (główne); 12077027 Evgeny Kochurov",
+  "zrodla": [
+   "https://www.euronews.com/2026/12/13/kyrgyzstan-expands-mountain-tourism-with-a-new-year-round-ski-resort",
+   "https://timesca.com/kyrgyzstan-opens-first-phase-of-1-3-billion-mountain-resort/",
+   "https://www.rustourismnews.com/2026/12/02/kyrgyzstan-opens-first-phase-of-e1-2-billion-mountain-resort-ahead-of-ski-season/",
+   "https://visitkyrgyzstan.org/destinations/jyrgalan"
+  ],
+  "afiliacja": {
+   "decyzja": "NIE",
+   "powod": "news o otwarciu kurortu, bez aktywności GetYourGuide"
   },
-  {
-    "data": "2026-12-08",
-    "slug": "fly-geyser-nevada-gejzer-z-pomylki-przy-wierceniu",
-    "temat": "Fly Geyser (Nevada): gejzer powstały przez odwierty z 1916 i 1964 roku; Crystal Geyser (Utah)",
-    "tag": "Natura",
-    "kategoria": "ciekawostki",
-    "forma": "mit kontra fakt",
-    "otwarcie": "Kolorowe, parujące kopce na pustyni",
-    "ciekawostka": "Fly Geyser to skutek wierceń z 1964 roku (Burning Man Project, 2016); we wnętrzu kwarc typowy dla gejzerów liczących ok. 10 tys. lat (KUNR, 2018)",
-    "zrodla": [
-      "https://journal.burningman.org/2016/06/news/official-announcements/we-bought-fly-ranch/",
-      "https://travelnevada.com/nevada-magazine/only-in-your-state-fly-geyser/",
-      "https://en.wikipedia.org/wiki/Fly_Geyser",
-      "https://www.kunr.org/energy-and-environment/2018-04-06/fly-geyser-opens-to-public-for-first-time-in-two-decades",
-      "https://www.snopes.com/fact-check/fly-geyser/",
-      "https://www.visitrenotahoe.com/articles/fly-geyser-one-of-nevadas-little-surprises",
-      "https://geology.utah.gov/map-pub/survey-notes/geosights/crystal-geyser/",
-      "https://travelnevada.com/event/fly-ranch-nature-walks/"
-    ],
-    "zdjecie": "Pexels 9857650, Michael Herren; 20861561 Robert Schrader",
-    "tryb": "AUTO"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-18",
+  "slug": "jaskinia-postojna-slowenia-zywe-jaselka-zamek-predjama",
+  "temat": "Jaskinia Postojna i zamek Predjama (Słowenia): pociąg pod ziemią, żywe jasełka 25-30.12.2026, 24 120 m korytarzy, zamek w 123-metrowej ścianie, dojazd",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "wariant": "Miejsce w liczbach + oś czasu + mapka-schemat",
+  "forma": "scena",
+  "otwarcie": "Pociąg wjeżdża w skałę i przez 3,5 kilometra nie widać nieba.",
+  "ciekawostka": "Zamek Predjama stoi w połowie 123-metrowej ściany klifu i ma ponad 35 m wysokości (Guinness World Records); legenda o śmierci Erazma w toalecie jest niepotwierdzona, kronikarz Unrest pisał o pocisku z broni ręcznej (potwierdzone w 3 źródłach)",
+  "zrodla": [
+   "https://www.postojnska-jama.eu/en/postojna-cave/the-living-nativity-in-postojna-cave",
+   "https://www.postojnska-jama.eu/en/information/how-to-reach-us/",
+   "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/6499-postojna-cave-marks-almost-200-years-but-offers-new-stories",
+   "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/5812-postojna-cave-longer-by-3-5-km",
+   "https://www.slovenia.info/en/business/trade-news/8746-in-the-land-of-baby-dragons",
+   "https://www.slovenia.info/en/stories/200-years-of-cave-tourism-for-postojna-cave",
+   "https://www.guinnessworldrecords.com/world-records/113417-largest-cave-castle",
+   "https://en.wikipedia.org/wiki/Predjama_Castle",
+   "https://rtvslo.si/news-in-english/predjama-castle-the-largest-cave-castle-in-the-world/449172",
+   "https://www.showcaves.com/english/si/showcaves/PredjamskiGrad.html"
+  ],
+  "zdjecie": "Pexels 35391002 Carlo Giovanni Ghiardelli (główne); 39890144 Fábio Rocha; 6594360 detait",
+  "afiliacja": {
+   "partner": "brak",
+   "powod": "nie sprawdzano aktywności GetYourGuide: w tym uruchomieniu nie było dostępu do serwisu; brak karty"
   },
-  {
-    "data": "2026-12-09",
-    "slug": "hallstatt-austria-740-mieszkancow-milion-turystow-kopalnia-soli",
-    "temat": "Hallstatt (Austria): 740 mieszkańców i 1,2 mln odwiedzających w 2019 r., najstarsza kopalnia soli, kostnica z malowanymi czaszkami, kopia w Chinach, ograniczenia ruchu turystycznego",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "liczba-szok",
-    "otwarcie": "Na jednego mieszkańca Hallstatt",
-    "ciekawostka": "Ostatnią czaszkę dołożono do kostnicy w 1995 r. (Atlas Obscura/Slate); 610 z ok. 1200 czaszek jest malowanych (Salzkammergut.at)",
-    "zrodla": [
-      "https://www.salzwelten.at/en/hallstatt/mine/history/",
-      "https://www.salzwelten.at/en/hallstatt/prices-opening-times/",
-      "https://www.salzkammergut.at/en/oesterreich-poi/detail/400341/beinhaus-in-der-michaelskapelle.html",
-      "https://www.nhm-wien.ac.at/hallstatt/en/burial_site/discovery/early_excavations",
-      "https://theparliamentmagazine.eu/news/article/paradise-lost-how-overtourism-is-changing-europes-holiday-destinations",
-      "https://www.nbcnews.com/news/world/hallstatt-austrian-village-protests-tourism-rcna102096",
-      "https://www.npr.org/transcripts/795660984",
-      "https://www.rferl.org/a/24604310.html"
-    ],
-    "zdjecie": "Pexels 356807 Daniel Frank; 34923450 Ilya B; 10777098 Onkel Ramirez",
-    "tryb": "RĘCZNIE (na prośbę właściciela)"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-19",
+  "slug": "tarragona-muzeum-archeologiczne-otwarte-po-8-latach-wstep-bezplatny-do-6-stycznia",
+  "temat": "Tarragona: Narodowe Muzeum Archeologiczne (MNAT) otwarte 4.12.2026 po 8 latach remontu, 1050 eksponatów, wstęp bezpłatny do 6.01.2027 z rezerwacją",
+  "tag": "Odkrycia",
+  "kategoria": "newsy",
+  "wariant": "3 Pytania i odpowiedzi",
+  "forma": "",
+  "otwarcie": "Narodowe Muzeum Archeologiczne w Tarragonie (MNAT) znów przyjmuje zwiedzających.",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://www.diaridetarragona.com/tarragona/273343/mnat-vuelve-casa-4-diciembre-reabre-edificio-placa-rei.html",
+   "https://www.diaridetarragona.com/tarragona/277438/historico-museu-arqueologic-tarragona-vuelve-casa.html",
+   "https://en.ara.cat/culture/tarragona-rediscovers-its-origins_1_5932657.html",
+   "https://www.diarimes.com/ca/tarragona/261204/museu-arqueologic-tarraco-reobre-vuit-anys-despres-amb-nova-mirada-deu-segles-d-historia_245778.html",
+   "https://www.travelerstoday.com/articles/61584/20261203/tarragonas-roman-museum-reopens-placa-del-rei-after-eight-years-free-entry-until-epiphany.htm"
+  ],
+  "zdjecie": "Pexels 6113162 Santiago Boada (główne); 35709176 Magda Ehlers",
+  "afiliacja": {
+   "partner": "brak",
+   "powod": "nie sprawdzano GetYourGuide w tym uruchomieniu; brak karty"
   },
-  {
-    "data": "2026-12-09",
-    "slug": "guggenheim-abu-dhabi-otwarcie-11-grudnia-2026-88-metrowe-stozki-gehry",
-    "temat": "Guggenheim Abu Dhabi otwiera się 11.12.2026 na Saadiyat: stożki Gehry'ego do 88 m, 11 600 m2 galerii, bilet Dh70",
-    "tag": "Kierunki",
-    "kategoria": "newsy",
-    "wariant": "4 Kluczowe liczby",
-    "forma": "",
-    "otwarcie": "W piątek 11 grudnia 2026 roku dla zwiedzających otwiera się Guggenheim Abu Dhabi",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-and-tourism-abu-dhabi-announces-opening-of-guggenheim-abu-dhabi-on-11-december-2026/",
-      "https://www.thenationalnews.com/arts-culture/art-design/2026/09/18/guggenheim-abu-dhabi-tickets-go-on-sale-with-prices-revealed/",
-      "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-tickets-sale-ahead-december-11-opening",
-      "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-collection-500-artists-from-over-80-countries",
-      "https://gulfnews.com/uae/guggenheim-abu-dhabi-opening-date-ticket-prices-artists-and-all-you-need-to-know-1.500681249"
-    ],
-    "zdjecie": "Pexels 28448972 Sergey Guk; 39648675 Sergei Gussev",
-    "tryb": "AUTO"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-19",
+  "slug": "noc-rzodkiewek-oaxaca-23-grudnia-10-ton-rzodkiewek-konkurs-od-1897",
+  "temat": "Noche de Rábanos w Oaxace: konkurs rzeźb z rzodkiewek od 1897 roku, ok. 10 ton rzodkiewek, 23 grudnia",
+  "tag": "Trendy",
+  "kategoria": "ciekawostki",
+  "wariant": "",
+  "forma": "liczba-szok",
+  "otwarcie": "Dziesięć ton rzodkiewek rośnie co roku na jednym polu po to, żeby w ciągu jednego wieczoru zamienić się w szopki, katedry i sceny z życia miasta.",
+  "ciekawostka": "Konkurs rzeźb z rzodkiewek w Oaxace ogłoszono w 1897 roku (Smithsonian, México Desconocido, Mexico News Daily); rzodkiewki rosną na wyznaczonym polu, ok. 10 ton w sezonie (Smithsonian).",
+  "zrodla": [
+   "https://www.smithsonianmag.com/travel/why-radish-carving-has-become-popular-holiday-event-oaxaca-180971096/",
+   "https://www.mexicodesconocido.com.mx/noche-de-rabanos-oaxaca-tradicion-diciembre.html",
+   "https://mexiconewsdaily.com/news/christmas-in-oaxaca-means-its-time-for-radishes"
+  ],
+  "afiliacja": {
+   "decyzja": "NIE"
   },
-  {
-    "data": "2026-12-09",
-    "slug": "matera-sassi-z-hanby-wloch-na-liste-unesco",
-    "temat": "Matera (Basilicata): Sassi od osad neolitycznych przez wysiedlenie 1952 r. i wpis na UNESCO 9.12.1993 po ESK 2019; Palombaro Lungo, filmy (Pasolini, Pasja, Bond), Park Murgia, żywa szopka 2026/27, dojazd z Bari",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "pytanie",
-    "otwarcie": "Czy da się w ciągu jednego pokolenia",
-    "ciekawostka": "Most, z którego skacze Bond w 'Nie czas umierać', jest w Gravinie in Puglia, nie w Materze (The James Bond Dossier); pod Piazza Vittorio Veneto jest cysterna na ponad 5 mln litrów (Matera Welcome)",
-    "zrodla": [
-      "https://www.italia.it/en/basilicata/matera/guide-history-facts",
-      "https://sassidimatera.it/en/history-curiosities-of-matera/",
-      "https://pshares.org/blog/the-sociopolitical-impact-of-christ-stopped-at-eboli/",
-      "https://www.materawelcome.it/en/luogo/palombaro-lungo",
-      "https://www.thejamesbonddossier.com/films/no-time-to-die/locations/italy.htm",
-      "https://www.italia.it/en/basilicata/murgia-materana-park",
-      "https://www.presepematera.it/",
-      "https://siviaggia.it/notizie/natale-basilicata-2026/611431/",
-      "https://climatestotravel.com/climate/italy/matera"
-    ],
-    "zdjecie": "Pexels 30417073 AXP Photography; 12464265 K 8; 16830273 David Pryke",
-    "tryb": "RĘCZNIE (na prośbę właściciela)"
+  "zdjecie": {
+   "id": 14815836,
+   "fotograf": "Jhovani Morales",
+   "w_tresci": {
+    "id": 4328201,
+    "fotograf": "Laura McCormac"
+   }
   },
-  {
-    "data": "2026-12-09",
-    "slug": "lencois-maranhenses-brazylia-wydmy-laguny-ryby-pod-piaskiem",
-    "temat": "Lençóis Maranhenses (Maranhão, Brazylia): dekret 1981, UNESCO lipiec 2024, laguny na wydmach, ryba wolf fish uśpiona w błocie, kalendarz poziomu wody, dojazd przez São Luís i Barreirinhas",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "porównanie",
-    "otwarcie": "Ten sam fragment brazylijskiego wybrzeża w grudniu wygląda jak pustynia",
-    "ciekawostka": "Ryba wolf fish (Hoplias malabaricus) przeczekuje porę suchą uśpiona w wilgotnym błocie pod piaskiem (Smithsonian, Wikipedia); Lagoa do Clone nazwana od telenoweli O Clone (ICMBio)",
-    "zrodla": [
-      "https://www.icmbio.gov.br/parnalencoismaranhenses/visitant-guide.html",
-      "https://www.planalto.gov.br/cCivil_03/Atos/decretos/1981/D86060.html",
-      "https://agenciagov.ebc.com.br/noticias/202407/parque-nacional-dos-lencois-maranhenses-e-reconhecido-como-patrimonio-natural-da-humanidade",
-      "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
-      "https://www.smithsonianmag.com/travel/Lencois-maranhenses-brazil-thousands-clear-blue-lagoons-in-sand-dunes-180951756/",
-      "https://www.livescience.com/planet-earth/rivers-oceans/lencois-maranhenses-brazils-dune-filled-expanse-that-sits-at-the-intersection-of-3-biomes",
-      "https://www.frommers.com/destinations/lencois-maranhenses/",
-      "https://www.bucketlistly.blog/posts/lencois-maranhenses-complete-travel-guide"
-    ],
-    "zdjecie": "Pexels 27688572 Renato Nascimento (główne); 33755553 Laurence FUSCO; 27990187 Glauco de Souza Santos; 39538467 Leandro Bezerra",
-    "tryb": "AUTO"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-20",
+  "slug": "cancun-riviera-maya-swieta-2026-plaze-bez-sargassum-3-mln-gosci",
+  "temat": "Karaiby Meksykańskie na święta: gubernatorka Quintana Roo (11.12.2026) zapewnia o czystych plażach, ok. 3 mln gości, obłożenie >80%, Semar sprząta codziennie 11 plaż; rekordowy rok sargassum, prognoza podobna na 2027",
+  "tag": "Pogoda",
+  "kategoria": "newsy",
+  "wariant": "6 Było i będzie",
+  "forma": "",
+  "otwarcie": "Gubernatorka stanu Quintana Roo Mara Lezama ogłosiła 11 grudnia, że plaże Karaibów Meksykańskich są czyste i wolne od sargassum",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://www.caribjournal.com/2026/12/13/mexican-caribbean-visitors-winter/",
+   "https://grupoanimal.mx/quintana-roo/sociedad/mara-lezama-playas-limpias-sargazo-quintana-roo-3-millones-turistas/",
+   "https://www.excelsior.com.mx/nacional/sargazo-quintana-roo-record-historico-playas-afectadas-2026",
+   "https://www.poresto.com/quintana-roo/2026/10/31/sargazo-quintana-roo-marina-refuerza-limpieza-playas-vacaciones-diciembre.html",
+   "https://grupoanimal.mx/quintana-roo/sociedad/sargazo-cede-norte-quintana-roo-record-recoleccion"
+  ],
+  "zdjecie": "Pexels 8437275 Tellez Erik (główne); 32865198 Karim Hallab",
+  "afiliacja": {
+   "decyzja": "NIE",
+   "powod": "news o plażach i sargassum, brak miejsca kulturalnego"
   },
-  {
-    "data": "2026-12-10",
-    "slug": "zacmienie-slonca-2-sierpnia-2027-luksor-hiszpania-tunezja-noclegi",
-    "temat": "Zaćmienie Słońca 2.08.2027: Luksor 6 min 22 s, Andaluzja do 4 min 48 s (Ceuta), Tunezja, noclegi wyprzedawane; Polska częściowe 23-40%",
-    "tag": "Natura",
-    "kategoria": "newsy",
-    "wariant": "3 Pytania i odpowiedzi",
-    "forma": "",
-    "otwarcie": "Do całkowitego zaćmienia Słońca w poniedziałek 2 sierpnia 2027 roku zostało niespełna osiem miesięcy",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://www.travelweekly.com/Middle-East-Africa-Travel/Insights/luxors-six-minutes-of-darkness-preparing-for-solar-eclipse-tourism-in-egypt",
-      "https://www.itaka.pl/blog/zacmienie-slonca/",
-      "https://eclipses.ign.es/en/eclipse-total-sol-de-2-de-agosto-2027.html",
-      "https://www.euronews.com/2026/08/27/2027-eclipse-sends-prices-soaring-up-to-33129-a-night-in-el-palmar",
-      "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=583060",
-      "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=578553"
-    ],
-    "zdjecie": "Pexels 38993601 Jerry Butler; 18934596 AXP Photography",
-    "tryb": "AUTO"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-21",
+  "slug": "pompeje-insula-occidentalis-otwarty-plac-robot-od-22-grudnia-2026",
+  "temat": "Pompeje: od 22.12.2026 bezpłatne zwiedzanie z przewodnikiem placu robót w Insula Occidentalis (Casa di Marco Fabio Rufo i Casa di Maio Castricio), wtorki 22 i 29.12, 5 i 12.01, godz. 11:00, Vivaticket",
+  "tag": "Kierunki",
+  "kategoria": "newsy",
+  "wariant": "8 Co to dla ciebie",
+  "forma": "",
+  "otwarcie": "Park Archeologiczny w Pompejach od wtorku 22 grudnia wpuszcza zwiedzających na plac robót w Insula Occidentalis",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://www.ansa.it/campania/notizie/2026/12/18/a-pompei-apre-al-pubblico-il-cantiere-dellinsula-occidentalis_9c78f97d-d8bf-428e-b85b-829fe2e82b35.html",
+   "https://www.madeinpompei.it/2026/12/16/il-natale-2026-al-parco-archeologico-di-pompei-tra-cultura-musica-archeologia-e-inclusione/",
+   "https://www.metropolisweb.it/2026/12/18/insula-occidentalis-aprono-i-cantieri-a-pompei-visite-tra-le-domus-a-picco-sul-golfo/",
+   "https://www.sbircialanotizia.it/articoli/2026/12/18/pompei-insula-occidentalis-cantieri-22-dicembre-2026-t8k4w/",
+   "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/",
+   "https://pompeiisites.org/en/visiting-info/regulations-for-visitors/",
+   "https://www.ilpost.it/2026/12/16/rincaro-prezzo-biglietti-musei-2027/",
+   "https://deeparrival.com/news/pompeii-single-ticket-26-euros-30-days-january-1-2027/",
+   "https://www.pompeiiitaly.org/en/blog/naples-to-pompeii-day-trip-guide/",
+   "https://www.pompeionline.net/en/pompeii-info/get-to-pompeii"
+  ],
+  "zdjecie": "Pexels 33289741 Benni Fish (główne); 35663051 Elijah Cobb",
+  "afiliacja": {
+   "decyzja": "NIE",
+   "powod": "wizyty są bezpłatne i tylko przez Vivaticket, wycieczki partnera ich nie obejmują; tekst zawiera zmianę cen"
   },
-  {
-    "data": "2026-12-10",
-    "slug": "port-lockroy-antarktyda-poczta-50-tys-kartek-przez-falklandy",
-    "temat": "Poczta w Port Lockroy na Antarktydzie: baza z 1944, sezon 2025/26 i trasa kartek przez Falklandy",
-    "tag": "Natura",
-    "kategoria": "ciekawostki",
-    "forma": "trzy rzeczy",
-    "otwarcie": "Pięćdziesiąt tysięcy kartek pocztowych w jeden sezon, każda ostemplowana ręcznie na wyspie, na której ludzie mieszkają tylko od listopada do marca.",
-    "ciekawostka": "W sezonie 2025/26 poczta w Port Lockroy przerobiła ok. 50 tys. kartek (366,5 kg); kartka idzie przez Falklandy i RAF Brize Norton 3-6 tygodni (UKAHT, BAT).",
-    "zrodla": [
-      "https://ukaht.org/latest-news/port-lockroy-2026-vital-statistics/",
-      "https://www.britishantarcticterritory.org.uk/blog-port-lockroys-postmaster/",
-      "https://www.pbs.org/wnet/nature/penguin-post-office-port-lockroy-history-timeline/11557"
-    ],
-    "zdjecie": "12909463 Intrepid Travel; w treści 35705734 Jan Tang (Pexels)",
-    "tryb": "AUTO"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-21",
+  "slug": "turcja-zamarzniete-drzwi-samolotu-erzurum-minus-21-stopni",
+  "temat": "Erzurum: drzwi samolotu Pegasus (PC2552, A321neo) zamarzły 19.12.2026 przy -21 stopniach, pasażerowie czekali na rozmrożenie",
+  "tag": "Loty",
+  "kategoria": "newsy",
+  "forma": "",
+  "otwarcie": "Samolot linii Pegasus wylądował w sobotę 19 grudnia w Erzurum na wschodzie Turcji, ale pasażerowie nie mogli z niego wysiąść",
+  "ciekawostka": "",
+  "zrodla": [
+   "https://www.airturkhaber.com/manset/erzurumda-a321in-kapisi-dondu/",
+   "https://havahaber.com/pegasus-ucaginin-kapisi-erzurumda-dondu-yolcular-ucaktan-indirilemedi/",
+   "https://anlatilaninotesi.com.tr/20261220/erzuruma-inen-yolcu-ucaginin-kapisi-eksi-21-derecede-dondu-yolcular-mahsur-kaldi-1111146498.html",
+   "https://btvnovinite.bg/svetut/stud-do-minus-31-gradusa-v-turcija-zamrazna-dori-vratata-na-patnicheski-samolet.html",
+   "https://fakti.bg/world/1113254-minus-31-gradusa-v-turcia-zamrazna-vrata-na-samolet",
+   "https://www.milliyet.com.tr/7718723",
+   "https://www.dha.com.tr/foto-galeri/palandoken-kayak-sezonunu-ayna-ile-acti-2995017",
+   "https://www.airbus.com/en/newsroom/stories/2023-03-a321xlr-programme-completes-second-cold-weather-testing-campaign",
+   "https://amp.cbc.ca/news/canada/newfoundland-labrador/united-179-goose-bay-1.4985858",
+   "https://weather.com/news/news/2019-01-21-united-flight-stuck-14-hours",
+   "https://amp.cbc.ca/news/canada/kitchener-waterloo/cold-weather-waterloo-region-westjet-flight-frozen-cargo-1.4471849"
+  ],
+  "zdjecie": "Pexels 11165120 Zuzanna Musial (główne); 36955715 Kürşad Ç.",
+  "afiliacja": {
+   "decyzja": "NIE",
+   "powod": "news o awarii i opóźnieniu, przeciwwskazanie z bramki p. 3"
   },
-  {
-    "data": "2026-12-11",
-    "slug": "les-3-vallees-sezon-2026-27-karnet-6-dni-w-cenie-5-rabat-grudzien",
-    "temat": "Les 3 Vallées: start sezonu 2026/27, rabaty ok. 10% do 18 XII, karnet 6 dni w cenie 5, Family Flex 310 euro",
-    "tag": "Kierunki",
-    "kategoria": "newsy",
-    "wariant": "6 Było i będzie",
-    "forma": "",
-    "otwarcie": "Francuskie Les 3 Vallées ruszyły z sezonem 2026/27 i według oficjalnej strony obszaru zmieniły zasady sprzedaży karnetów",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://www.les3vallees.com/en/news/skipass-early-december-special-rates",
-      "https://france.fr/en/article/linked-ski-resorts-french-speciality",
-      "https://courchevel.com/en/le-domaine-skiable-des-3-vallees/"
-    ],
-    "zdjecie": "Pexels 37044660 MetaX Studios (główne); 2411714 Michiel",
-    "tryb": "AUTO"
+  "tryb": "na prośbę Wojtka"
+ },
+ {
+  "data": "2026-12-21",
+  "slug": "capillas-de-marmol-chile-marmurowe-jaskinie-jezioro-general-carrera",
+  "temat": "Capillas de Mármol na jeziorze General Carrera (Chile, Patagonia)",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "pytanie",
+  "otwarcie": "Czy da się wpłynąć do wnętrza marmuru?",
+  "ciekawostka": "Marmur grot ma około 300 mln lat, a sanktuarium pomaga naukowcom badać dawne zmiany klimatu (Consejo de Monumentos Nacionales)",
+  "zrodla": [
+   "https://www.monumentos.gob.cl/monumentos/santuarios-de-la-naturaleza/capillas-de-marmol",
+   "https://es.wikipedia.org/wiki/Capilla_de_M%C3%A1rmol",
+   "https://chileestuyo.cl/catedrales-de-marmol-carretera-austral/",
+   "https://www.diarioregionalaysen.cl/noticia/turismo/2021/06/la-inconmensurable-belleza-de-las-capillas-de-marmol",
+   "https://en.wikipedia.org/wiki/General_Carrera_Lake",
+   "https://lakepedia.com/lake/buenos-aires.html",
+   "https://www.visitchile.org/blog/marble-caves-guide",
+   "https://www.laidbacktrip.com/posts/marble-caves-rio-tranquilo-chile",
+   "https://atlasobscura.com/places/marble-caves-of-chile-chico",
+   "https://www.memoriachilena.gob.cl/602/w3-article-620.html",
+   "https://www.nationalgeographic.com/travel/article/patagonia-aysen-region-chile",
+   "https://www.chile.travel/en/atws-2025-chile-aysen",
+   "https://www.rutadelosparques.org/parque-nacional-laguna-san-rafael/",
+   "https://en.wikipedia.org/wiki/Carretera_Austral"
+  ],
+  "zdjecie": "Pexels 30427242 Armelle Bernard (główne); 1136935 Rodrigo Molina; 14546399 Diego Gonzalez; 36718305 Consuelo Bravo; 8446266 Diego Ortiz (karta)",
+  "afiliacja": {
+   "partner": "getyourguide",
+   "q": "Puerto Rio Tranquilo Marble Caves",
+   "cmp": "www_capillas_de_marmol_chile_marmurowe_jaskinie_jezioro_general_"
   },
-  {
-    "data": "2026-12-11",
-    "slug": "kambodza-phnom-penh-kampot-koh-rong-tonle-sap-trasa",
-    "temat": "Kambodża poza Angkor Wat: Phnom Penh, Tonle Sap (odwracający się nurt), Kampot (pieprz ChOG), Koh Rong, bambusowy pociąg w Battambang, wizy i MSZ",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "mini-reportaż",
-    "otwarcie": "Dzień pierwszy zaczyna się 20 kilometrów za Phnom Penh",
-    "ciekawostka": "Tonle Sap dwa razy w roku zmienia kierunek, jezioro rośnie z 2500–3000 do 16 000 km²; pieprz z Kampotu spadł z ok. 8000 t do 4 t rocznie",
-    "zrodla": [
-      "https://rfa.org/english/cambodia/2025/09/09/airport-cambodia-techo-phnom-penh/",
-      "https://en.wikipedia.org/wiki/Wat_Phnom",
-      "https://en.wikipedia.org/wiki/Tuol_Sleng_Genocide_Museum",
-      "https://en.wikipedia.org/wiki/Tonl%C3%A9_Sap",
-      "https://en.wikipedia.org/wiki/Bon_Om_Touk",
-      "https://en.wikipedia.org/wiki/Kampot_pepper",
-      "https://en.wikipedia.org/wiki/Koh_Rong",
-      "https://en.wikipedia.org/wiki/Bamboo_train",
-      "https://en.wikipedia.org/wiki/Climate_of_Cambodia",
-      "https://tropicalmed.pl/ambasady/kambodza",
-      "https://abckambodza.pl/newsy-z-kambodzy/walki-na-granicy-tajlandzko-kambodzanskiej-o-co-wlasciwie-chodzi.html",
-      "https://r.pl/wytyczne/kambodza"
-    ],
-    "zdjecie": "Pexels 19063414 K; 39026892 Roger Madura; 35245615 Phon PhaNith; 12001665 allPhoto Bangkok",
-    "tryb": "RĘCZNY"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-22",
+  "slug": "kioto-autobus-dwie-ceny-360-jenow-turysci-200-mieszkancy-od-2027",
+  "temat": "Kioto: rada miejska (8.12.2026) uchwaliła dwie ceny w autobusach, 360 jenów dla turystów i 200 dla mieszkańców, od roku fiskalnego 2027, po zgodzie rządu",
+  "tag": "Trendy",
+  "kategoria": "newsy",
+  "forma": "",
+  "otwarcie": "",
+  "ciekawostka": "",
+  "wariant": "1 Przewodnik",
+  "zdjecie": [
+   "Pexels 16514702 Ayyeee Ayyeee (główne)",
+   "36717832 Irina Senti"
+  ],
+  "zrodla": [
+   "https://www.nippon.com/en/articles/-/58558",
+   "https://www.alojapan.com/1574389/kyoto-approves-dual-pricing-bus-fares-to-tackle-overtourism/",
+   "https://www.timeout.com/tokyo/news/kyoto-wants-to-raise-bus-fares-for-visitors-121026",
+   "https://scmp.com/week-asia/economics/article/3378074/how-much-extra-will-tourists-pay-japan-kyotos-bus-fare-hike-tests-limits",
+   "https://kyoto.travel/en/travel-inspiration/limited-express-buses-increased-frequency-of-city-buses-useful-for-sightseeing/"
+  ],
+  "afiliacja": {
+   "decyzja": "NIE",
+   "powod": "news o cenach biletów, nie o ciekawym miejscu lub wydarzeniu kulturalnym"
   },
-  {
-    "data": "2026-12-11",
-    "slug": "deadvlei-namibia-sossusvlei-martwy-las-big-daddy-kiedy-jechac",
-    "temat": "Namibia: Deadvlei i Sossusvlei – martwy las na białym dnie, Big Daddy 325 m, spór źródeł o wiek drzew, dojazd i pora roku",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "mit kontra fakt",
-    "otwarcie": "Internet lubi powtarzać, że Deadvlei to „martwa dolina”.",
-    "ciekawostka": "Deadvlei znaczy „martwe bagno”, a nie „dolina”; drzewa według Wikipedii zginęły 600–700 lat temu, inne źródła podają ok. 900 i ponad 1000 lat (Wikipedia, Discover Wildlife, Atlas Obscura, Rough Guides)",
-    "zrodla": [
-      "https://en.wikipedia.org/wiki/Sossusvlei",
-      "https://en.wikipedia.org/wiki/Deadvlei",
-      "https://science.nasa.gov/earth/earth-observatory/namib-sand-sea-149130/",
-      "https://www.discoverwildlife.com/environment/deadvlei-namibia",
-      "https://www.atlasobscura.com/places/dead-vlei",
-      "https://www.roughguides.com/destinations/africa/namibia/southwest/namib-naukluft-national-park",
-      "https://www.safaribookings.com/blog/visiting-sossusvlei-guide-visiting-sand-dunes-namibia",
-      "https://www.viatu.com/en/b/namibia/a-complete-guide-to-sossusvlei",
-      "https://nwrnamibia.com/sesriem-best-time-to-visit.htm"
-    ],
-    "zdjecie": "Pexels 35220450 Hub JACQU (główne); 40092618 Yassen Kounchev; 6738141 Dick Hoskins; 40092625 Yassen Kounchev",
-    "tryb": "AUTO"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-22",
+  "slug": "kazimierz-nowak-rowerem-przez-afryke-1931-1936-40-tysiecy-km",
+  "temat": "Kazimierz Nowak: rowerem przez Afrykę 1931–1936, ok. 40 tys. km, powrót do Polski 22/23 grudnia 1936 (90. rocznica)",
+  "tag": "Trendy",
+  "kategoria": "ciekawostki",
+  "wariant": "",
+  "forma": "oś czasu",
+  "otwarcie": "W nocy z 22 na 23 grudnia 1936 roku, czyli dokładnie dziewięćdziesiąt lat temu, granicę niemiecko-polską przekroczył człowiek, który ponad pięć lat wcześniej wyjechał do Afryki z siedmioletnim rowerem.",
+  "ciekawostka": "Nowak wyruszył z Trypolisu 26 listopada 1931, dotarł do Przylądka Igielnego 30 kwietnia 1934 i wrócił zachodnią stroną Afryki do Algieru; łącznie ok. 40 tys. km (National Geographic Traveler, National Geographic Historia, Culture.pl, Wikipedia, kazimierznowak.pl).",
+  "zrodla": [
+   "https://www.national-geographic.pl/traveler/kierunki/pierwszy-backpacker-ii-rzeczypospolitej/",
+   "https://www.national-geographic.pl/historia/kazimierz-nowak-podroznik-i-zapalony-cyklista-kim-byl-zapomniany-pionier-polskiego-reportazu/",
+   "https://culture.pl/en/article/kazmierz-nowak-polish-adventurer-in-africa",
+   "https://en.wikipedia.org/wiki/Kazimierz_Nowak",
+   "https://kazimierznowak.pl/blog/2000/01/01/biography/"
+  ],
+  "afiliacja": {
+   "decyzja": "NIE"
   },
-  {
-    "data": "2026-12-12",
-    "slug": "geminidy-nad-kanarami-13-14-grudnia-pogoda-teneryfa-teide",
-    "temat": "Geminidy 2026 nad Kanarami: maksimum 14.12 ok. 15:00 czasu polskiego, DANA i prognoza deszczu wyspa po wyspie, punkty widokowe pod Teide",
-    "tag": "Natura",
-    "kategoria": "newsy",
-    "wariant": "7 Sezon na miejscu",
-    "otwarcie": "Geminidy, jeden z najbogatszych rojów meteorów w roku, osiągną maksimum w poniedziałek 14 grudnia",
-    "ciekawostka": "Źródłem Geminidów jest planetoida 3200 Faeton, wykryta w 1983 r. przez satelitę IRAS (EarthSky, IGN)",
-    "zrodla": [
-      "https://astronomia.ign.es/en/web/guest/geminidas",
-      "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
-      "https://diariodeavisos.elespanol.com/canariasenred/viene-una-dana/",
-      "https://diariodeavisos.elespanol.com/2026/12/aemet-dana-canarias-lluvias/",
-      "https://diariodeavisos.elespanol.com/canariasenred/calima-y-lluvia-95/",
-      "https://www.webtenerife.co.uk/blog/2019/06/the-best-places-to-stargaze-in-tenerife/",
-      "https://queverentenerife.es/en/stargazing-teide/",
-      "https://www.volcanoteide.com/en/the_sky_of_teide/stargazing"
-    ],
-    "zdjecie": "Pexels 3903948 Xavier Mestdag (główne); 8738531 Marek Piwnicki",
-    "tryb": "AUTO"
+  "zdjecie": {
+   "id": 35373033,
+   "fotograf": "Małgorzata Anna",
+   "w_tresci": {
+    "id": 8934535,
+    "fotograf": "Pack2Ride"
+   }
   },
-  {
-    "data": "2026-12-12",
-    "slug": "slonica-tuffi-wyskoczyla-z-kolejki-wiszacej-wuppertal",
-    "temat": "Słonica Tuffi skacze z kolejki wiszącej w Wuppertalu 21.07.1950; fotomontaż, grzywna, Kaiserwagen, ślady Tuffi w mieście",
-    "tag": "Trendy",
-    "kategoria": "ciekawostki",
-    "forma": "scena",
-    "otwarcie": "Wagon rusza, pod podłogą płynie rzeka Wupper, a między ławkami stoi słonica.",
-    "ciekawostka": "Tuffi wyskoczyła z jadącego wagonu do rzeki i skończyła z zadrapaniem; słynne zdjęcie skoku to fotomontaż (zdfheute.de, news.de/dpa).",
-    "zdjecie": "Pexels 20674720 Jakub Zerdzicki (główne); 20677429 Jakub Zerdzicki",
-    "zrodla": [
-      "https://www.zdfheute.de/panorama/tuffi-elefant-wuppertaler-schwebebahn-100.html",
-      "https://www.news.de/reisen-und-leben/858794692/wuppertal-erhaelt-von-zirkusfamilie-album-zum-tuffi-sturz-tourismus-news-der-dpa-aktuell-zu-kommune-verkehr-und-reise/1/",
-      "https://schwebebahn.de/en/neuigkeiten/75-years-of-the-tuffi-jump",
-      "https://www.ingenieur.de/tuffi-wie-der-sprung-des-elefanten-aus-der-schwebebahn-zur-legende-wurde-cf1dc6b5-bd90-4ef7-9967-a34d95f60531/",
-      "https://www.smithsonianmag.com/travel/when-germany-built-a-flying-train-125-years-ago-a-city-coalesced-beneath-it-it-has-moved-royalty-commuters-and-touristsand-one-elephantever-since-180989072/"
-    ],
-    "tryb": "AUTO"
+  "tryb": "AUTO"
+ },
+ {
+  "data": "2026-12-23",
+  "slug": "benidorm-plaze-wiezowce-historia-kiedy-jechac",
+  "temat": "Benidorm: przewodnik przez pięć mitów (historia, plan z 1956 roku, Intempo, plaże, Serra Gelada, pogoda, dojazd)",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "forma": "mit kontra fakt",
+  "otwarcie": "O Benidormie wszyscy coś wiedzą, nawet ci, którzy nigdy tam nie byli: beton, leżaki, Brytyjczycy i karaoke do rana.",
+  "ciekawostka": "W 1978 roku wodę dla Benidormu przywoziły statki-cysterny; źródło: Xataka, ONCE",
+  "wariant": "",
+  "zdjecie": [
+   "Pexels 33739349 Emilio Sánchez Hernández (główne)",
+   "34975837 ronyescobarphoto",
+   "8894329 Miguel Del Cano",
+   "14058452 Jimmy Ramírez",
+   "28350708 Martijn van Vliet (moduł lotów)"
+  ],
+  "zrodla": [
+   "https://benidorm.org/en/page/history-benidorm",
+   "https://web.ua.es/pedrozaragoza.com/hitos/index.html",
+   "https://valenciaplaza.com/benidorm-erase-una-vez-un-plan",
+   "https://www.dezeen.com/2013/08/20/elevators-skyscraper-with-no-elevators-hoax/",
+   "https://www.xataka.com/ecologia-y-naturaleza/1978-benidorm-empezo-a-traer-agua-barcos-crisis-abastecimiento-hoy-ejemplo-gestion-hidrica",
+   "https://www.comunitatvalenciana.com/es/alacant-alicante/altea/espais-naturals/parc-natural-de-serra-gelada",
+   "https://hosbec.com/la-puerta-de-la-temporada-baja-modera-la-ocupacion-hotelera-que-vuelve-a-situarse-en-valores-por-debajo-de-2025/"
+  ],
+  "afiliacja": {
+   "partner": "kiwi",
+   "subid": "www_benidorm_przewodnik"
   },
-  {
-    "data": "2026-12-13",
-    "slug": "machu-picchu-bilety-2027-sprzedaz-od-15-grudnia",
-    "temat": "Machu Picchu: sprzedaż biletów na 2027 od 15.12 partiami do 25.12, od 1.01.2027 sprzedaż do 365 dni wcześniej, nowe ceny dla cudzoziemców",
-    "tag": "Kierunki",
-    "kategoria": "newsy",
-    "wariant": "8 Co to dla ciebie",
-    "otwarcie": "We wtorek 15 grudnia 2026 roku Peru otwiera sprzedaż biletów do Machu Picchu na przyszły rok.",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://andina.pe/agencia/noticia-venta-boletos-para-visitar-machu-picchu-2027-comienza-este-15-diciembre-1103129.aspx",
-      "https://andina.pe/agencia/noticia-peru-new-machu-picchu-ticket-system-announced-allowing-bookings-up-to-one-year-ahead-1102681.aspx",
-      "https://elperuano.pe/noticia/310649--machupicchu-venta-de-boletos-de-ingreso-empieza-el-15-de-diciembre-revisa-aqui-el-cronograma",
-      "https://www.infobae.com/peru/2026/12/08/machu-picchu-permitira-comprar-entradas-con-un-ano-de-anticipacion-desde-cuando-estara-disponible-el-nuevo-sistema/",
-      "https://www.infobae.com/america/agencias/2026/12/03/la-visita-a-machu-picchu-costara-163-soles-4861-dolares-a-turistas-extranjeros-en-2027/",
-      "https://elcomercio.pe/peru/cusco/entradas-a-machu-picchu-incrementan-precio-de-los-tickets-desde-el-1-de-enero-del-2027-ultimas-noticia/"
-    ],
-    "zdjecie": "Pexels 5503219 Mike van Schoonderwalt (główne); 4835354 Viajante Dibujero",
-    "tryb": "AUTO"
+  "tryb": "NA PROŚBĘ"
+ },
+ {
+  "data": "2026-12-23",
+  "slug": "madera-poludnie-czy-polnoc-lewady-las-laurowy-loty-z-polski",
+  "temat": "Madera: porównanie południa i północy, lotnisko na palach, lewady, las laurowy, loty z Polski",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "wariant": "",
+  "forma": "porównanie",
+  "otwarcie": "Na Maderze można zjeść śniadanie w słońcu, a po godzinie jazdy szukać kurtki.",
+  "ciekawostka": "Ok. 3100 km lewad, z tego ok. 80 km w tunelach (UNESCO)",
+  "zrodla": [
+   "https://whc.unesco.org/fr/listesindicatives/6230/",
+   "https://en.wikipedia.org/wiki/Funchal",
+   "https://en.wikipedia.org/wiki/Madeira_Airport",
+   "https://madera-online.pl/loty-na-madere/",
+   "https://madeirainfo.com/trails-booking",
+   "https://madeirahiking.org/trails/pr1",
+   "https://www.visitmadeira.com/en-gb/explore/detalhe/monte-sledges"
+  ],
+  "afiliacja": {
+   "partner": "kiwi",
+   "subid": "www_madera_przewodnik"
   },
-  {
-    "data": "2026-12-14",
-    "slug": "luksor-grobowiec-teti-nefera-obok-swiatyni-hatszepsut",
-    "temat": "Luksor: misja SCA i Fundacji Zahiego Hawassa odkryła w Asasif grobowiec namiestnika Teti Nefera z XVII dynastii (ogłoszenie 12.12.2026), meble, urny kanopskie; polska misja przy świątyni Hatszepsut",
-    "tag": "Odkrycia",
-    "kategoria": "newsy",
-    "wariant": "5 Oś czasu",
-    "otwarcie": "Egipscy archeolodzy ogłosili w sobotę 12 grudnia odkrycie grobowca",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585714",
-      "https://www.egypttoday.com/Article/4/151096/Complete-3-500-Year-Old-Tomb-of-Teti-Nefer-Discovered",
-      "https://dailynewsegypt.com/2026/12/12/egypt-discovers-intact-3500-year-old-tomb-of-17th-dynasty-official-in-luxor/",
-      "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/",
-      "https://exploreluxor.org/tomb-of-teti-nefer/",
-      "https://dzieje.pl/dziedzictwo-kulturowe/kolejna-czesc-swiatyni-hatszepsut-udostepniona-dla-turystow"
-    ],
-    "zdjecie": "Pexels 18934706 AXP Photography (główne); 29487501 hayriyenur",
-    "tryb": "AUTO",
-    "afiliacja": {
-      "partner": "getyourguide",
-      "q": "Luxor Hatshepsut Temple",
-      "cmp": "www_luksor_grobowiec_teti_nefera_obok_swiatyni_hatszepsut"
-    },
-    "aktualizacja": "2026-12-14: przepisany według kroku 2a (źródła poza narracją, 600+ słów), karta partnerska GetYourGuide"
+  "zdjecie": [
+   "9499007",
+   "35466573",
+   "33232305",
+   "33454700"
+  ],
+  "tryb": "NA PROŚBĘ"
+ },
+ {
+  "data": "2026-12-23",
+  "slug": "meteory-grecja-klasztory-na-skalach-ktore-otwarte-dojazd",
+  "temat": "Meteory: klasztory na skałach, dni otwarcia, dojazd",
+  "tag": "Kierunki",
+  "kategoria": "miejsca",
+  "wariant": "",
+  "forma": "trzy rzeczy",
+  "otwarcie": "Trzy rzeczy zaskakują w Meteorach najbardziej.",
+  "ciekawostka": "Mur w jaskini Teopetra sprzed ok. 23 tys. lat",
+  "zrodla": [
+   "https://visitgreece.gr/experiences/religious-tourism/monasteries/meteora-monasteries/",
+   "https://en.wikipedia.org/wiki/Meteora",
+   "https://meteora.com/meteora-monasteries-opening-hours/",
+   "https://visitmeteora.travel/monasteries-opening-hours-and-days/",
+   "https://travelcoolplaces.com/athens-to-meteora/",
+   "https://greekreporter.com/2026/11/05/worls-oldest-wall-greece-cave/"
+  ],
+  "afiliacja": {
+   "partner": "getyourguide",
+   "q": "Meteora monasteries",
+   "cmp": "www_meteory_grecja_klasztory_na_skalach_ktore_otwarte_dojazd"
   },
-  {
-    "data": "2026-12-14",
-    "slug": "meghalaya-zywe-mosty-z-korzeni-nongriat-indie",
-    "temat": "Indie, Meghalaya: żywe mosty z korzeni figowca (Nongriat, Sohra), zgłoszone do UNESCO",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "oś czasu",
-    "otwarcie": "Rok zerowy wygląda niepozornie.",
-    "ciekawostka": "W badaniu Ludwiga i in. (Scientific Reports, 2019) jeden z mostów po 66 latach wciąż nie był w pełni gotowy; przysłowie Khasi zabrania młodym sadzić figowce (eTropic 2025).",
-    "zrodla": [
-      "https://www.nature.com/articles/s41598-019-48652-w",
-      "https://www.tum.de/en/news-and-events/all-news/press-releases/details/35782",
-      "https://journals.jcu.edu.au/index.php/etropic/article/download/4139/3913/10067",
-      "https://www.cca.qc.ca/en/articles/100326/siej-jri-bramon-and-other-plants",
-      "https://www.meghalayatourism.in/explore/destinations/by-region/khasi-hills/nongriat/",
-      "https://en.wikipedia.org/wiki/Cherrapunji",
-      "https://themeghalayanexpress.com/world-heritage-status-review-for-living-root-bridges-in-2027/"
-    ],
-    "zdjecie": [
-      "Pexels 27820314 Pushkar Sarkar (główne)",
-      "5036291 Shobhit Bajpai",
-      "12233686 Nitesh Mehera",
-      "38488599 Sruthik Koneti"
-    ],
-    "tryb": "AUTO"
+  "zdjecie": [
+   "37844965",
+   "28825813",
+   "14433261",
+   "38960325"
+  ],
+  "tryb": "NA PROŚBĘ"
+ },
+ {
+  "data": "2026-12-23",
+  "slug": "wyspa-bazantow-zmienia-panstwo-co-pol-roku-hiszpania-francja",
+  "temat": "Wyspa Bażantów: zmiana administracji co pół roku, 1 lutego 2027 znów Hiszpania",
+  "tag": "Trendy",
+  "kategoria": "ciekawostki",
+  "wariant": "",
+  "forma": "scena",
+  "otwarcie": "Dwóch oficerów marynarki wygłasza krótkie przemówienia.",
+  "ciekawostka": "Spotkanie królów na wyspie w 1660 roku przygotowywał Velázquez",
+  "zrodla": [
+   "https://www.infobae.com/espana/agencias/2026/07/29/espana-traspasa-a-francia-la-jurisdiccion-semestral-de-la-isla-de-los-faisanes-el-condominio-mas-pequeno-del-mundo/",
+   "https://en.wikipedia.org/wiki/Pheasant_Island",
+   "https://www.connexionfrance.com/article/Mag/Explore-France/The-tiny-Basque-island-that-is-both-French-and-Spanish",
+   "https://www.ucm.es/arteypalabra/xii-de-la-jornada-Irun-enfermedad-y-muerte"
+  ],
+  "afiliacja": {
+   "decyzja": "NIE"
   },
-  {
-    "data": "2026-12-14",
-    "slug": "teide-teneryfa-park-narodowy-wulkan-gwiazdy-kolejka",
-    "temat": "Park Narodowy Teide na Teneryfie: wulkan, legenda Guanczów, gwiazdy, kolejka, dojazd z Polski",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "liczba-szok",
-    "otwarcie": "Siedem i pół kilometra.",
-    "ciekawostka": "Od dna oceanu Teide mierzy ok. 7500 m i uchodzi za trzecią najwyższą budowlę wulkaniczną na Ziemi (UNESCO).",
-    "zrodla": [
-      "https://whc.unesco.org/en/list/1258",
-      "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/teide/historia.html",
-      "https://www.webtenerife.co.uk/tenerife/the-island/geology/erupciones-históricas/",
-      "https://www.tenerifeon.es/en/routes/hiking/sa-pnt-03-sendero-accesible-roques-de-garcia",
-      "https://www.pasazer.com/news/470913/lot,mniej,lotow,na,teneryfe,polaczenie,wystartuje,dopiero,na,swieta.html"
-    ],
-    "afiliacja": {
-      "partner": "getyourguide",
-      "q": "Mount Teide sunset stargazing",
-      "cmp": "www_teide_teneryfa_park_narodowy_wulkan_gwiazdy_kolejka"
-    },
-    "tryb": "PR"
+  "zdjecie": [
+   "13433481",
+   "14423261"
+  ],
+  "tryb": "NA PROŚBĘ"
+ },
+ {
+  "data": "2026-12-23",
+  "slug": "whittier-alaska-miasto-w-jednym-bloku-begich-towers",
+  "temat": "Whittier: miasto w jednym bloku",
+  "tag": "Trendy",
+  "kategoria": "ciekawostki",
+  "wariant": "",
+  "forma": "mini-reportaż",
+  "otwarcie": "Poranek w Whittier: za oknem śnieżyca i wiatr, który potrafi wiać blisko sto kilometrów na godzinę.",
+  "ciekawostka": "Do szkoły idzie się podziemnym tunelem z bloku",
+  "zrodla": [
+   "https://www.npr.org/18/378162264/welcome-to-whittier-alaska-a-community-under-one-roof",
+   "https://www.snopes.com/fact-check/whittier-alaska-residents-building/",
+   "https://en.wikipedia.org/wiki/Whittier,_Alaska",
+   "https://alaskaroadtrip.com/blog/how-does-the-whittier-tunnel-work"
+  ],
+  "afiliacja": {
+   "partner": "getyourguide",
+   "q": "Whittier Prince William Sound glacier cruise",
+   "cmp": "www_whittier_alaska_miasto_w_jednym_bloku_begich_towers"
   },
-  {
-    "data": "2026-12-14",
-    "slug": "disneyland-paris-czy-tropical-islands-dwa-parki-dla-polakow",
-    "temat": "Porównanie: Disneyland Paris (Disney Adventure World, World of Frozen) i Tropical Islands pod Berlinem",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "porównanie",
-    "otwarcie": "Zamek Śpiącej Królewny pod Paryżem i plaża z palmami pod dachem",
-    "ciekawostka": "Tropical Islands mieści się w hangarze zbudowanym dla sterowca CL160, który nigdy nie powstał (tropical-islands.de, Designing Buildings Wiki).",
-    "zrodla": [
-      "https://thewaltdisneycompany.com/news/disneyland-paris-adventure-world-opening/",
-      "https://www.nbcnewyork.com/news/national-international/disney-world-of-frozen-paris-park/6482932/",
-      "https://www.bonjour-ratp.fr/en/gares/marne-la-vallee-chessy/",
-      "https://www.tropical-islands.de/en/press/company-profile/",
-      "https://tropical-islands.de/en/planen-sie-ihren-besuch/relevante-informationen/anfahrt"
-    ],
-    "afiliacja": {
-      "partner": "getyourguide",
-      "q": "Disneyland Paris tickets",
-      "cmp": "www_disneyland_paris_czy_tropical_islands_dwa_parki_dla_polakow"
-    },
-    "tryb": "PR"
-  },
-  {
-    "data": "2026-12-15",
-    "slug": "denali-alaska-most-pretty-rocks-autobusy-cala-droga-2027",
-    "temat": "Denali (Alaska): most Pretty Rocks za ok. 230 mln USD, pełna obsługa autobusowa drogi parkowej w 2027, rezerwacje na lato 2027 od 1.12.2026, Eielson zamknięty od 2027",
-    "tag": "Natura",
-    "kategoria": "newsy",
-    "wariant": "1 Przewodnik",
-    "otwarcie": "Droga przez Park Narodowy Denali na Alasce, odcięta osuwiskiem w sierpniu 2021 roku, ma latem 2027 znów dojść do swojego końca.",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://www.nps.gov/dena/learn/news/pretty-rocks-bridge-complete-090226.htm",
-      "https://www.nps.gov/dena/planyourvisit/conditions.htm",
-      "https://www.nps.gov/dena/planyourvisit/basicinfo.htm",
-      "https://www.nps.gov/dena/planyourvisit/kennels.htm",
-      "https://www.nps.gov/dena/blogs/august-28-2026.htm",
-      "https://alaskapublic.org/news/outdoors/2026-09-04/with-pretty-rocks-bridge-completed-full-road-use-in-alaskas-denali-national-park-set-to-resume",
-      "https://www.travelalaska.com/explore-alaska/articles/denali-national-park-road-reopening-2027-what-visitors-need-know",
-      "https://www.afar.com/magazine/denali-national-parks-only-road-to-fully-reopen"
-    ],
-    "zdjecie": "Pexels 14929764 Dean Chen (główne); 20420758 Lindsey Willard",
-    "afiliacja": {
-      "partner": "brak",
-      "powod": "news o drodze i rezerwacjach w parku, bez atrakcji do zarezerwowania u partnera"
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-15",
-    "slug": "swieta-w-tropikach-koledy-od-wrzesnia-junkanoo-wigilia-na-plazy",
-    "temat": "Święta w tropikach: Filipiny (sezon od 1 września, parol, Giant Lantern Festival, Simbang Gabi), Junkanoo na Bahamach (26.12 i 1.01, UNESCO 2023), Australia (grill, Carols by Candlelight od 1938)",
-    "tag": "Zwyczaje",
-    "kategoria": "ciekawostki",
-    "forma": "trzy rzeczy",
-    "otwarcie": "Choinka stoi w salonie od września, a kolędy lecą w radiu, kiedy w Polsce jeszcze kopie się ziemniaki.",
-    "ciekawostka": "Filipiny świętują Boże Narodzenie ponad cztery miesiące, od 1 września",
-    "zrodla": [
-      "https://www.cnbc.com/2021/12/21/philippines-the-longest-christmas-celebrations-in-the-world-.html",
-      "https://ich.unesco.org/en/decisions/18.COM/8.B.22",
-      "https://bahamas.gov.bs/wps/wcm/connect/MOF_Content/internet/The+Government/Residents/Culture/Junkanoo",
-      "https://carols.visionaustralia.org/about-us/our-history"
-    ],
-    "zdjecie": "Pexels 9523768 Karen Laårk Boshoff (główne); 36740657 Ryan Verances",
-    "afiliacja": {
-      "partner": "brak",
-      "powod": "zwyczaje w kilku krajach, bez jednego miejsca do zarezerwowania"
-    },
-    "tryb": "Wojtek w rozmowie"
-  },
-  {
-    "data": "2026-12-15",
-    "slug": "peru-ferrocarril-central-4781-m-polak-malinowski-najwyzsza-kolej",
-    "temat": "Ferrocarril Central Andino w Peru: stacja Galera 4781 m, Ticlio 4818 m, linia wytyczona przez polskiego inżyniera Ernesta Malinowskiego, ponad sto lat najwyższa kolej świata",
-    "tag": "Trendy",
-    "kategoria": "ciekawostki",
-    "forma": "pytanie",
-    "otwarcie": "Jak wciągnąć pociąg na wysokość, na której człowiekowi brakuje tchu, i to w XIX wieku?",
-    "ciekawostka": "Stacja Galera w Peru leży na 4781 m n.p.m., a kolej z Limy zaprojektował i nadzorował Polak Ernest Malinowski; przez ponad sto lat była najwyższą koleją świata (potwierdzone w 3 źródłach)",
-    "zrodla": [
-      "https://en.wikipedia.org/wiki/Ferrocarril_Central_Andino",
-      "https://en.wikipedia.org/wiki/Ernest_Malinowski",
-      "https://polonika.pl/en/polonik-tygodnia/centralna-kolej-transandyjska",
-      "https://larepublica.pe/mundo/2026/05/02/el-tren-que-atraviesa-69-tuneles-y-58-puentes-para-subir-a-la-estacion-mas-alta-de-sudamerica-a-casi-5000-metros-en-los-andes-126514"
-    ],
-    "zdjecie": "Pexels 16975510 Braulio Espinoza Sánchez (główne); 36974146 Joshuan Barboza",
-    "afiliacja": {
-      "partner": "brak",
-      "powod": "kolej w Andach bez rezerwowalnej atrakcji GetYourGuide"
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-16",
-    "slug": "nara-on-matsuri-2026-pochod-1000-osob-50-koni",
-    "temat": "Nara (Japonia): 891. festiwal Kasuga Wakamiya On-Matsuri 15-18.12.2026, pochód ok. 1000 osób i 50 koni 17.12, nocny rytuał w ciemności, program i dojazd",
-    "tag": "Kierunki",
-    "kategoria": "newsy",
-    "wariant": "9 Program",
-    "forma": "",
-    "otwarcie": "Festiwal On-Matsuri w Narze rozpoczął się we wtorek 15 grudnia 2026 roku i potrwa do piątku 18 grudnia.",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://onmatsuri.kasugataisha.or.jp/gyouji/",
-      "https://onmatsuri.kasugataisha.or.jp/owatarishiki/",
-      "https://onmatsuri.kasugataisha.or.jp/otabisyosai/",
-      "https://onmatsuri.kasugataisha.or.jp/wakamiya/",
-      "https://narashikanko.or.jp/feature/onmatsuri",
-      "https://yamatoji.nara-kankou.or.jp/01shaji/01jinja/01north_area/kasugataisha/event/w5wbr6xzmy/",
-      "https://narashikanko.or.jp/en/feature/world-heritage",
-      "https://www.kansai-airport.or.jp/en/node/22026"
-    ],
-    "zdjecie": "Pexels 31569902 Francesco Albanese (główne); 30670640 Sheldon Li",
-    "afiliacja": null,
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-16",
-    "slug": "jezioro-kaindy-kazachstan-zatopiony-las-trzesienie-ziemi",
-    "temat": "Jezioro Kaindy (Kazachstan): zatopiony las świerków i spór o datę powstania (1911 kontra 1889)",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "mit kontra fakt",
-    "otwarcie": "Pod powierzchnią jeziora Kaindy stoi las.",
-    "ciekawostka": "Słoje zatopionych świerków wskazują, że jezioro powstało po 1888 i przed 1898 r., być może przez trzęsienie z 1889 r., a nie 1911 (Miramont i in., Natural Hazards 2025, ideas.repec.org).",
-    "zdjecie": [
-      "Pexels 34635345 Mohd Atir (główne)",
-      "39859807 Necip Duman",
-      "7597908 Erke Baytokaeva",
-      "39859358 Necip Duman",
-      "33452167 Naimish Verma (karta partnerska)"
-    ],
-    "zrodla": [
-      "https://en.wikipedia.org/wiki/Lake_Kaindy",
-      "https://ideas.repec.org/a/spr/nathaz/v121y2025i3d10.1007_s11069-024-06927-0.html",
-      "https://en.wikipedia.org/wiki/1911_Kebin_earthquake",
-      "https://www.discoverwildlife.com/trees/lake-kaindy-kazakhstan",
-      "https://www.iflscience.com/kaindy-lake-the-eerie-underwater-forest-in-the-tian-shan-mountains-82494",
-      "https://uvu.kz/en/guides/kaindy-lake/",
-      "https://about-kazakhstan.com/kolsai-lakes/",
-      "https://pressoffice.lot.com/460214-from-the-tian-shan-mountains-to-the-steppes-of-asia-lot-polish-airlines-launches-flights-to-almaty"
-    ],
-    "afiliacja": {
-      "partner": "getyourguide",
-      "q": "Kaindy Lake Almaty",
-      "cmp": "www_jezioro_kaindy_kazachstan_zatopiony_las_trzesienie_ziemi"
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-17",
-    "slug": "newgrange-przesilenie-zimowe-2026-slonce-w-grobowcu-transmisja",
-    "temat": "Newgrange (Irlandia): przesilenie zimowe 18-22.12.2026, loteria 38 osób z 34 263 zgłoszeń, transmisja OPW 21.12 o 8:40 (9:40 w Polsce), dojazd i zwiedzanie zimą",
-    "tag": "Natura",
-    "kategoria": "newsy",
-    "wariant": "4 Kluczowe liczby",
-    "forma": "",
-    "otwarcie": "Od piątku 18 do wtorku 22 grudnia 2026 roku wschodzące słońce ma szansę wejść do wnętrza Newgrange",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://heritageireland.ie/visit/newgrange-winter-solstice/",
-      "https://heritageireland.ie/visit/places-to-visit/bru-na-boinne-visitor-centre-newgrange-knowth-and-dowth/",
-      "https://droghedalife.com/newgrange-winter-solstice-lottery-2026/",
-      "https://www.irishamerica.com/2026/12/watch-the-winter-solstice-live-from-irish-heritage-site-without-leaving-your-home/",
-      "https://museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Irish-Antiquities-Articles/The-Winter-solstice-at-Newgrange",
-      "https://en.wikipedia.org/wiki/Newgrange",
-      "https://www.myirishcousin.com/blog/newgrange-winter-solstice"
-    ],
-    "zdjecie": "Pexels 29508354 Phil Evenden (główne); 37786260 Anna Lupa",
-    "afiliacja": {
-      "partner": "brak",
-      "powod": "bramka p. 4: w wyszukiwaniu potwierdzono tylko jedną konkretną wycieczkę z Newgrange (wymagane 3)"
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-17",
-    "slug": "parowozy-furka-wietnam-powrot-do-szwajcarii-1990",
-    "temat": "Parowozy zębate z kolei Furka: sprzedane w 1947 do Indochin, odzyskane z Wietnamu w 1990; składany most Steffenbach",
-    "tag": "Trendy",
-    "kategoria": "ciekawostki",
-    "forma": "mini-reportaż",
-    "otwarcie": "Sierpień 1990 roku, środkowy Wietnam, godziny po północy.",
-    "ciekawostka": "Statek z parowozami wypłynął 20.09.1990 jako enerdowski i zmienił banderę na morzu po zjednoczeniu Niemiec (DFB, Back to Switzerland); most Steffenbach jest co jesień składany przed lawinami (gourmetmedia.ch, geoblog.ch).",
-    "zrodla": [
-      "https://www.dfb.ch/en/stories/backtoswitzerland",
-      "https://www.dfb.ch/en/stories/lok-1-geschichte",
-      "https://en.wikipedia.org/wiki/Furka_Steam_Railway",
-      "https://en.wikipedia.org/wiki/Furka_Oberalp_Railway",
-      "https://gourmetmedia.ch/artikel/seit-30-jahren-befahren-historische-zuege-die-furka-bergstrecke",
-      "https://geoblog.ch/854-steffenbachtobel/"
-    ],
-    "zdjecie": {
-      "id": 36206780,
-      "fotograf": "Oskar Gross",
-      "w_tresci": {
-        "id": 6617613,
-        "fotograf": "Nam Phong Bùi"
-      }
-    },
-    "afiliacja": null,
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-18",
-    "slug": "kirgistan-ala-too-resort-otwarcie-47-km-tras-dzyrgalan-sezon-od-5-grudnia",
-    "temat": "Kirgistan: otwarcie pierwszej części kurortu Ala-Too Resort w dolinie Dżyrgałan (1.12.2026), 47 km tras, 6 kolei linowych, 36 chalet, sezon od 5.12, plan 120 km i 12 kolei, dojazd z Karakolu",
-    "tag": "Kierunki",
-    "kategoria": "newsy",
-    "wariant": "10 Region i okolica",
-    "forma": "",
-    "otwarcie": "Kirgistan ma nowy kurort narciarski, który ma działać przez cały rok.",
-    "ciekawostka": "",
-    "zdjecie": "Pexels 15207653 Collab Media (główne); 12077027 Evgeny Kochurov",
-    "zrodla": [
-      "https://www.euronews.com/2026/12/13/kyrgyzstan-expands-mountain-tourism-with-a-new-year-round-ski-resort",
-      "https://timesca.com/kyrgyzstan-opens-first-phase-of-1-3-billion-mountain-resort/",
-      "https://www.rustourismnews.com/2026/12/02/kyrgyzstan-opens-first-phase-of-e1-2-billion-mountain-resort-ahead-of-ski-season/",
-      "https://visitkyrgyzstan.org/destinations/jyrgalan"
-    ],
-    "afiliacja": {
-      "decyzja": "NIE",
-      "powod": "news o otwarciu kurortu, bez aktywności GetYourGuide"
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-18",
-    "slug": "jaskinia-postojna-slowenia-zywe-jaselka-zamek-predjama",
-    "temat": "Jaskinia Postojna i zamek Predjama (Słowenia): pociąg pod ziemią, żywe jasełka 25-30.12.2026, 24 120 m korytarzy, zamek w 123-metrowej ścianie, dojazd",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "wariant": "Miejsce w liczbach + oś czasu + mapka-schemat",
-    "forma": "scena",
-    "otwarcie": "Pociąg wjeżdża w skałę i przez 3,5 kilometra nie widać nieba.",
-    "ciekawostka": "Zamek Predjama stoi w połowie 123-metrowej ściany klifu i ma ponad 35 m wysokości (Guinness World Records); legenda o śmierci Erazma w toalecie jest niepotwierdzona, kronikarz Unrest pisał o pocisku z broni ręcznej (potwierdzone w 3 źródłach)",
-    "zrodla": [
-      "https://www.postojnska-jama.eu/en/postojna-cave/the-living-nativity-in-postojna-cave",
-      "https://www.postojnska-jama.eu/en/information/how-to-reach-us/",
-      "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/6499-postojna-cave-marks-almost-200-years-but-offers-new-stories",
-      "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/5812-postojna-cave-longer-by-3-5-km",
-      "https://www.slovenia.info/en/business/trade-news/8746-in-the-land-of-baby-dragons",
-      "https://www.slovenia.info/en/stories/200-years-of-cave-tourism-for-postojna-cave",
-      "https://www.guinnessworldrecords.com/world-records/113417-largest-cave-castle",
-      "https://en.wikipedia.org/wiki/Predjama_Castle",
-      "https://rtvslo.si/news-in-english/predjama-castle-the-largest-cave-castle-in-the-world/449172",
-      "https://www.showcaves.com/english/si/showcaves/PredjamskiGrad.html"
-    ],
-    "zdjecie": "Pexels 35391002 Carlo Giovanni Ghiardelli (główne); 39890144 Fábio Rocha; 6594360 detait",
-    "afiliacja": {
-      "partner": "brak",
-      "powod": "nie sprawdzano aktywności GetYourGuide: w tym uruchomieniu nie było dostępu do serwisu; brak karty"
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-19",
-    "slug": "tarragona-muzeum-archeologiczne-otwarte-po-8-latach-wstep-bezplatny-do-6-stycznia",
-    "temat": "Tarragona: Narodowe Muzeum Archeologiczne (MNAT) otwarte 4.12.2026 po 8 latach remontu, 1050 eksponatów, wstęp bezpłatny do 6.01.2027 z rezerwacją",
-    "tag": "Odkrycia",
-    "kategoria": "newsy",
-    "wariant": "3 Pytania i odpowiedzi",
-    "forma": "",
-    "otwarcie": "Narodowe Muzeum Archeologiczne w Tarragonie (MNAT) znów przyjmuje zwiedzających.",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://www.diaridetarragona.com/tarragona/273343/mnat-vuelve-casa-4-diciembre-reabre-edificio-placa-rei.html",
-      "https://www.diaridetarragona.com/tarragona/277438/historico-museu-arqueologic-tarragona-vuelve-casa.html",
-      "https://en.ara.cat/culture/tarragona-rediscovers-its-origins_1_5932657.html",
-      "https://www.diarimes.com/ca/tarragona/261204/museu-arqueologic-tarraco-reobre-vuit-anys-despres-amb-nova-mirada-deu-segles-d-historia_245778.html",
-      "https://www.travelerstoday.com/articles/61584/20261203/tarragonas-roman-museum-reopens-placa-del-rei-after-eight-years-free-entry-until-epiphany.htm"
-    ],
-    "zdjecie": "Pexels 6113162 Santiago Boada (główne); 35709176 Magda Ehlers",
-    "afiliacja": {
-      "partner": "brak",
-      "powod": "nie sprawdzano GetYourGuide w tym uruchomieniu; brak karty"
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-19",
-    "slug": "noc-rzodkiewek-oaxaca-23-grudnia-10-ton-rzodkiewek-konkurs-od-1897",
-    "temat": "Noche de Rábanos w Oaxace: konkurs rzeźb z rzodkiewek od 1897 roku, ok. 10 ton rzodkiewek, 23 grudnia",
-    "tag": "Trendy",
-    "kategoria": "ciekawostki",
-    "wariant": "",
-    "forma": "liczba-szok",
-    "otwarcie": "Dziesięć ton rzodkiewek rośnie co roku na jednym polu po to, żeby w ciągu jednego wieczoru zamienić się w szopki, katedry i sceny z życia miasta.",
-    "ciekawostka": "Konkurs rzeźb z rzodkiewek w Oaxace ogłoszono w 1897 roku (Smithsonian, México Desconocido, Mexico News Daily); rzodkiewki rosną na wyznaczonym polu, ok. 10 ton w sezonie (Smithsonian).",
-    "zrodla": [
-      "https://www.smithsonianmag.com/travel/why-radish-carving-has-become-popular-holiday-event-oaxaca-180971096/",
-      "https://www.mexicodesconocido.com.mx/noche-de-rabanos-oaxaca-tradicion-diciembre.html",
-      "https://mexiconewsdaily.com/news/christmas-in-oaxaca-means-its-time-for-radishes"
-    ],
-    "afiliacja": {
-      "decyzja": "NIE"
-    },
-    "zdjecie": {
-      "id": 14815836,
-      "fotograf": "Jhovani Morales",
-      "w_tresci": {
-        "id": 4328201,
-        "fotograf": "Laura McCormac"
-      }
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-20",
-    "slug": "cancun-riviera-maya-swieta-2026-plaze-bez-sargassum-3-mln-gosci",
-    "temat": "Karaiby Meksykańskie na święta: gubernatorka Quintana Roo (11.12.2026) zapewnia o czystych plażach, ok. 3 mln gości, obłożenie >80%, Semar sprząta codziennie 11 plaż; rekordowy rok sargassum, prognoza podobna na 2027",
-    "tag": "Pogoda",
-    "kategoria": "newsy",
-    "wariant": "6 Było i będzie",
-    "forma": "",
-    "otwarcie": "Gubernatorka stanu Quintana Roo Mara Lezama ogłosiła 11 grudnia, że plaże Karaibów Meksykańskich są czyste i wolne od sargassum",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://www.caribjournal.com/2026/12/13/mexican-caribbean-visitors-winter/",
-      "https://grupoanimal.mx/quintana-roo/sociedad/mara-lezama-playas-limpias-sargazo-quintana-roo-3-millones-turistas/",
-      "https://www.excelsior.com.mx/nacional/sargazo-quintana-roo-record-historico-playas-afectadas-2026",
-      "https://www.poresto.com/quintana-roo/2026/10/31/sargazo-quintana-roo-marina-refuerza-limpieza-playas-vacaciones-diciembre.html",
-      "https://grupoanimal.mx/quintana-roo/sociedad/sargazo-cede-norte-quintana-roo-record-recoleccion"
-    ],
-    "zdjecie": "Pexels 8437275 Tellez Erik (główne); 32865198 Karim Hallab",
-    "afiliacja": {
-      "decyzja": "NIE",
-      "powod": "news o plażach i sargassum, brak miejsca kulturalnego"
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-21",
-    "slug": "pompeje-insula-occidentalis-otwarty-plac-robot-od-22-grudnia-2026",
-    "temat": "Pompeje: od 22.12.2026 bezpłatne zwiedzanie z przewodnikiem placu robót w Insula Occidentalis (Casa di Marco Fabio Rufo i Casa di Maio Castricio), wtorki 22 i 29.12, 5 i 12.01, godz. 11:00, Vivaticket",
-    "tag": "Kierunki",
-    "kategoria": "newsy",
-    "wariant": "8 Co to dla ciebie",
-    "forma": "",
-    "otwarcie": "Park Archeologiczny w Pompejach od wtorku 22 grudnia wpuszcza zwiedzających na plac robót w Insula Occidentalis",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://www.ansa.it/campania/notizie/2026/12/18/a-pompei-apre-al-pubblico-il-cantiere-dellinsula-occidentalis_9c78f97d-d8bf-428e-b85b-829fe2e82b35.html",
-      "https://www.madeinpompei.it/2026/12/16/il-natale-2026-al-parco-archeologico-di-pompei-tra-cultura-musica-archeologia-e-inclusione/",
-      "https://www.metropolisweb.it/2026/12/18/insula-occidentalis-aprono-i-cantieri-a-pompei-visite-tra-le-domus-a-picco-sul-golfo/",
-      "https://www.sbircialanotizia.it/articoli/2026/12/18/pompei-insula-occidentalis-cantieri-22-dicembre-2026-t8k4w/",
-      "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/",
-      "https://pompeiisites.org/en/visiting-info/regulations-for-visitors/",
-      "https://www.ilpost.it/2026/12/16/rincaro-prezzo-biglietti-musei-2027/",
-      "https://deeparrival.com/news/pompeii-single-ticket-26-euros-30-days-january-1-2027/",
-      "https://www.pompeiiitaly.org/en/blog/naples-to-pompeii-day-trip-guide/",
-      "https://www.pompeionline.net/en/pompeii-info/get-to-pompeii"
-    ],
-    "zdjecie": "Pexels 33289741 Benni Fish (główne); 35663051 Elijah Cobb",
-    "afiliacja": {
-      "decyzja": "NIE",
-      "powod": "wizyty są bezpłatne i tylko przez Vivaticket, wycieczki partnera ich nie obejmują; tekst zawiera zmianę cen"
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-21",
-    "slug": "turcja-zamarzniete-drzwi-samolotu-erzurum-minus-21-stopni",
-    "temat": "Erzurum: drzwi samolotu Pegasus (PC2552, A321neo) zamarzły 19.12.2026 przy -21 stopniach, pasażerowie czekali na rozmrożenie",
-    "tag": "Loty",
-    "kategoria": "newsy",
-    "forma": "",
-    "otwarcie": "Samolot linii Pegasus wylądował w sobotę 19 grudnia w Erzurum na wschodzie Turcji, ale pasażerowie nie mogli z niego wysiąść",
-    "ciekawostka": "",
-    "zrodla": [
-      "https://www.airturkhaber.com/manset/erzurumda-a321in-kapisi-dondu/",
-      "https://havahaber.com/pegasus-ucaginin-kapisi-erzurumda-dondu-yolcular-ucaktan-indirilemedi/",
-      "https://anlatilaninotesi.com.tr/20261220/erzuruma-inen-yolcu-ucaginin-kapisi-eksi-21-derecede-dondu-yolcular-mahsur-kaldi-1111146498.html",
-      "https://btvnovinite.bg/svetut/stud-do-minus-31-gradusa-v-turcija-zamrazna-dori-vratata-na-patnicheski-samolet.html",
-      "https://fakti.bg/world/1113254-minus-31-gradusa-v-turcia-zamrazna-vrata-na-samolet",
-      "https://www.milliyet.com.tr/7718723",
-      "https://www.dha.com.tr/foto-galeri/palandoken-kayak-sezonunu-ayna-ile-acti-2995017",
-      "https://www.airbus.com/en/newsroom/stories/2023-03-a321xlr-programme-completes-second-cold-weather-testing-campaign",
-      "https://amp.cbc.ca/news/canada/newfoundland-labrador/united-179-goose-bay-1.4985858",
-      "https://weather.com/news/news/2019-01-21-united-flight-stuck-14-hours",
-      "https://amp.cbc.ca/news/canada/kitchener-waterloo/cold-weather-waterloo-region-westjet-flight-frozen-cargo-1.4471849"
-    ],
-    "zdjecie": "Pexels 11165120 Zuzanna Musial (główne); 36955715 Kürşad Ç.",
-    "afiliacja": {
-      "decyzja": "NIE",
-      "powod": "news o awarii i opóźnieniu, przeciwwskazanie z bramki p. 3"
-    },
-    "tryb": "na prośbę Wojtka"
-  },
-  {
-    "data": "2026-12-21",
-    "slug": "capillas-de-marmol-chile-marmurowe-jaskinie-jezioro-general-carrera",
-    "temat": "Capillas de Mármol na jeziorze General Carrera (Chile, Patagonia)",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "pytanie",
-    "otwarcie": "Czy da się wpłynąć do wnętrza marmuru?",
-    "ciekawostka": "Marmur grot ma około 300 mln lat, a sanktuarium pomaga naukowcom badać dawne zmiany klimatu (Consejo de Monumentos Nacionales)",
-    "zrodla": [
-      "https://www.monumentos.gob.cl/monumentos/santuarios-de-la-naturaleza/capillas-de-marmol",
-      "https://es.wikipedia.org/wiki/Capilla_de_M%C3%A1rmol",
-      "https://chileestuyo.cl/catedrales-de-marmol-carretera-austral/",
-      "https://www.diarioregionalaysen.cl/noticia/turismo/2021/06/la-inconmensurable-belleza-de-las-capillas-de-marmol",
-      "https://en.wikipedia.org/wiki/General_Carrera_Lake",
-      "https://lakepedia.com/lake/buenos-aires.html",
-      "https://www.visitchile.org/blog/marble-caves-guide",
-      "https://www.laidbacktrip.com/posts/marble-caves-rio-tranquilo-chile",
-      "https://atlasobscura.com/places/marble-caves-of-chile-chico",
-      "https://www.memoriachilena.gob.cl/602/w3-article-620.html",
-      "https://www.nationalgeographic.com/travel/article/patagonia-aysen-region-chile",
-      "https://www.chile.travel/en/atws-2025-chile-aysen",
-      "https://www.rutadelosparques.org/parque-nacional-laguna-san-rafael/",
-      "https://en.wikipedia.org/wiki/Carretera_Austral"
-    ],
-    "zdjecie": "Pexels 30427242 Armelle Bernard (główne); 1136935 Rodrigo Molina; 14546399 Diego Gonzalez; 36718305 Consuelo Bravo; 8446266 Diego Ortiz (karta)",
-    "afiliacja": {
-      "partner": "getyourguide",
-      "q": "Puerto Rio Tranquilo Marble Caves",
-      "cmp": "www_capillas_de_marmol_chile_marmurowe_jaskinie_jezioro_general_"
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-22",
-    "slug": "kioto-autobus-dwie-ceny-360-jenow-turysci-200-mieszkancy-od-2027",
-    "temat": "Kioto: rada miejska (8.12.2026) uchwaliła dwie ceny w autobusach, 360 jenów dla turystów i 200 dla mieszkańców, od roku fiskalnego 2027, po zgodzie rządu",
-    "tag": "Trendy",
-    "kategoria": "newsy",
-    "forma": "",
-    "otwarcie": "",
-    "ciekawostka": "",
-    "wariant": "1 Przewodnik",
-    "zdjecie": [
-      "Pexels 16514702 Ayyeee Ayyeee (główne)",
-      "36717832 Irina Senti"
-    ],
-    "zrodla": [
-      "https://www.nippon.com/en/articles/-/58558",
-      "https://www.alojapan.com/1574389/kyoto-approves-dual-pricing-bus-fares-to-tackle-overtourism/",
-      "https://www.timeout.com/tokyo/news/kyoto-wants-to-raise-bus-fares-for-visitors-121026",
-      "https://scmp.com/week-asia/economics/article/3378074/how-much-extra-will-tourists-pay-japan-kyotos-bus-fare-hike-tests-limits",
-      "https://kyoto.travel/en/travel-inspiration/limited-express-buses-increased-frequency-of-city-buses-useful-for-sightseeing/"
-    ],
-    "afiliacja": {
-      "decyzja": "NIE",
-      "powod": "news o cenach biletów, nie o ciekawym miejscu lub wydarzeniu kulturalnym"
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-22",
-    "slug": "kazimierz-nowak-rowerem-przez-afryke-1931-1936-40-tysiecy-km",
-    "temat": "Kazimierz Nowak: rowerem przez Afrykę 1931–1936, ok. 40 tys. km, powrót do Polski 22/23 grudnia 1936 (90. rocznica)",
-    "tag": "Trendy",
-    "kategoria": "ciekawostki",
-    "wariant": "",
-    "forma": "oś czasu",
-    "otwarcie": "W nocy z 22 na 23 grudnia 1936 roku, czyli dokładnie dziewięćdziesiąt lat temu, granicę niemiecko-polską przekroczył człowiek, który ponad pięć lat wcześniej wyjechał do Afryki z siedmioletnim rowerem.",
-    "ciekawostka": "Nowak wyruszył z Trypolisu 26 listopada 1931, dotarł do Przylądka Igielnego 30 kwietnia 1934 i wrócił zachodnią stroną Afryki do Algieru; łącznie ok. 40 tys. km (National Geographic Traveler, National Geographic Historia, Culture.pl, Wikipedia, kazimierznowak.pl).",
-    "zrodla": [
-      "https://www.national-geographic.pl/traveler/kierunki/pierwszy-backpacker-ii-rzeczypospolitej/",
-      "https://www.national-geographic.pl/historia/kazimierz-nowak-podroznik-i-zapalony-cyklista-kim-byl-zapomniany-pionier-polskiego-reportazu/",
-      "https://culture.pl/en/article/kazmierz-nowak-polish-adventurer-in-africa",
-      "https://en.wikipedia.org/wiki/Kazimierz_Nowak",
-      "https://kazimierznowak.pl/blog/2000/01/01/biography/"
-    ],
-    "afiliacja": {
-      "decyzja": "NIE"
-    },
-    "zdjecie": {
-      "id": 35373033,
-      "fotograf": "Małgorzata Anna",
-      "w_tresci": {
-        "id": 8934535,
-        "fotograf": "Pack2Ride"
-      }
-    },
-    "tryb": "AUTO"
-  },
-  {
-    "data": "2026-12-23",
-    "slug": "benidorm-plaze-wiezowce-historia-kiedy-jechac",
-    "temat": "Benidorm: przewodnik przez pięć mitów (historia, plan z 1956 roku, Intempo, plaże, Serra Gelada, pogoda, dojazd)",
-    "tag": "Kierunki",
-    "kategoria": "miejsca",
-    "forma": "mit kontra fakt",
-    "otwarcie": "O Benidormie wszyscy coś wiedzą, nawet ci, którzy nigdy tam nie byli: beton, leżaki, Brytyjczycy i karaoke do rana.",
-    "ciekawostka": "W 1978 roku wodę dla Benidormu przywoziły statki-cysterny; źródło: Xataka, ONCE",
-    "wariant": "",
-    "zdjecie": [
-      "Pexels 33739349 Emilio Sánchez Hernández (główne)",
-      "34975837 ronyescobarphoto",
-      "8894329 Miguel Del Cano",
-      "14058452 Jimmy Ramírez",
-      "28350708 Martijn van Vliet (moduł lotów)"
-    ],
-    "zrodla": [
-      "https://benidorm.org/en/page/history-benidorm",
-      "https://web.ua.es/pedrozaragoza.com/hitos/index.html",
-      "https://valenciaplaza.com/benidorm-erase-una-vez-un-plan",
-      "https://www.dezeen.com/2013/08/20/elevators-skyscraper-with-no-elevators-hoax/",
-      "https://www.xataka.com/ecologia-y-naturaleza/1978-benidorm-empezo-a-traer-agua-barcos-crisis-abastecimiento-hoy-ejemplo-gestion-hidrica",
-      "https://www.comunitatvalenciana.com/es/alacant-alicante/altea/espais-naturals/parc-natural-de-serra-gelada",
-      "https://hosbec.com/la-puerta-de-la-temporada-baja-modera-la-ocupacion-hotelera-que-vuelve-a-situarse-en-valores-por-debajo-de-2025/"
-    ],
-    "afiliacja": {
-      "partner": "kiwi",
-      "subid": "www_benidorm_przewodnik"
-    },
-    "tryb": "NA PROŚBĘ"
-  }
+  "zdjecie": [
+   "39381429",
+   "5429714"
+  ],
+  "tryb": "NA PROŚBĘ"
+ }
 ]
