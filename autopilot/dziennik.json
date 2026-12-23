@@ -977,5 +977,37 @@
       }
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-23",
+    "slug": "benidorm-plaze-wiezowce-historia-kiedy-jechac",
+    "temat": "Benidorm: przewodnik przez pięć mitów (historia, plan z 1956 roku, Intempo, plaże, Serra Gelada, pogoda, dojazd)",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "mit kontra fakt",
+    "otwarcie": "O Benidormie wszyscy coś wiedzą, nawet ci, którzy nigdy tam nie byli: beton, leżaki, Brytyjczycy i karaoke do rana.",
+    "ciekawostka": "W 1978 roku wodę dla Benidormu przywoziły statki-cysterny; źródło: Xataka, ONCE",
+    "wariant": "",
+    "zdjecie": [
+      "Pexels 33739349 Emilio Sánchez Hernández (główne)",
+      "34975837 ronyescobarphoto",
+      "8894329 Miguel Del Cano",
+      "14058452 Jimmy Ramírez",
+      "28350708 Martijn van Vliet (moduł lotów)"
+    ],
+    "zrodla": [
+      "https://benidorm.org/en/page/history-benidorm",
+      "https://web.ua.es/pedrozaragoza.com/hitos/index.html",
+      "https://valenciaplaza.com/benidorm-erase-una-vez-un-plan",
+      "https://www.dezeen.com/2013/08/20/elevators-skyscraper-with-no-elevators-hoax/",
+      "https://www.xataka.com/ecologia-y-naturaleza/1978-benidorm-empezo-a-traer-agua-barcos-crisis-abastecimiento-hoy-ejemplo-gestion-hidrica",
+      "https://www.comunitatvalenciana.com/es/alacant-alicante/altea/espais-naturals/parc-natural-de-serra-gelada",
+      "https://hosbec.com/la-puerta-de-la-temporada-baja-modera-la-ocupacion-hotelera-que-vuelve-a-situarse-en-valores-por-debajo-de-2025/"
+    ],
+    "afiliacja": {
+      "partner": "kiwi",
+      "subid": "www_benidorm_przewodnik"
+    },
+    "tryb": "NA PROŚBĘ"
   }
 ]
