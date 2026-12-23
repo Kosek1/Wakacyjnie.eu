@@ -1157,5 +1157,53 @@
       "powod": "news bez wyjątkowego uzasadnienia"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-23",
+    "slug": "salar-de-uyuni-boliwia-77-cm-roznicy-wysokosci-lustro-w-porze-deszczowej",
+    "temat": "Salar de Uyuni (Boliwia): ok. 10 000 km² soli, 77 cm różnicy wysokości, lustro w porze deszczowej, cmentarz pociągów, Laguna Colorada",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "liczba-szok",
+    "otwarcie": "Siedemdziesiąt siedem centymetrów. Tyle wynosi różnica wysokości między najwyższym a najniższym punktem płata Salar de Uyuni o wymiarach 45 na 54 kilometry, który zmierzyli badacze.",
+    "ciekawostka": "Flamingo Jamesa opisano w 1850 r., po 1909 r. uznano go za wymarłego, a kolonię lęgową odnaleziono w 1957 r. na ok. 4278 m (Cornell Lab, All About Birds).",
+    "zrodla": [
+      "https://www.nationalgeographic.com/travel/article/how-to-see-salar-de-uyuni-salt-flats-bolivia",
+      "https://www.fertur-travel.com/blog/2022/when-to-visit-the-salar-de-uyuni-salt-flats-of-bolivia/13331/",
+      "https://www.kiwi.com/stories/uyuni-salt-flats-on-a-budget/",
+      "https://www.fodors.com/world/south-america/bolivia/experiences/news/photos/salar-de-uyuni-101-how-to-visit-the-largest-salt-flat-in-the-world",
+      "https://www.esa.int/spaceinimages/Images/2017/07/Uyuni_salt_flat_Bolivia",
+      "https://scripps.ucsd.edu/news/hills-and-valleys-earths-largest-salt-flat",
+      "https://daily.jstor.org/salar-de-uyuni/",
+      "https://www.atlasobscura.com/articles/bolivia-salt-flat-lithium-space.amp",
+      "https://theculturetrip.com/south-america/bolivia/articles/welcome-to-bolivias-haunting-train-graveyard",
+      "https://www.historyhit.com/locations/train-cemetery/",
+      "https://rsis.ramsar.org/ris/489",
+      "https://www.intrepidtravel.com/adventures/your-guide-to-laguna-colorada-bolivia/",
+      "https://www.allaboutbirds.org/news/flamingos-of-the-altiplano-high-in-the-bolivian-andes/"
+    ],
+    "zdjecie": [
+      {
+        "id": 2613112,
+        "fotograf": "Leonardo Rossatti"
+      },
+      {
+        "id": 5987086,
+        "fotograf": "Loïc Alejandro"
+      },
+      {
+        "id": 6465921,
+        "fotograf": "Loïc Alejandro"
+      },
+      {
+        "id": 6792494,
+        "fotograf": "Nair Cristopher Sánchez Muñoz"
+      }
+    ],
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "brak potwierdzonej strony oferty GetYourGuide dla miejsca (nie udało się jej otworzyć w tym uruchomieniu)"
+    },
+    "tryb": "AUTO"
   }
 ]
