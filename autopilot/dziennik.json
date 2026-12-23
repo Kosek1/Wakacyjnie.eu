@@ -1205,5 +1205,32 @@
       "powod": "brak potwierdzonej strony oferty GetYourGuide dla miejsca (nie udało się jej otworzyć w tym uruchomieniu)"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-23",
+    "slug": "najpopularniejsze-miejsca-2027-kalendarz-wakacyjny",
+    "temat": "Kalendarz wakacyjny 2027: 12 miejsc na 12 miesięcy, przypięty na stronie głównej",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "oś czasu",
+    "otwarcie": "Egipt wyprzedził Hiszpanię.",
+    "ciekawostka": "Karnawał w Santa Cruz de Tenerife 2027 przesunięto o dwa tygodnie",
+    "zrodla": [
+      "https://www.national-geographic.pl/traveler/kierunki/polacy-nie-czekaja-na-last-minute-ten-kierunek-jest-juz-hitem-rezerwacji-na-lato-2027/",
+      "https://xyz.pl/?p=255275",
+      "https://www.weather2travel.com/climate-guides/mediterranean/"
+    ],
+    "afiliacja": {
+      "partner": "kiwi + getyourguide",
+      "subid": "www_miejsca_2027_01_hurghada … 12_hanoi",
+      "cmp": "www_miejsca_2027_<miejsce>"
+    },
+    "zdjecie": [
+      "373409",
+      "13593499",
+      "15552997",
+      "14689770"
+    ],
+    "tryb": "NA PROŚBĘ"
   }
 ]

@@ -151,8 +151,52 @@
   </header>
 
   <main id="start">
+      <!-- PRZYPIĘTE: Kalendarz wakacyjny 2027 (żeby odpiąć, usuń wszystko do znacznika KONIEC PRZYPIĘTE) -->
+      <style>
+        .pin27{ position:relative; overflow:hidden; border-radius:22px; margin-top:0; background:#0d4f78; color:#fff; isolation:isolate; }
+        .pin27-img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 40%; z-index:-2; }
+        .pin27::before{ content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(6,38,62,.62) 0%,rgba(6,38,62,.5) 45%,rgba(6,38,62,.88) 100%); }
+        .pin27-main{ display:block; padding:1.35rem 1.25rem 1.1rem; }
+        .pin27-t{ font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:800; font-size:clamp(1.75rem,4.6vw,3.3rem); line-height:1.04; letter-spacing:-.032em; max-width:15em; text-wrap:balance; }
+        .pin27-p{ margin-top:.65rem; max-width:34rem; font-size:15px; line-height:1.5; color:rgba(255,255,255,.93); }
+        .pin27-cta{ display:flex; width:fit-content; align-items:center; min-height:46px; margin-top:0; padding:0 1.35rem; border-radius:999px; background:#fff; color:#141310; font-size:14.5px; font-weight:700; transition:transform .16s cubic-bezier(.23,1,.32,1); }
+        .pin27-main:active .pin27-cta{ transform:scale(.97); }
+        .pin27-m{ display:flex; overflow-x:auto; scrollbar-width:none; scroll-snap-type:x proximity; border-top:1px solid rgba(255,255,255,.28); }
+        .pin27-m::-webkit-scrollbar{ display:none; }
+        .pin27-m a{ flex:0 0 auto; min-width:98px; padding:.7rem .9rem .8rem; scroll-snap-align:start; border-right:1px solid rgba(255,255,255,.2); line-height:1.25; transition:background .16s; }
+        .pin27-m a:last-child{ border-right:0; }
+        .pin27-m a:hover{ background:rgba(255,255,255,.14); }
+        .pin27-m span{ display:block; font-size:12px; color:rgba(255,255,255,.85); }
+        .pin27-m b{ display:block; font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-size:14px; font-weight:700; white-space:nowrap; }
+        .pin27 a:focus-visible{ outline:3px solid #fff; outline-offset:-4px; }
+        @media (min-width:640px){ .pin27-main{ padding:2.4rem 2.4rem 1.9rem; } .pin27-p{ font-size:16.5px; } }
+        @media (min-width:1024px){ .pin27-m{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); } .pin27-m a{ min-width:0; padding:.75rem .5rem .85rem .8rem; } .pin27-m b{ font-size:13px; letter-spacing:-.01em; } }
+      </style>
+      <div class="sec !mt-0"><section class="pin27" aria-label="Kalendarz wakacyjny 2027">
+        <img class="pin27-img" src="https://images.pexels.com/photos/373409/pexels-photo-373409.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" decoding="async" onerror="this.remove()" />
+        <a class="pin27-main" href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny">
+          <h2 class="pin27-t">Kalendarz wakacyjny 2027</h2>
+          <p class="pin27-p">Najpopularniejsze miejsca z Polski, po jednym na każdy miesiąc. Z terminem, liczbą dni urlopu, lotami i atrakcjami.</p>
+          <span class="pin27-cta">Otwórz kalendarz</span>
+        </a>
+        <nav class="pin27-m" aria-label="Wybierz miesiąc">
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#styczen"><span>Styczeń</span><b>Hurghada</b></a>
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#luty"><span>Luty</span><b>Teneryfa</b></a>
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#marzec"><span>Marzec</span><b>Malta</b></a>
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#kwiecien"><span>Kwiecień</span><b>Sycylia</b></a>
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#maj"><span>Maj</span><b>Pafos</b></a>
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#czerwiec"><span>Czerwiec</span><b>Nesebyr</b></a>
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#lipiec"><span>Lipiec</span><b>Dubrownik</b></a>
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#sierpien"><span>Sierpień</span><b>Malaga</b></a>
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#wrzesien"><span>Wrzesień</span><b>Kreta</b></a>
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#pazdziernik"><span>Październik</span><b>Antalya</b></a>
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#listopad"><span>Listopad</span><b>Marrakesz</b></a>
+          <a href="/artykuly/najpopularniejsze-miejsca-2027-kalendarz-wakacyjny#grudzien"><span>Grudzień</span><b>Hanoi</b></a>
+        </nav>
+      </section></div>
+      <!-- KONIEC PRZYPIĘTE -->
     <!-- NAJWAŻNIEJSZE -->
-    <section class="sec !mt-0" aria-label="Najważniejsze">
+    <section class="sec" aria-label="Najważniejsze">
       <a id="lead" class="block" href="#">
         <div class="cover relative aspect-[16/10] rounded-xl overflow-hidden skel"></div>
         <div class="skel h-5 w-4/5 mt-3"></div>
