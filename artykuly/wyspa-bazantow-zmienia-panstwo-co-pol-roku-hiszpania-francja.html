@@ -754,12 +754,12 @@
         <p>Nie. Wstęp jest zamknięty przez cały rok, z rzadkimi wyjątkami na dni dziedzictwa. Czasem przy niskiej wodzie od hiszpańskiej strony da się prawie dojść suchą stopą, ale zakaz obowiązuje także wtedy.</p>
         <p>Wyspę dobrze widać za to z brzegu, na przykład ze ścieżki nad Bidasoą w Hendaye. Kilka kilometrów dalej rzeka wpada do zatoki, tej ze zdjęcia na początku tekstu. Najłatwiej połączyć to z wyjazdem do San Sebastián, oddalonego o jakieś 20 kilometrów. Można zjeść śniadanie w Hiszpanii, przejść przez most do Francji i po drodze spojrzeć na jedyny kawałek Europy, który zależnie od miesiąca leży raz w jednym kraju, raz w drugim.</p>
         <style>
-.ow-at{margin:3.25rem 0;padding:24px 20px 20px;border-radius:28px;background:#fff;box-shadow:0 0 0 1px rgba(28,26,22,.06),0 24px 48px -32px rgba(20,19,16,.28);font-family:'Inter',sans-serif;color:#1c1a16}
+.ow-at{margin:3.25rem 0 !important;padding:24px 20px 20px;border-radius:28px;background:#fff;box-shadow:0 0 0 1px rgba(28,26,22,.06),0 24px 48px -32px rgba(20,19,16,.28);font-family:'Inter',sans-serif;color:#1c1a16}
 .ow-at p{margin:0;text-wrap:pretty}
 .ow-at__top{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;line-height:1.3}
 .ow-at__k{font-weight:600;color:#b34a22}
 .ow-at__l{color:#6f695d}
-.ow-at__title{margin-top:10px !important;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;line-height:1.16;letter-spacing:-.025em;text-wrap:balance !important}
+.ow-at__title{margin-top:10px !important;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;line-height:1.16;letter-spacing:-.025em;word-spacing:.06em;text-wrap:balance !important}
 .ow-at__lead{margin-top:8px !important;font-size:15.5px;line-height:1.55;color:#4a463c}
 .ow-at__list{list-style:none;margin:14px 0 0;padding:0}
 .ow-at__list li{margin:0;padding:0}
@@ -772,19 +772,21 @@
 .ow-at__h{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:16.5px;line-height:1.25;letter-spacing:-.015em;text-wrap:balance}
 .ow-at__t{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:#5c5648;text-wrap:pretty}
 .ow-at__go{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#f4efe6;color:#1c1a16;transition:background-color 160ms ease,color 160ms ease}
+.ow-at__go b{display:none}
 .ow-at__foot{display:flex;align-items:center;gap:14px;margin-top:6px;padding-top:16px;border-top:1px solid rgba(28,26,22,.08)}
 .ow-at__foot img{flex:none;display:block;height:30px;width:auto;margin:0}
 .ow-at__foot p{font-size:12.5px;line-height:1.45;color:#6f695d}
 @media(min-width:640px){
-.ow-at{margin:4.5rem 0;padding:36px 36px 28px;border-radius:32px}
+.ow-at{margin:4rem 0 !important;padding:36px 36px 28px;border-radius:32px}
 .ow-at__title{margin-top:12px !important;font-size:34px;line-height:1.08;letter-spacing:-.035em}
 .ow-at__lead{margin-top:12px !important;font-size:16.5px;max-width:52ch}
 .ow-at__list{margin-top:20px}
-.ow-at__a{grid-template-columns:168px minmax(0,1fr) 44px;gap:24px;padding:18px 0}
+.ow-at__a{grid-template-columns:168px minmax(0,1fr) auto;gap:24px;padding:18px 0}
 .ow-at__img{height:112px;border-radius:20px}
 .ow-at__h{font-size:20px;letter-spacing:-.02em}
 .ow-at__t{margin-top:6px;font-size:15px;line-height:1.5}
-.ow-at__go{width:44px;height:44px}
+.ow-at__go{display:flex;align-items:center;gap:8px;width:auto;height:42px;padding:0 16px 0 18px;border-radius:999px}
+.ow-at__go b{display:block;font-size:14px;font-weight:600}
 }
 @media(hover:hover) and (pointer:fine){.ow-at__a:hover .ow-at__go{background:#b34a22;color:#fff}}
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.ow-at__img img{transition:transform 600ms cubic-bezier(.23,1,.32,1)}.ow-at__a:hover img{transform:scale(1.05)}}
@@ -795,9 +797,9 @@
   <p class="ow-at__title">San Sebastián leży tuż obok</p>
   <p class="ow-at__lead">Na wyspę cię nie wpuszczą, ale okolica wynagradza to z nawiązką, zwłaszcza przy barze.</p>
   <ul class="ow-at__list">
-    <li><a class="ow-at__a" href="https://www.getyourguide.com/s/?partner_id=WCVDVJO&amp;q=San%20Sebastian%20pintxos%20tour&amp;cmp=www_wyspa_bazantow_pintxos" target="_blank" rel="sponsored nofollow noopener"><span class="ow-at__img" style="--p:50% 50%"><img src="https://images.pexels.com/photos/37112175/pexels-photo-37112175.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Kolorowe przekąski na desce, zdjęcie poglądowe" loading="lazy" decoding="async" onerror="this.remove()"></span><span><span class="ow-at__h">Wieczór z pintxos</span><span class="ow-at__t">Od baru do baru po starym mieście, z małą kanapką w każdym.</span></span><span class="ow-at__go"><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
-    <li><a class="ow-at__a" href="https://www.getyourguide.com/s/?partner_id=WCVDVJO&amp;q=San%20Sebastian%20boat%20tour%20La%20Concha&amp;cmp=www_wyspa_bazantow_zatoka" target="_blank" rel="sponsored nofollow noopener"><span class="ow-at__img" style="--p:55% 55%"><img src="https://images.pexels.com/photos/22481875/pexels-photo-22481875.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Zatoka La Concha w San Sebastián z lotu ptaka" loading="lazy" decoding="async" onerror="this.remove()"></span><span><span class="ow-at__h">Zatoka La Concha z łodzi</span><span class="ow-at__t">Krótki rejs z widokiem na miasto i przystankiem na wyspie Santa Clara.</span></span><span class="ow-at__go"><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
-    <li><a class="ow-at__a" href="https://www.getyourguide.com/s/?partner_id=WCVDVJO&amp;q=San%20Sebastian%20Biarritz%20Hondarribia%20day%20trip&amp;cmp=www_wyspa_bazantow_baskowie" target="_blank" rel="sponsored nofollow noopener"><span class="ow-at__img" style="--p:50% 60%"><img src="https://images.pexels.com/photos/40593827/pexels-photo-40593827.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Baskijskie domy w Saint-Jean-de-Luz" loading="lazy" decoding="async" onerror="this.remove()"></span><span><span class="ow-at__h">Dwa kraje w jeden dzień</span><span class="ow-at__t">Hondarribia, Saint-Jean-de-Luz i Biarritz, czyli granica w praktyce.</span></span><span class="ow-at__go"><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+    <li><a class="ow-at__a" href="https://www.getyourguide.com/s/?partner_id=WCVDVJO&amp;q=San%20Sebastian%20pintxos%20tour&amp;cmp=www_wyspa_bazantow_pintxos" target="_blank" rel="sponsored nofollow noopener"><span class="ow-at__img" style="--p:50% 50%"><img src="https://images.pexels.com/photos/37112175/pexels-photo-37112175.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Kolorowe przekąski na desce, zdjęcie poglądowe" loading="lazy" decoding="async" onerror="this.remove()"></span><span><span class="ow-at__h">Wieczór z pintxos</span><span class="ow-at__t">Od baru do baru po starym mieście, z małą kanapką w każdym.</span></span><span class="ow-at__go"><b>Zobacz</b><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+    <li><a class="ow-at__a" href="https://www.getyourguide.com/s/?partner_id=WCVDVJO&amp;q=San%20Sebastian%20boat%20tour%20La%20Concha&amp;cmp=www_wyspa_bazantow_zatoka" target="_blank" rel="sponsored nofollow noopener"><span class="ow-at__img" style="--p:55% 55%"><img src="https://images.pexels.com/photos/22481875/pexels-photo-22481875.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Zatoka La Concha w San Sebastián z lotu ptaka" loading="lazy" decoding="async" onerror="this.remove()"></span><span><span class="ow-at__h">Zatoka La Concha z łodzi</span><span class="ow-at__t">Krótki rejs z widokiem na miasto i przystankiem na wyspie Santa Clara.</span></span><span class="ow-at__go"><b>Zobacz</b><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+    <li><a class="ow-at__a" href="https://www.getyourguide.com/s/?partner_id=WCVDVJO&amp;q=San%20Sebastian%20Biarritz%20Hondarribia%20day%20trip&amp;cmp=www_wyspa_bazantow_baskowie" target="_blank" rel="sponsored nofollow noopener"><span class="ow-at__img" style="--p:50% 60%"><img src="https://images.pexels.com/photos/40593827/pexels-photo-40593827.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Baskijskie domy w Saint-Jean-de-Luz" loading="lazy" decoding="async" onerror="this.remove()"></span><span><span class="ow-at__h">Dwa kraje w jeden dzień</span><span class="ow-at__t">Hondarribia, Saint-Jean-de-Luz i Biarritz, czyli granica w praktyce.</span></span><span class="ow-at__go"><b>Zobacz</b><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
   </ul>
   <div class="ow-at__foot"><img src="/assets/partners/getyourguide.png" alt="GetYourGuide" width="38" height="30"><p>Gdy zarezerwujesz przez te linki, OgarnijWakacje.pl dostaje prowizję. Cena się dla ciebie nie zmienia.</p></div>
 </aside>
