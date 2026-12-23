@@ -303,7 +303,7 @@
     <div class="flex items-start gap-3 flex-1">
       <span class="grid place-items-center w-9 h-9 rounded-full bg-accent-100 text-accent-600 shrink-0"><i data-lucide="cookie" class="w-4.5 h-4.5"></i></span>
       <p class="text-[13.5px] text-ink-600 leading-relaxed">
-        Używamy plików cookie niezbędnych do działania strony oraz — po Twojej zgodzie — do analizy ruchu i poprawy jakości treści. Możesz zaakceptować wszystkie albo tylko niezbędne. Więcej w
+        Używamy plików cookie niezbędnych do działania strony oraz — po Twojej zgodzie — do analizy ruchu, poprawy jakości treści i rozliczania linków partnerskich. Możesz zaakceptować wszystkie albo tylko niezbędne. Więcej w
         <a href="polityka-prywatnosci.html" class="underline hover:text-ink-900">polityce prywatności</a>.
       </p>
     </div>
@@ -437,13 +437,16 @@
       setTimeout(() => banner.classList.add('hidden'), reducedMotion ? 0 : 260);
     }
     function setConsent(value) {
-      try { localStorage.setItem(KEY, value); } catch (e) {}
+      try { localStorage.setItem(KEY, value); localStorage.setItem(KEY + '_v', '2'); } catch (e) {}
       hide();
     }
 
     let stored = null;
     try { stored = localStorage.getItem(KEY); } catch (e) {}
-    if (!stored) show();
+    // wersja 2 = zgoda obejmuje też partnerów; kto zaakceptował starszą treść, zobaczy baner ponownie
+    let version = null;
+    try { version = localStorage.getItem(KEY + '_v'); } catch (e) {}
+    if (!stored || (stored === 'accepted' && version !== '2')) show();
 
     acceptBtn.addEventListener('click', () => setConsent('accepted'));
     rejectBtn.addEventListener('click', () => setConsent('rejected'));

@@ -12,6 +12,20 @@
     if (window.matchMedia('(max-width: 639px)').matches) location.replace('/mobile.html');
   }catch(e){} })();
 </script>
+<!-- Travelpayouts Drive: tylko strona główna i tylko po zgodzie na cookies (wersja 2 banera) -->
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  window.owLoadDrive = function () {
+      if (window.owDriveLoaded || !/^\/(index(\.html)?)?$/.test(location.pathname)) return;
+      try { if (localStorage.getItem('ow_cookie_consent') !== 'accepted' || localStorage.getItem('ow_cookie_consent_v') !== '2') return; } catch (e) { return; }
+      window.owDriveLoaded = true;
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://tpembars.com/NTc3NDM0.js?t=577434';
+      document.head.appendChild(script);
+  };
+  window.owLoadDrive();
+</script>
 <title>OgarnijWakacje.pl — Zaplanuj wyjazd bez chaosu</title>
 <meta name="description" content="Newsy, ciekawostki i wszystko przed Twoim wyjazdem — a gdy już wiesz dokąd, OgarnijWakacje.pl pomoże Ci to poukładać: plan podróży, listy pakowania i wspólny budżet w jednej aplikacji." />
 <link rel="canonical" href="https://ogarnijwakacje.pl/" />
@@ -1462,7 +1476,7 @@
     <div class="flex items-start gap-3 flex-1">
       <span class="grid place-items-center w-9 h-9 rounded-full bg-accent-100 text-accent-600 shrink-0"><i data-lucide="cookie" class="w-4.5 h-4.5"></i></span>
       <p class="text-[13.5px] text-ink-600 leading-relaxed">
-        Używamy plików cookie niezbędnych do działania strony oraz — po Twojej zgodzie — do analizy ruchu i poprawy jakości treści. Możesz zaakceptować wszystkie albo tylko niezbędne. Więcej w
+        Używamy plików cookie niezbędnych do działania strony oraz — po Twojej zgodzie — do analizy ruchu, poprawy jakości treści i rozliczania linków partnerskich. Możesz zaakceptować wszystkie albo tylko niezbędne. Więcej w
         <a class='underline hover:text-ink-900' href='/polityka-prywatnosci.html'>polityce prywatności</a>.
       </p>
     </div>
@@ -2583,13 +2597,17 @@
       setTimeout(() => banner.classList.add('hidden'), reducedMotion ? 0 : 260);
     }
     function setConsent(value) {
-      try { localStorage.setItem(KEY, value); } catch (e) { /* prywatny tryb przeglądania itp. */ }
+      try { localStorage.setItem(KEY, value); localStorage.setItem(KEY + '_v', '2'); } catch (e) { /* prywatny tryb przeglądania itp. */ }
+      if (window.owLoadDrive) window.owLoadDrive();
       hide();
     }
 
     let stored = null;
     try { stored = localStorage.getItem(KEY); } catch (e) {}
-    if (!stored) show();
+    // wersja 2 = zgoda obejmuje też partnerów; kto zaakceptował starszą treść, zobaczy baner ponownie
+    let version = null;
+    try { version = localStorage.getItem(KEY + '_v'); } catch (e) {}
+    if (!stored || (stored === 'accepted' && version !== '2')) show();
 
     acceptBtn.addEventListener('click', () => setConsent('accepted'));
     rejectBtn.addEventListener('click', () => setConsent('rejected'));
