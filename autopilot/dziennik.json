@@ -1009,5 +1009,119 @@
       "subid": "www_benidorm_przewodnik"
     },
     "tryb": "NA PROŚBĘ"
+  },
+  {
+    "data": "2026-12-23",
+    "slug": "madera-poludnie-czy-polnoc-lewady-las-laurowy-loty-z-polski",
+    "temat": "Madera: porównanie południa i północy, lotnisko na palach, lewady, las laurowy, loty z Polski",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "wariant": "",
+    "forma": "porównanie",
+    "otwarcie": "Na Maderze można zjeść śniadanie w słońcu, a po godzinie jazdy szukać kurtki.",
+    "ciekawostka": "Ok. 3100 km lewad, z tego ok. 80 km w tunelach (UNESCO)",
+    "zrodla": [
+      "https://whc.unesco.org/fr/listesindicatives/6230/",
+      "https://en.wikipedia.org/wiki/Funchal",
+      "https://en.wikipedia.org/wiki/Madeira_Airport",
+      "https://madera-online.pl/loty-na-madere/",
+      "https://madeirainfo.com/trails-booking",
+      "https://madeirahiking.org/trails/pr1",
+      "https://www.visitmadeira.com/en-gb/explore/detalhe/monte-sledges"
+    ],
+    "afiliacja": {
+      "partner": "kiwi",
+      "subid": "www_madera_przewodnik"
+    },
+    "zdjecie": [
+      "9499007",
+      "35466573",
+      "33232305",
+      "33454700"
+    ],
+    "tryb": "NA PROŚBĘ"
+  },
+  {
+    "data": "2026-12-23",
+    "slug": "meteory-grecja-klasztory-na-skalach-ktore-otwarte-dojazd",
+    "temat": "Meteory: klasztory na skałach, dni otwarcia, dojazd",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "wariant": "",
+    "forma": "trzy rzeczy",
+    "otwarcie": "Trzy rzeczy zaskakują w Meteorach najbardziej.",
+    "ciekawostka": "Mur w jaskini Teopetra sprzed ok. 23 tys. lat",
+    "zrodla": [
+      "https://visitgreece.gr/experiences/religious-tourism/monasteries/meteora-monasteries/",
+      "https://en.wikipedia.org/wiki/Meteora",
+      "https://meteora.com/meteora-monasteries-opening-hours/",
+      "https://visitmeteora.travel/monasteries-opening-hours-and-days/",
+      "https://travelcoolplaces.com/athens-to-meteora/",
+      "https://greekreporter.com/2026/11/05/worls-oldest-wall-greece-cave/"
+    ],
+    "afiliacja": {
+      "partner": "getyourguide",
+      "q": "Meteora monasteries",
+      "cmp": "www_meteory_grecja_klasztory_na_skalach_ktore_otwarte_dojazd"
+    },
+    "zdjecie": [
+      "37844965",
+      "28825813",
+      "14433261",
+      "38960325"
+    ],
+    "tryb": "NA PROŚBĘ"
+  },
+  {
+    "data": "2026-12-23",
+    "slug": "wyspa-bazantow-zmienia-panstwo-co-pol-roku-hiszpania-francja",
+    "temat": "Wyspa Bażantów: zmiana administracji co pół roku, 1 lutego 2027 znów Hiszpania",
+    "tag": "Trendy",
+    "kategoria": "ciekawostki",
+    "wariant": "",
+    "forma": "scena",
+    "otwarcie": "Dwóch oficerów marynarki wygłasza krótkie przemówienia.",
+    "ciekawostka": "Spotkanie królów na wyspie w 1660 roku przygotowywał Velázquez",
+    "zrodla": [
+      "https://www.infobae.com/espana/agencias/2026/07/29/espana-traspasa-a-francia-la-jurisdiccion-semestral-de-la-isla-de-los-faisanes-el-condominio-mas-pequeno-del-mundo/",
+      "https://en.wikipedia.org/wiki/Pheasant_Island",
+      "https://www.connexionfrance.com/article/Mag/Explore-France/The-tiny-Basque-island-that-is-both-French-and-Spanish",
+      "https://www.ucm.es/arteypalabra/xii-de-la-jornada-Irun-enfermedad-y-muerte"
+    ],
+    "afiliacja": {
+      "decyzja": "NIE"
+    },
+    "zdjecie": [
+      "13433481",
+      "14423261"
+    ],
+    "tryb": "NA PROŚBĘ"
+  },
+  {
+    "data": "2026-12-23",
+    "slug": "whittier-alaska-miasto-w-jednym-bloku-begich-towers",
+    "temat": "Whittier: miasto w jednym bloku",
+    "tag": "Trendy",
+    "kategoria": "ciekawostki",
+    "wariant": "",
+    "forma": "mini-reportaż",
+    "otwarcie": "Poranek w Whittier: za oknem śnieżyca i wiatr, który potrafi wiać blisko sto kilometrów na godzinę.",
+    "ciekawostka": "Do szkoły idzie się podziemnym tunelem z bloku",
+    "zrodla": [
+      "https://www.npr.org/18/378162264/welcome-to-whittier-alaska-a-community-under-one-roof",
+      "https://www.snopes.com/fact-check/whittier-alaska-residents-building/",
+      "https://en.wikipedia.org/wiki/Whittier,_Alaska",
+      "https://alaskaroadtrip.com/blog/how-does-the-whittier-tunnel-work"
+    ],
+    "afiliacja": {
+      "partner": "getyourguide",
+      "q": "Whittier Prince William Sound glacier cruise",
+      "cmp": "www_whittier_alaska_miasto_w_jednym_bloku_begich_towers"
+    },
+    "zdjecie": [
+      "39381429",
+      "5429714"
+    ],
+    "tryb": "NA PROŚBĘ"
   }
 ]
