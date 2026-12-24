@@ -1257,5 +1257,36 @@
       "30492394 (Tobi & Chris)"
     ],
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-24",
+    "slug": "strzelecki-kosciuszko-ktory-szczyt-zdobyl-w-1840-spor-townsend",
+    "temat": "Strzelecki i góra Kosciuszko: spór, na który z dwóch szczytów (2228 m i Townsend 2209 m) wszedł w 1840 roku; legenda o zamianie nazw; szlak dziś",
+    "tag": "Natura",
+    "kategoria": "ciekawostki",
+    "forma": "pytanie",
+    "otwarcie": "Czy Paweł Strzelecki na pewno stał na szczycie, który nazwał imieniem Kościuszki?",
+    "ciekawostka": "Kosciuszko 2228 m, sąsiedni Townsend 2209 m; badacze spierają się, który szczyt zdobył Strzelecki; do 1997 oficjalna pisownia bez z (mtkosciuszko.org.au: Axford, Smith, Dowd 1940; Wikipedia; Australian Geographic; NSW NPWS)",
+    "zrodla": [
+      "https://mtkosciuszko.org.au/english/strzelecki-kosciuszko.htm",
+      "https://mtkosciuszko.org.au/english/two-mountains2.htm",
+      "https://mtkosciuszko.org.au/english/cartography-mt-kosciusko.htm",
+      "https://en.wikipedia.org/wiki/Mount_Kosciuszko",
+      "https://www.australiangeographic.com.au/?p=22776",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/kosciuszko-walk-thredbo-to-mount-kosciuszko"
+    ],
+    "zdjecie": {
+      "id": 4305988,
+      "fotograf": "Kate Trifo",
+      "w_tresci": {
+        "id": 7346552,
+        "fotograf": "Arif Budimartoyo"
+      }
+    },
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "nie oceniano: brak sprawdzonej oferty GetYourGuide dla tego miejsca w tym uruchomieniu"
+    },
+    "tryb": "AUTO"
   }
 ]
