@@ -1318,5 +1318,38 @@
       "powod": "news o wyróżnieniu wielu wsi, bez jednej fascynującej atrakcji z ofertą"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-25",
+    "slug": "kawah-ijen-niebieski-ogien-jezioro-ph-013-gornicy-siarki-jawa",
+    "temat": "Kawah Ijen na Jawie: niebieski ogień (płonący gaz, nie lawa), jezioro kwasowe pH 0,13, górnicy siarki, zasady wejścia i zamknięcia 2026",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "mit kontra fakt",
+    "otwarcie": "Na zdjęciach z Kawah Ijen płonie coś, co wygląda jak elektryczna lawa: błękitne języki ognia, które w ciemności spływają po zboczu krateru.",
+    "ciekawostka": "Niebieski ogień to spalanie gazów siarkowych (do 600 °C) i skroplonej siarki, płomienie do 5 m; lawy w kraterze nie ma (National Geographic 2014, Wikipedia: Ijen).",
+    "zrodla": [
+      "https://en.wikipedia.org/wiki/Ijen",
+      "https://www.livescience.com/planet-earth/geology/kawah-ijen-the-volcano-in-indonesia-that-holds-the-worlds-largest-acidic-lake-at-its-heart",
+      "https://www.nationalgeographic.com/science/article/140130-kawah-ijen-blue-flame-volcanoes-sulfur-indonesia-pictures",
+      "https://geology.com/volcanoes/kawah-ijen",
+      "https://www.sciencefriday.com/articles/picture-of-the-week-kawah-ijen-volcano/",
+      "https://www.wondermondo.com/kawah-ijen/",
+      "https://explorersweb.com/natural-wonders-the-blue-fire-of-kawah-ijen/",
+      "https://blog.klm.com/kawah-ijen-blue-in-nature-weirdplaces/",
+      "https://ayoketamannasional.kehutanan.go.id/en/taman-wisata-alam/kawah-ijen",
+      "https://en.antaranews.com/news/429929/ijen-crater-temporarily-closed-due-to-forest-fires-official",
+      "https://rri.co.id/en/tourism/2736968/ijen-crater-remains-closed-despite-wildfire-being-extinguished"
+    ],
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "brak potwierdzonej strony oferty GetYourGuide dla Ijen w tym uruchomieniu"
+    },
+    "zdjecie": [
+      "39569532 (Rosa Vink) - główne",
+      "6420906 (Maxime LEVREL)",
+      "20261011 (selpa okta prima tysmayer)"
+    ],
+    "tryb": "AUTO"
   }
 ]
