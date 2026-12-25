@@ -1288,5 +1288,35 @@
       "powod": "nie oceniano: brak sprawdzonej oferty GetYourGuide dla tego miejsca w tym uruchomieniu"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-25",
+    "slug": "un-tourism-best-tourism-villages-2026-49-wsi-garachico-nozawa-onsen-taro-bali",
+    "temat": "UN Tourism ogłosiło 10.12.2026 w Buenos Aires Best Tourism Villages 2026: 49 wsi z 26 krajów, 268 zgłoszeń, 18 w Europie, 20 wsi w programie Upgrade; brak polskich; trzy wsie niemieckie",
+    "tag": "Kierunki",
+    "kategoria": "newsy",
+    "wariant": "4 Kluczowe liczby",
+    "forma": "",
+    "otwarcie": "UN Tourism ogłosiło 10 grudnia 2026 roku w Buenos Aires listę „Best Tourism Villages 2026”",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://www.untourism.int/news/un-tourism-announces-best-tourism-villages-2026",
+      "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-best-tourism-villages-ausgezeichnet.html",
+      "https://r.pl/news/best-tourism-villages-2026-un-tourism",
+      "https://www.euronews.com/2026/12/11/un-tourism-unveils-the-best-tourism-villages-for-2026-with-18-in-europe"
+    ],
+    "zdjecie": {
+      "id": 19015526,
+      "fotograf": "Eddson Lens",
+      "w_tresci": {
+        "id": 36716820,
+        "fotograf": "Tom Fisk"
+      }
+    },
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "news o wyróżnieniu wielu wsi, bez jednej fascynującej atrakcji z ofertą"
+    },
+    "tryb": "AUTO"
   }
 ]
