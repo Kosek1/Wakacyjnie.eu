@@ -1380,5 +1380,40 @@
       }
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-26",
+    "slug": "estonia-droga-po-lodzie-17-km-bez-pasow-saaremaa-hiiumaa-2026",
+    "temat": "Estonia: oficjalna 17-km droga po zamarzniętej cieśninie Soela (Saaremaa–Hiiumaa), otwarta 8 lutego 2026, bez pasów, 13 dni działania, fizyka prędkości krytycznej, statystyki dróg lodowych z 2011",
+    "tag": "Natura",
+    "kategoria": "ciekawostki",
+    "forma": "trzy rzeczy",
+    "otwarcie": "Przepis numer jeden na estońskiej drodze po morzu brzmi absurdalnie: nie zapinaj pasów.",
+    "ciekawostka": "Na oficjalnej estońskiej drodze lodowej (17 km, Saaremaa–Hiiumaa, otwarta 8 lutego 2026) nie wolno zapinać pasów, trzeba jechać ciągiem w odstępie 250 m i trzymać się dwóch przedziałów prędkości; droga działała łącznie 13 dni, a prawie jedna trzecia aut miała zagraniczne tablice (ERR, 15 i 27 lutego 2026; AP, luty 2026).",
+    "zrodla": [
+      "https://news.err.ee/1609935932/behind-the-scenes-of-estonia-s-newly-opened-saaremaa-hiiumaa-ice-road",
+      "https://news.err.ee/1609936319/estonia-building-ice-roads-to-kihnu-vormsi-islands-as-well",
+      "https://www.err.ee/1609942100/transpordiamet-avab-koik-kolm-ametlikku-jaateed",
+      "https://www.err.ee/1609942313/hiiumaa-ja-saaremaa-vaheline-jaatee-meelitas-kohale-ka-turiste",
+      "https://www.err.ee/1609948283/transpordiamet-sulges-koik-ametlikud-jaateed",
+      "https://www.err.ee/1609953323/saaremaa-hiiumaa-jaatee-on-selleks-aastaks-loplikult-suletud",
+      "https://wtop.com/trending-now/2026/02/take-a-ride-across-frozen-sea-on-estonias-ice-road/",
+      "https://www.postimees.ee/417991/eesti-jaateedel-soitis-tanavu-ule-55-600-auto",
+      "https://dangerousroads.org/eastern-europe/estonia/2006-rohukuela-heltermaa-ice-road.html",
+      "https://en.wikipedia.org/wiki/Ice_road"
+    ],
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "efemeryczna droga sezonowa, brak pasującej oferty GetYourGuide"
+    },
+    "zdjecie": {
+      "id": 730615,
+      "fotograf": "Simon Berger",
+      "w_tresci": {
+        "id": 24030109,
+        "fotograf": "Putulik Jaaka"
+      }
+    },
+    "tryb": "AUTO"
   }
 ]
