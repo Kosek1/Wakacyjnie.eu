@@ -1351,5 +1351,34 @@
       "20261011 (selpa okta prima tysmayer)"
     ],
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-26",
+    "slug": "wlochy-bilety-muzea-2027-ostatnia-wieczerza-25-euro-muzea-watykanskie-22-euro",
+    "temat": "Włochy od 1 stycznia 2027: Ostatnia Wieczerza w Mediolanie 15→25 euro (+67%), Muzea Watykańskie 20→22 euro, co bez zmian, Koloseum 18 euro",
+    "tag": "Trendy",
+    "kategoria": "newsy",
+    "forma": "",
+    "otwarcie": "Od 1 stycznia 2027 roku normalny bilet do Ostatniej Wieczerzy Leonarda da Vinci w Mediolanie kosztuje 25 euro zamiast 15, a do Muzeów Watykańskich 22 euro zamiast 20.",
+    "ciekawostka": "",
+    "wariant": "3 Pytania i odpowiedzi",
+    "zrodla": [
+      "https://www.wantedinrome.com/news/vatican-museums-to-hike-ticket-prices-in-2027.html",
+      "https://traveltomorrow.com/ticket-prices-to-see-leonardo-da-vincis-last-supper-to-rise-by-67-in-2027/",
+      "https://pixidia.com/en/italian-museum-ticket-prices-2027/"
+    ],
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "news o cenach biletów, bez karty GetYourGuide"
+    },
+    "zdjecie": {
+      "id": 29879025,
+      "fotograf": "Andrew Patrick Photo",
+      "w_tresci": {
+        "id": 33532819,
+        "fotograf": "Abdus Samad Mahkri"
+      }
+    },
+    "tryb": "AUTO"
   }
 ]
