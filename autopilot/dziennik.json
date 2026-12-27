@@ -1446,5 +1446,36 @@
       }
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-27",
+    "slug": "bangkok-dwoch-polakow-zaginieni-ciala-w-hotelu-brak-potwierdzenia",
+    "temat": "Dwaj Polacy zaginieni w Bangkoku; rodzina mówi o ciałach w hotelu, brak potwierdzenia służb",
+    "tag": "Bezpieczeństwo",
+    "kategoria": "newsy",
+    "forma": "",
+    "otwarcie": "W hotelu w Bangkoku miały zostać odnalezione ciała dwóch Polaków, z którymi kontakt urwał się tuż przed świętami.",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://podroze.onet.pl/aktualnosci/dwaj-polacy-zgineli-w-bangkoku-nieoficjalnie-ciala-znaleziono-w-hotelu/g3kjr5h",
+      "https://www.fakt.pl/wydarzenia/swiat/turysci-z-polski-zagineli-w-bangkoku-brat-w-hotelu-znaleziono-dwa-ciala/qbmhybm",
+      "https://www.o2.pl/informacje/polacy-zagineli-w-tajlandii-rodzina-odnaleziono-ciala-7365857312721376a",
+      "https://www.gov.pl/web/tajlandia/ambasada",
+      "https://gov.uk/foreign-travel-advice/thailand/safety-and-security",
+      "https://gov.uk/foreign-travel-advice/thailand/getting-help"
+    ],
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "tragedia, bez jakiejkolwiek karty partnerskiej"
+    },
+    "zdjecie": {
+      "id": 13782623,
+      "fotograf": "Markus Winkler",
+      "w_tresci": {
+        "id": 11309961,
+        "fotograf": "Markus Winkler"
+      }
+    },
+    "tryb": "Wojtek"
   }
 ]
