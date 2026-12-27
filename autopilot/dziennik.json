@@ -1415,5 +1415,36 @@
       }
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-27",
+    "slug": "chamonix-lac-blanc-rezerwacja-od-czerwca-2027-limit-600-1000-osob-dziennie",
+    "temat": "Chamonix: zapowiedź obowiązkowej, bezpłatnej rezerwacji nad Lac Blanc i jeziora Chéserys od 1 czerwca do 30 września 2027, limit 600 (czerwiec) i 900-1000 osób dziennie (lipiec-wrzesień)",
+    "tag": "Kierunki",
+    "kategoria": "newsy",
+    "forma": "",
+    "otwarcie": "Burmistrz Chamonix François-Xavier Laffin zapowiedział, że od czerwca 2027 roku wejście nad Lac Blanc, jedno z najczęściej fotografowanych jezior Alp, będzie wymagało wcześniejszej rezerwacji.",
+    "ciekawostka": "",
+    "wariant": "10 Region i okolica",
+    "zrodla": [
+      "https://www.linfodurable.fr/chamonix-lacces-au-trop-populaire-lac-blanc-bientot-regule-59802",
+      "https://www.connexionfrance.com/news/tourist-quota-planned-for-popular-french-alps-beauty-spot/827498",
+      "https://pacing-trail.fr/?p=11755",
+      "https://www.tourisme-haute-savoie.com/en/news-from-haute-savoie/quotas-to-access-lac-blanc-in-2027-a-first-that-changes-everything/",
+      "https://www.timeout.com/news/this-popular-european-beauty-spot-is-introducing-an-online-reservation-system-in-2027-120826"
+    ],
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "news o zasadach wstępu, bez karty GetYourGuide"
+    },
+    "zdjecie": {
+      "id": 12101850,
+      "fotograf": "Gabriele Battimelli",
+      "w_tresci": {
+        "id": 13243882,
+        "fotograf": "Dajana Reçi"
+      }
+    },
+    "tryb": "AUTO"
   }
 ]
