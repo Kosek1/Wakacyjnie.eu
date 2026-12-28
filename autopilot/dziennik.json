@@ -1557,5 +1557,31 @@
       "aktywnosci": "10+ ofert (jeep, nocleg w obozie, kolacja beduińska) potwierdzonych WebSearch na getyourguide.com"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-28",
+    "slug": "kuba-atak-usa-na-hawane-co-z-polakami-msz-loty",
+    "temat": "Atak USA na port w Hawanie: Polacy na Kubie, stanowisko MSZ, loty, prawa podróżnych",
+    "tag": "Bezpieczeństwo",
+    "kategoria": "newsy",
+    "wariant": "5 Oś czasu",
+    "zrodla": [
+      "https://www.gov.pl/web/dyplomacja/stanowisko-msz-w-sprawie-sytuacji-na-kubie",
+      "https://www.gov.pl/web/kuba/ambasada",
+      "https://www.pap.pl/aktualnosci/msz-z-niepokojem-obserwujemy-rozwoj-sytuacji-na-kubie",
+      "https://wiadomosci.wp.pl/z-niepokojem-obserwujemy-polska-reaguje-na-atak-na-kube-7366449085819296a",
+      "https://www.rp.pl/konflikty-zbrojne/art45687831-ograniczenia-lotow-na-kube-po-ataku-usa-co-z-wycieczkami-polskich-turystow",
+      "https://www.nbcmiami.com/news/local/cuba/miguel-diaz-canel-responds-us-strike-havana-cuba/3904752/",
+      "https://brusselssignal.eu/2026/12/us-bombs-havana-port-in-air-strike/",
+      "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+      "https://aviationweek.com/air-transport/airports-networks/turkish-airlines-pushes-back-havana-return",
+      "https://www.gov.uk/foreign-travel-advice/cuba"
+    ],
+    "afiliacja": null,
+    "zdjecie": [
+      "16011112",
+      "19302396"
+    ],
+    "tryb": "NA PROŚBĘ"
   }
 ]
