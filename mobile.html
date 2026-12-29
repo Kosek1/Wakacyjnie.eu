@@ -120,6 +120,32 @@
   .gyg:active .gyg-cta{ transform:scale(.97); }
   .gyg:focus-visible{ outline:3px solid #141310; outline-offset:3px; }
   @media(prefers-reduced-motion:reduce){ .gyg-cta{ transition:none; } }
+  /* poradniki */
+  #poradniki{ padding:28px 16px 24px; scroll-margin-top:102px; }
+  .gd-h{ font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:800; font-size:32px; line-height:1.05; letter-spacing:-.025em; }
+  .gd-p{ margin-top:8px; font-size:15.5px; line-height:1.5; color:#5c5648; text-wrap:balance; }
+  .gd-search{ display:flex; align-items:center; gap:10px; height:50px; margin-top:16px; padding:0 14px; border:1px solid #c7c0b1; border-radius:12px; background:#fff; color:#5c5648; }
+  .gd-search:focus-within{ border-color:#c85f1e; box-shadow:0 0 0 1px #c85f1e; }
+  .gd-search svg{ flex:none; }
+  .gd-search input{ flex:1; min-width:0; height:46px; border:0; outline:0; background:none; font-size:16px; color:#141310; }
+  .gd-search input::placeholder{ color:#6b6455; opacity:1; }
+  .gd-tabs{ display:flex; gap:16px; overflow-x:auto; margin:10px -16px 0; padding:0 16px; }
+  .gd-tabs button{ flex:none; height:46px; border-bottom:3px solid transparent; font-size:14px; font-weight:600; color:#5c5648; white-space:nowrap; }
+  .gd-tabs button[aria-pressed="true"]{ color:#141310; border-color:#c85f1e; }
+  .gd-tabs button:focus-visible{ outline:2px solid #c85f1e; outline-offset:-2px; }
+  .gd-info{ padding:18px 0 2px; font-size:15px; line-height:1.5; color:#5c5648; }
+  .gd-lead{ display:block; margin:0 -16px; }
+  .gd-cover{ display:block; height:300px; background:#e9e4da; border-radius:0; overflow:hidden; }
+  .gd-cover img, .gd-row img{ display:block; width:100%; height:100%; object-fit:cover; }
+  .gd-lead b{ display:block; padding:16px 16px 0; font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:800; font-size:24px; line-height:1.18; letter-spacing:-.015em; text-wrap:balance; }
+  .gd-lead i{ display:block; padding:6px 16px 18px; font-style:normal; font-size:14px; color:#6b6455; }
+  .gd-row{ display:flex; align-items:center; gap:16px; padding:14px 0; border-top:1px solid #e2ddd0; }
+  .gd-row > span:first-child{ flex:1; min-width:0; }
+  .gd-row b{ display:block; text-wrap:balance; font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui; font-weight:700; font-size:16.5px; line-height:1.35; letter-spacing:-.005em; }
+  .gd-row i{ display:block; margin-top:4px; font-style:normal; font-size:13.5px; color:#6b6455; }
+  .gd-row > span:last-child{ flex:none; width:80px; height:80px; border-radius:8px; overflow:hidden; background:#e9e4da; }
+  .gd-all{ display:flex; align-items:center; justify-content:center; height:50px; margin-top:10px; border:1px solid #141310; border-radius:12px; font-size:15.5px; font-weight:600; }
+  .gd-lead:focus-visible,.gd-row:focus-visible,.gd-all:focus-visible{ outline:2px solid #c85f1e; outline-offset:2px; }
   .skel{ background:#efebe1; border-radius:8px; }
 </style>
 </head>
@@ -230,10 +256,24 @@
       <div id="listNewsy"></div>
     </section>
 
-    <!-- PORADNIKI: karty przewijane -->
+    <!-- PORADNIKI: wyszukiwarka, etapy podróży, jeden duży temat i lista -->
     <section class="sec" id="poradniki">
-      <div class="sec-h"><h2>Poradniki</h2><a href="/poradniki.html">Wszystkie →</a></div>
-      <div id="listPoradniki" class="flex gap-3 overflow-x-auto noscroll -mx-4 px-4 snap-x snap-mandatory"></div>
+      <h2 class="gd-h">Poradniki</h2>
+      <p class="gd-p">Od pierwszego pomysłu na wyjazd po spakowaną walizkę.</p>
+      <div class="gd-search">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="gdQ" type="search" aria-label="Szukaj w poradnikach" enterkeyhint="search" autocomplete="off" placeholder="Np. bagaż, pociąg, Amsterdam" />
+      </div>
+      <div class="gd-tabs noscroll" id="gdTabs" role="group" aria-label="Etap podróży">
+        <button type="button" data-s="all" aria-pressed="true">Polecane</button>
+        <button type="button" data-s="pomysl" aria-pressed="false">Pomysł</button>
+        <button type="button" data-s="rezerwacja" aria-pressed="false">Rezerwacja</button>
+        <button type="button" data-s="pakowanie" aria-pressed="false">Pakowanie</button>
+        <button type="button" data-s="droga" aria-pressed="false">W drodze</button>
+      </div>
+      <p id="gdInfo" class="gd-info" aria-live="polite" hidden></p>
+      <div id="listPoradniki"><div class="gd-lead"><span class="gd-cover skel"></span></div></div>
+      <a class="gd-all" id="gdAll" href="/poradniki.html">Wszystkie poradniki</a>
     </section>
 
     <!-- MIEJSCA: siatka 2 kolumny -->
@@ -323,6 +363,57 @@
   var esc=function(v){return String(v==null?'':v).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
   var im=function(a){return a.image?'<img src="'+esc(a.image)+'" alt="" loading="lazy" onerror="this.remove()">':''};
   function rows(list){ return list.map(function(a){ return '<a class="row" href="'+esc(a.url)+'"><span class="thumb">'+im(a)+'</span><span class="min-w-0"><span class="tag">'+esc(a.tag)+'</span><span class="ttl clamp3 block mt-0.5">'+esc(a.title)+'</span><span class="meta block">'+esc(a.dateLabel)+'</span></span></a>'; }).join(''); }
+  // PORADNIKI: etap, krótki tytuł i kadr zdjęcia. Nowy poradnik działa bez wpisu tutaj
+  // (etap zgadujemy z tytułu; można go też podać w article-meta: "stage").
+  var GD_LEAD='bagaz-podreczny-instrukcja';
+  var GD={
+    'bagaz-podreczny-instrukcja':['pakowanie','Jak zmieścić się w\u00a0bagażu podręcznym i\u00a0nie dopłacić na lotnisku','50% 80%'],
+    'checklista-na-wakacje':['pakowanie','Co spakować na wakacje: pełna checklista','35% 50%'],
+    'oplata-turystyczna-2027-amsterdam-16-proc-wieden-8-proc':['rezerwacja','Opłata za nocleg w\u00a02027: Amsterdam 16%, Wiedeń\u00a08%'],
+    'pociagi-nocne-europa-interrail-nightjet':['rezerwacja','Nightjet z\u00a0Interrailem: jak nie przepłacić za kuszetkę','62% 50%'],
+    'hotel-hopping-i-noclegi-z-charakterem':['rezerwacja','Kilka noclegów w\u00a0jednym wyjeździe bez chaosu'],
+    'solo-travel-bezpieczenstwo-finanse-technologia':['droga','Solo travel: trzy portfele i\u00a0telefon, który może zniknąć','50% 40%'],
+    'coolcation-ucieczka-przed-upalami':['pomysl','Coolcation: urlop na chłodnej północy','62% 60%'],
+    'wakacje-jak-z-powiesci-romantasy':['pomysl','Wakacje jak z\u00a0powieści fantasy','52% 50%'],
+    'jomo-rzadkie-zjawiska-natury-odosobnienie':['pomysl','JOMO: z\u00a0dala od tłumów, bliżej natury'],
+    'set-jetting-lokalizacje-filmowe-bez-tlumow':['pomysl','Śladami filmów i\u00a0seriali, bez tłumu'],
+    'ciche-hobby-i-male-sukcesy':['pomysl','Ciche hobby jako plan na urlop'],
+    'warsztaty-rzemioslo-kulinarne-w-podrozy':['pomysl','Warsztaty zamiast magnesu na\u00a0lodówkę']
+  };
+  function norm(v){ return String(v||'').toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
+  function guides(list){
+    var $=function(id){return document.getElementById(id)}, q=$('gdQ'), stage='all';
+    list=list.map(function(a){
+      var slug=String(a.url).split('/').pop().replace(/\.html$/,''), m=GD[slug]||[], t=norm(a.title);
+      var st=a.stage||m[0]||(/bagaz|pakow|walizk|plecak|checklist/.test(t)?'pakowanie':(a.tag==='Formalności'||/nocleg|hotel|bilet|rezerw|oplat|wiza|paszport|ubezpiecz/.test(t))?'rezerwacja':/bezpiecz|na miejscu|roaming|napiw/.test(t)?'droga':'pomysl');
+      return {slug:slug,url:a.url,image:a.image,stage:st,title:m[1]||a.title,pos:m[2]||'50% 50%',time:a.readTime,hay:norm([a.title,m[1],a.excerpt,a.tag].join(' '))};
+    });
+    var order=Object.keys(GD);
+    var pic=function(g){return im(g).replace('<img','<img style="object-position:'+g.pos+'"')};
+    var lead=function(g){return '<a class="gd-lead" href="'+esc(g.url)+'"><span class="gd-cover">'+pic(g)+'</span><b>'+esc(g.title)+'</b><i>'+esc(g.time)+' czytania</i></a>'};
+    var row=function(g){return '<a class="gd-row" href="'+esc(g.url)+'"><span><b>'+esc(g.title)+'</b><i>'+esc(g.time)+'</i></span><span>'+pic(g)+'</span></a>'};
+    function draw(){
+      var raw=q.value.trim(), w=norm(raw).split(/\s+/).filter(Boolean), out, info='';
+      [].forEach.call($('gdTabs').children,function(b){b.setAttribute('aria-pressed',String(!w.length&&b.dataset.s===stage))});
+      if(w.length){
+        out=list.filter(function(g){return w.every(function(x){return g.hay.indexOf(x)>-1})});
+        info=out.length?'Wyniki dla „'+raw+'”: '+out.length:'Nie mamy jeszcze poradnika na ten temat. Spróbuj innego słowa.';
+        $('listPoradniki').innerHTML=out.map(row).join('');
+      }else{
+        if(stage==='all'){ var p=list.filter(function(g){return g.slug===GD_LEAD}); out=p.concat(list.filter(function(g){return g.slug!==GD_LEAD})); }
+        else{ // nowe (spoza GD) na początku, potem kolejność z GD
+          out=list.filter(function(g){return g.stage===stage}).sort(function(a,b){return order.indexOf(a.slug)-order.indexOf(b.slug)}); }
+        $('listPoradniki').innerHTML=out.length?lead(out[0])+out.slice(1,4).map(row).join(''):'';
+        if(!out.length) info='Na tym etapie nie ma jeszcze poradników.';
+      }
+      $('gdInfo').textContent=info; $('gdInfo').hidden=!info;
+    }
+    q.addEventListener('input',draw);
+    q.addEventListener('keydown',function(e){ if(e.key==='Enter') q.blur(); });
+    $('gdTabs').addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return; stage=b.dataset.s; q.value=''; $('gdTabs').scrollTo({left:b.offsetLeft-$('gdTabs').offsetLeft-120,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); draw(); });
+    $('gdAll').textContent='Wszystkie poradniki ('+list.length+')';
+    draw();
+  }
   fetch('/data/articles.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(all){
     all.sort(function(a,b){return new Date(b.date)-new Date(a.date)});
     var by=function(c){return all.filter(function(a){return cat(a)===c})};
@@ -331,7 +422,7 @@
       L.innerHTML='<div class="cover relative aspect-[16/10] rounded-xl overflow-hidden bg-ink-200">'+im(lead)+'<div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.72))"></div><div class="absolute left-0 right-0 bottom-0 p-4"><span class="tag !text-[#ffb570]">'+esc(lead.tag)+'</span><h1 class="disp font-extrabold text-white text-[21px] leading-[1.18] mt-1">'+esc(lead.title)+'</h1></div></div>'; }
     document.getElementById('top').innerHTML=news.slice(1,4).map(function(a){return '<a class="flex gap-2.5 py-2.5 border-t border-ink-900/[0.08]" href="'+esc(a.url)+'"><span class="mt-[7px] w-1.5 h-1.5 rounded-full bg-accent-500 flex-none"></span><span class="font-semibold text-[15px] leading-snug">'+esc(a.title)+'</span></a>'}).join('');
     document.getElementById('listNewsy').innerHTML=rows(news.slice(4,9).length?news.slice(4,9):news.slice(1,5));
-    document.getElementById('listPoradniki').innerHTML=by('poradniki').slice(0,6).map(function(a){return '<a class="snap-start flex-none w-[62%]" href="'+esc(a.url)+'"><span class="block aspect-[4/3] rounded-lg overflow-hidden bg-ink-100">'+im(a).replace('<img','<img class="w-full h-full object-cover"')+'</span><span class="ttl clamp3 block mt-2 !text-[14px]">'+esc(a.title)+'</span><span class="meta block">'+esc(a.readTime)+'</span></a>'}).join('');
+    guides(by('poradniki'));
     document.getElementById('listMiejsca').innerHTML=by('miejsca').slice(0,4).map(function(a){return '<a href="'+esc(a.url)+'"><span class="block aspect-square rounded-lg overflow-hidden bg-ink-100">'+im(a).replace('<img','<img class="w-full h-full object-cover"')+'</span><span class="clamp2 block mt-1.5 font-bold text-[13.5px] leading-snug">'+esc(a.title)+'</span></a>'}).join('');
     document.getElementById('listCiekawostki').innerHTML=rows(by('ciekawostki').slice(0,4));
   }).catch(function(){});
