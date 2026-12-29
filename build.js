@@ -163,6 +163,38 @@ function attrEscape(s) {
     .replace(/>/g, "&gt;");
 }
 
+// ---------------------------------------------------------------------------
+// Adres kanoniczny artykułów (SEO).
+// Generator artykułów kopiuje <head> ze strony głównej razem z jej canonical,
+// przez co artykuł mówił Google, że jego oryginałem jest strona główna.
+// Tu każdy artykuł dostaje dokładnie jeden canonical: własny adres, ten sam
+// co w sitemap.xml. Usuwamy też skopiowany rel="alternate" do mobile.html,
+// bo dotyczy tylko strony głównej.
+// Lokalny test: OG_TAGS=1 node build.js (potem cofnij zmiany w artykuly/).
+// ---------------------------------------------------------------------------
+function fixCanonicals() {
+  const enabled = process.env.NETLIFY === "true" || process.env.OG_TAGS === "1";
+  if (!enabled || !fs.existsSync(ARTICLES_DIR)) return;
+  let fixed = 0;
+  for (const file of fs.readdirSync(ARTICLES_DIR).filter((f) => f.endsWith(".html"))) {
+    const filePath = path.join(ARTICLES_DIR, file);
+    const html = fs.readFileSync(filePath, "utf-8");
+    const meta = readMeta(filePath);
+    const end = html.indexOf("</head>");
+    if (!meta || end === -1) continue;
+    const pageUrl = `${SITE_URL}/${meta.url || `artykuly/${file}`}`;
+    const head = html
+      .slice(0, end)
+      .replace(/<link\b[^>]*\brel="canonical"[^>]*>[ \t]*\r?\n?/g, "")
+      .replace(/<link\b(?=[^>]*\brel="alternate")(?=[^>]*\bmedia=)[^>]*>[ \t]*\r?\n?/g, "");
+    const out = `${head}<link rel="canonical" href="${attrEscape(pageUrl)}" />\n${html.slice(end)}`;
+    if (out === html) continue;
+    fs.writeFileSync(filePath, out, "utf-8");
+    fixed++;
+  }
+  console.log(`Ustawiono własny adres kanoniczny w ${fixed} artykuł(ach).`);
+}
+
 function injectOgTags() {
   const enabled = process.env.NETLIFY === "true" || process.env.OG_TAGS === "1";
   if (!enabled || !fs.existsSync(ARTICLES_DIR)) return;
@@ -296,6 +328,7 @@ function main() {
   const guideUrls = collectGuideUrls();
   writeArticlesJson(articles);
   writeSitemap(articles, guideUrls);
+  fixCanonicals();
   injectOgTags();
   prerenderLists(articles);
 }
