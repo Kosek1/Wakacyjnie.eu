@@ -1617,5 +1617,38 @@
       "36163799 iDqrks"
     ],
     "tryb": "NA PROŚBĘ"
+  },
+  {
+    "data": "2026-12-29",
+    "slug": "kiruna-kosciol-672-tony-5-km-przeprowadzka-obrocony-o-180-stopni",
+    "temat": "Kościół w Kirunie przewieziony w całości 5 km w sierpniu 2025, bo pod miastem kopie kopalnia",
+    "tag": "Trendy",
+    "kategoria": "ciekawostki",
+    "forma": "mini-reportaż",
+    "otwarcie": "Wtorek, 19 sierpnia 2025 roku, godzina 8:00. W szwedzkiej Kirunie rusza z miejsca kościół.",
+    "ciekawostka": "Kościół w Kirunie (672,4 t, 40 m szerokości) przejechał 5 km w dniach 19-20 sierpnia 2025 i został obrócony o 180 stopni; ołtarz patrzy teraz na zachód (LKAB, komunikat z 20.08.2025). Zamknięty, otwarcie planowane w 2027 (parafia).",
+    "zrodla": [
+      "https://lkab.com/en/press/kiruna-church-has-found-a-new-home-a-historic-move-completed-as-planned/",
+      "https://lkab.com/en/events/the-moving-of-kiruna-church/",
+      "https://www.svenskakyrkan.se/jukkasjarvi/kiruna-kyrka",
+      "https://www.svenskakyrkan.se/luleastift/nyheter/kiruna-kyrka-har-kommit-hem",
+      "https://www.dezeen.com/2025/08/20/kiruna-church-relocation-sweden/",
+      "https://www.rnz.co.nz/news/world/570468/historic-swedish-church-on-the-move-in-logistical-feat"
+    ],
+    "zdjecie": {
+      "glowne": {
+        "id": 5653231,
+        "fotograf": "Kevin A"
+      },
+      "w_tresci": {
+        "id": 38717082,
+        "fotograf": "Abhishek Navlakha"
+      }
+    },
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "kościół zamknięty do 2027, brak oferty GetYourGuide i bezpośredniego lotu"
+    },
+    "tryb": "AUTO"
   }
 ]
