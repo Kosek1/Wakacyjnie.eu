@@ -1650,5 +1650,39 @@
       "powod": "kościół zamknięty do 2027, brak oferty GetYourGuide i bezpośredniego lotu"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-30",
+    "slug": "groeningemuseum-brugia-zamkniete-na-4-lata-ostatni-dzien-10-stycznia-2027",
+    "temat": "Groeningemuseum w Brugii zamknięte 11 stycznia 2027 na cztery lata; rdzeń kolekcji do BRUSK; ostatni dzień zwiedzania 10 stycznia",
+    "tag": "Trendy",
+    "kategoria": "newsy",
+    "wariant": "6 Było i będzie",
+    "forma": "",
+    "otwarcie": "Groeningemuseum w Brugii, muzeum z arcydziełami flamandzkich prymitywów, zamyka się na gruntowny remont.",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://www.museabrugge.be/en/visit/locations/groeningemuseum",
+      "https://www.museabrugge.be/en/news/uniek_15e_eeuws_paneel_uit_hoogstraten_tijdelijk_te_zien_in_het_groeningemuseum",
+      "https://www.museabrugge.be/en/visit-our-museums/brusk",
+      "https://www.brusselstimes.com/belgium/2213168/new-brusk-museum-brings-contemporary-vision-to-medieval-bruges",
+      "https://www.finestresullarte.info/en/museums/flanders-the-new-brusk-exhibition-space-will-open-in-bruges-and-the-entire-museum-area-will-be-renovated",
+      "https://web.de/magazine/reise/letzte-chance-beruehmten-sehenswuerdigkeiten-schliessen-2027-43086716"
+    ],
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "news zamknięcia, bez fascynującego odkrycia"
+    },
+    "zdjecie": {
+      "glowne": {
+        "id": 5612487,
+        "fotograf": "Cristian Salinas Cisternas"
+      },
+      "w_tresci": {
+        "id": 4588837,
+        "fotograf": "ArtHouse Studio"
+      }
+    },
+    "tryb": "AUTO"
   }
 ]
