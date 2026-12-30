@@ -1684,5 +1684,37 @@
       }
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-30",
+    "slug": "staffa-fingals-cave-szkocja-wyspa-slupow-jaskinia-melodii-mendelssohn",
+    "temat": "Staffa (Szkocja): wyspa słupów, Jaskinia Fingala, nazwa z eposu Macphersona, Mendelssohn, rejsy, Iona i Mull, loty z Polski",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "liczba-szok",
+    "otwarcie": "Około sześćdziesięciu milionów lat. Tyle liczy sobie lawa, z której powstała Jaskinia Fingala (Fingal's Cave) na szkockiej wyspie Staffa.",
+    "ciekawostka": "Nazwa Fingal's Cave pochodzi od bohatera eposu Macphersona, a miasteczko Fingal na Tasmanii prawdopodobnie nazwano od tego samego poematu, nie od jaskini (Wikipedia: Fingal's Cave, Staffa)",
+    "zrodla": [
+      "https://en.wikipedia.org/wiki/Staffa",
+      "https://en.wikipedia.org/wiki/Fingal%27s_Cave",
+      "https://nts.org.uk/stories/stories-from-staffa-island-of-staves",
+      "https://www.geolsoc.org.uk/GeositesStaffa",
+      "https://www.lindahall.org/experience/digital-exhibitions/vulcans-forge-and-fingals-cave/section-xiv/47-banks-and-fingal-s-cave-1774/",
+      "https://www.atlasobscura.com/places/fingal-s-cave",
+      "https://visitmullandiona.co.uk/listings/staffa-trips/",
+      "https://en.wikipedia.org/wiki/Iona",
+      "https://en.wikipedia.org/wiki/Isle_of_Mull",
+      "https://en.wikipedia.org/wiki/Treshnish_Isles",
+      "https://www.flightsfrom.com/GDN-EDI",
+      "https://corporate.ryanair.com/news/ryanair-launches-summer-2026-schedule-at-glasgow/"
+    ],
+    "afiliacja": null,
+    "zdjecie": [
+      "35583769 (John Bailer, główne)",
+      "41786729 (Angus Duncan)",
+      "34671891 (Adrien Olichon)",
+      "24592453 (Robert Pügner)"
+    ],
+    "tryb": "AUTO"
   }
 ]
