@@ -1744,5 +1744,36 @@
       }
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2026-12-31",
+    "slug": "belgica-1897-1899-ponad-rok-w-lodzie-antarktyda-arctowski-dobrowolski-kanal-pilami",
+    "temat": "Wyprawa Belgiki 1897-99: pierwsze zimowanie w Antarktyce, dwaj Polacy na pokładzie, kanał w lodzie",
+    "tag": "Natura",
+    "kategoria": "ciekawostki",
+    "forma": "oś czasu",
+    "otwarcie": "16 sierpnia 1897 roku z Antwerpii wypływa dawny norweski wielorybnik „Patria”, przechrzczony na „Belgikę”.",
+    "ciekawostka": "Belgica zamarzła w lodzie na początku marca 1898 i wyszła na wolną wodę 14 marca 1899; lekarz Cook ratował załogę świeżym mięsem pingwinów i fok (dziennik Cooka, Project Gutenberg; Polish Polar Research 1998; Wikipedia).",
+    "zrodla": [
+      "https://gutenberg.org/cache/epub/72211/pg72211-images.html",
+      "https://www.czasopisma.pan.pl//Content/110828/PDF/1998-1-2_015-030.pdf",
+      "https://journals.pan.pl//Content/110938/PDF/1997-3-4_247-249.pdf",
+      "https://en.wikipedia.org/wiki/Belgian_Antarctic_Expedition"
+    ],
+    "zdjecie": {
+      "glowne": {
+        "id": 20558243,
+        "fotograf": "Hugo"
+      },
+      "w_tresci": {
+        "id": 35686282,
+        "fotograf": "Jan Tang"
+      }
+    },
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "temat historyczny bez pasującej oferty do konkretnego miejsca"
+    },
+    "tryb": "AUTO"
   }
 ]
