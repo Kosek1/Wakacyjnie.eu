@@ -1775,5 +1775,37 @@
       "powod": "temat historyczny bez pasującej oferty do konkretnego miejsca"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2027-01-01",
+    "slug": "japonia-2027-siaf-sapporo-16-stycznia-green-expo-jokohama-19-marca-triennale",
+    "temat": "Japonia 2027: SIAF2027 w Sapporo 16 I–21 II, GREEN×EXPO w Jokohamie 19 III–26 IX, 9. Yokohama Triennale 23 IV–12 IX, nowe hotele",
+    "tag": "Trendy",
+    "kategoria": "newsy",
+    "wariant": "1 Przewodnik",
+    "zrodla": [
+      "https://siaf.jp/en/press/25936/",
+      "https://www.gltjp.com/en/article/item/21611/",
+      "https://expo2027yokohama.or.jp/en/",
+      "https://www.maff.go.jp/e/announce/info/GREEN_EXPO_2027.html",
+      "https://www.yokohamatriennale.jp/english/news/yt9-0423-0912-2027/",
+      "https://www.japan.travel/en/au/media-releases/japan-s-big-year-ahead-the-2027-openings-and-events-australians-need-to-know/",
+      "https://www.aeroroutes.com/eng/260730-lo2q27nrt"
+    ],
+    "zdjecie": {
+      "glowne": {
+        "id": 23023657,
+        "fotograf": "H H"
+      },
+      "w_tresci": {
+        "id": 31368483,
+        "fotograf": "Jaron Chan"
+      }
+    },
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "news, brak wyjątkowego tematu"
+    },
+    "tryb": "AUTO"
   }
 ]
