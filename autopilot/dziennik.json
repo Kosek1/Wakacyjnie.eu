@@ -1807,5 +1807,48 @@
       "powod": "news, brak wyjątkowego tematu"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2027-01-01",
+    "slug": "sigiriya-sri-lanka-palac-na-skale-lwie-lapy-mur-luster-wiersze-kiedy-jechac",
+    "temat": "Sigiriya na Sri Lance: pałac króla Kaszjapy na skale, lwie łapy, freski, Mur Luster z wierszami gości, czartery z Polski zimą 2026/27",
+    "tag": "Kierunki",
+    "kategoria": "miejsca",
+    "forma": "pytanie",
+    "otwarcie": "Co robi król, który według kronik zamurował własnego ojca i wie, że brat tylko czeka na okazję do zemsty?",
+    "ciekawostka": "Na Murze Luster w Sigiriyi zachowały się setki wierszy wydrapanych przez gości: S. Paranavitana wydał 685 w 1956 roku, zarządca stanowiska mówi o ok. 1800 zapiskach (Central Cultural Fund; Sunday Times Sri Lanka 2010; Sunday Observer 2009).",
+    "zrodla": [
+      "https://ccf.gov.lk/heritage-sites/sigiriya-rock-fortress/",
+      "https://en.wikivoyage.org/wiki/Sigiriya",
+      "https://www.nationalgeographic.com/history/history-magazine/article/sri-lanka-sigiriya-fortress",
+      "https://www.newworldencyclopedia.org/entry/Sigiriya",
+      "https://sundaytimes.lk/100905/Plus/plus_19.html",
+      "https://archives.sundayobserver.lk/2009/10/25/spe10.asp",
+      "https://weather2travel.com/sri-lanka/sigiriya/climate/",
+      "https://www.tanie-loty.com.pl/czytelnia/aktualnosci/warszawa-kolombo-sri-lanka-itaka-rainbow-zima-2026-2027/",
+      "https://www.aeroroutes.com/eng/260901-3znw26cmb",
+      "https://powroty.gov.pl/sri-lanka-informacja-dla-podrozujacych/"
+    ],
+    "zdjecie": {
+      "glowne": {
+        "id": 13391116,
+        "fotograf": "Harsha Samaranayake"
+      },
+      "w_tresci": [
+        {
+          "id": 11138725,
+          "fotograf": "Maciej Cisowski"
+        },
+        {
+          "id": 32547985,
+          "fotograf": "Samiru Sandeepa"
+        }
+      ]
+    },
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "nie udało się potwierdzić aktualnego stanu ostrzeżeń MSZ dla Sri Lanki (w marcu 2026 MSZ odradzało podróże niekonieczne); gov.pl niedostępne dla narzędzia, więc bramka nie przeszła"
+    },
+    "tryb": "AUTO"
   }
 ]
