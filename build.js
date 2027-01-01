@@ -104,10 +104,16 @@ function writeSitemap(articles, guideUrls) {
   const today = new Date().toISOString().slice(0, 10);
   const urls = [];
 
+  // Google ufa lastmod tylko wtedy, gdy jest prawdziwe. Strony z listami
+  // zmieniają się z najnowszym artykułem; pozostałe nie dostają daty wcale.
+  const newest = (cat) =>
+    articles.filter((a) => !cat || categoryOf(a) === cat).map((a) => a.date || "").sort().pop() || null;
+  const LIST_PAGES = { "": null, "newsy.html": "newsy", "miejsca.html": "miejsca", "ciekawostki.html": "ciekawostki", "poradniki.html": "poradniki" };
+
   for (const page of STATIC_PAGES) {
     urls.push({
       loc: `${SITE_URL}/${page.path}`,
-      lastmod: today,
+      lastmod: page.path in LIST_PAGES ? newest(LIST_PAGES[page.path]) : null,
       changefreq: page.changefreq,
       priority: page.priority,
     });
@@ -134,7 +140,7 @@ function writeSitemap(articles, guideUrls) {
   const body = urls
     .map(
       (u) =>
-        `  <url>\n    <loc>${xmlEscape(u.loc)}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`
+        `  <url>\n    <loc>${xmlEscape(u.loc)}</loc>\n${u.lastmod ? `    <lastmod>${u.lastmod}</lastmod>\n` : ""}    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`
     )
     .join("\n");
 
@@ -354,6 +360,72 @@ function normalizeInternalLinks() {
   console.log(`Ujednolicono linki wewnętrzne w ${changed} plikach (SEO).`);
 }
 
+// ---------------------------------------------------------------------------
+// Blok "Czytaj także" na końcu każdego artykułu (SEO + wygoda czytelnika).
+// Trzy artykuły najbliższe tematem (wspólne słowa w tytule i adresie, rzadkie
+// słowa ważą więcej) i jeden z tej samej kategorii, do którego prowadzi
+// najmniej linków — dzięki temu żaden artykuł nie zostaje bez linków.
+// Tylko w kopii wdrażanej przez Netlify. Używaj tu wyłącznie klas Tailwinda,
+// które są już w plikach .html (build.js nie jest skanowany przez Tailwinda).
+// Lokalny test: PRERENDER=1 node build.js (potem cofnij zmiany w plikach .html).
+// ---------------------------------------------------------------------------
+const STOP_STEMS = new Set(["ktore", "ktory", "kiedy", "jecha", "gdzie", "przed", "przez", "ponad", "warto", "zobac",
+  "najpi", "miejs", "nowe", "nowy", "nowa", "otwar", "stycz", "luteg", "grudn", "wrzes", "sierp", "liste", "pazdz",
+  "marca", "czerw", "lipca", "rokup", "euro", "wszys", "teraz", "tylko", "swiat", "turys", "zamia", "jeden", "dwoch",
+  "tysie", "milio", "pierw", "polsk", "polak", "dojaz", "dziec", "osob", "najwi"]);
+
+function stemsOf(a) {
+  const text = `${a.slug || ""} ${a.title || ""}`.toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  return new Set(text.split(/[^a-z]+/).filter((w) => w.length >= 4).map((w) => w.slice(0, 5)).filter((w) => !STOP_STEMS.has(w)));
+}
+
+function injectRelated(articles) {
+  const enabled = process.env.NETLIFY === "true" || process.env.PRERENDER === "1";
+  if (!enabled) return;
+  const items = [...articles]
+    .sort((a, b) => (a.url < b.url ? -1 : 1))
+    .map((a) => ({ a, stems: stemsOf(a), cat: categoryOf(a), inbound: 0 }));
+  const df = {};
+  for (const it of items) for (const w of it.stems) df[w] = (df[w] || 0) + 1;
+  const score = (x, y) => {
+    let s = x.cat === y.cat ? 0.5 : 0;
+    for (const w of x.stems) if (y.stems.has(w)) s += Math.log(items.length / df[w]);
+    return s;
+  };
+  let done = 0;
+  for (const it of items) {
+    const filePath = path.join(ROOT, it.a.url);
+    if (!fs.existsSync(filePath)) continue;
+    const html = fs.readFileSync(filePath, "utf-8");
+    const end = html.lastIndexOf("</article>");
+    if (end === -1 || html.includes('id="czytaj-takze"')) continue;
+    const pool = items.filter((o) => o !== it && !html.includes(`/${o.a.url.replace(/\.html$/, "")}`));
+    const picks = pool
+      .map((o) => ({ o, s: score(it, o) }))
+      .sort((x, y) => y.s - x.s || x.o.inbound - y.o.inbound)
+      .slice(0, 3)
+      .map((x) => x.o);
+    const rest = pool.filter((o) => !picks.includes(o));
+    const sameCat = rest.filter((o) => o.cat === it.cat);
+    const least = (sameCat.length ? sameCat : rest).sort((x, y) => x.inbound - y.inbound)[0];
+    if (least) picks.push(least);
+    for (const o of picks) o.inbound++;
+    const links = picks
+      .map((o) => `<a class="block font-display font-bold text-ink-950 underline underline-offset-4 mb-3" href="/${attrEscape(o.a.url)}">${textEscape(o.a.title)}</a>`)
+      .join("\n        ");
+    const block = `  <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <nav id="czytaj-takze" aria-label="Czytaj także" class="!my-8 rounded-3xl border border-ink-900/[0.08] bg-ink-50 p-5 sm:p-7">
+        <div class="text-[11.5px] font-bold uppercase tracking-wide mb-3" style="color:#3454c7">Czytaj także</div>
+        ${links}
+      </nav>
+    </div>
+  `;
+    fs.writeFileSync(filePath, html.slice(0, end) + block + html.slice(end), "utf-8");
+    done++;
+  }
+  console.log(`Dodano blok "Czytaj także" w ${done} artykułach (SEO).`);
+}
+
 function main() {
   const articles = collectArticles();
   const guideUrls = collectGuideUrls();
@@ -362,6 +434,7 @@ function main() {
   fixCanonicals();
   injectOgTags();
   prerenderLists(articles);
+  injectRelated(articles);
   normalizeInternalLinks();
 }
 
