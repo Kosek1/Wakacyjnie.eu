@@ -2,6 +2,13 @@
   publish = "."
   command = "npm run build"
 
+# Netlify domyślnie przerabia linki /strona.html na /strona, a canonical
+# i sitemap.xml wskazują adresy z .html. Google widział przez to dwa adresy
+# tej samej treści ("Alternatywna strona zawierająca prawidłowy tag strony
+# kanonicznej"). Wyłączone, żeby wszędzie był jeden adres: ten z .html.
+[build.processing.html]
+  pretty_urls = false
+
 # Nagłówki bezpieczeństwa (CSP, HSTS, X-Frame-Options, COOP i inne) —
 # dotyczą wszystkich stron. CSP dopuszcza 'unsafe-inline' dla script/style,
 # bo strona ma sporo inline <script> i style="" i nie ma etapu builda,
