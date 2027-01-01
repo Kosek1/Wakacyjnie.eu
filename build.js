@@ -323,6 +323,37 @@ function prerenderLists(articles) {
   console.log(`Wpisano karty artykułów do HTML-a na ${done} stronach (SEO).`);
 }
 
+// ---------------------------------------------------------------------------
+// Jeden adres każdej strony w linkach wewnętrznych (SEO).
+// Adres z canonical i sitemap.xml kończy się na .html, więc linki też muszą.
+// Link do wersji bez .html (albo do index.html zamiast "/") pokazuje Google
+// drugi adres tej samej treści. Działa razem z pretty_urls = false
+// w netlify.toml. Zmieniamy tylko linki, dla których plik .html istnieje.
+// Lokalny test: PRERENDER=1 node build.js (potem cofnij zmiany w plikach .html).
+// ---------------------------------------------------------------------------
+function normalizeInternalLinks() {
+  const enabled = process.env.NETLIFY === "true" || process.env.PRERENDER === "1";
+  if (!enabled) return;
+  const pages = [ROOT, ARTICLES_DIR, GUIDES_DIR]
+    .filter((dir) => fs.existsSync(dir))
+    .flatMap((dir) => fs.readdirSync(dir).filter((f) => f.endsWith(".html")).map((f) => path.join(dir, f)));
+  let changed = 0;
+  for (const filePath of pages) {
+    const html = fs.readFileSync(filePath, "utf-8");
+    const out = html
+      .replace(/(<a\b[^>]*?\shref=")(?:https:\/\/ogarnijwakacje\.pl\/|\.\.\/|\.\/|\/)?index\.html(?=[#?"])/g, "$1/")
+      .replace(
+        /(<a\b[^>]*?\shref=")((?:https:\/\/ogarnijwakacje\.pl)?\/)([a-z0-9\/-]*[a-z0-9-])\/?(?=[#?"])/g,
+        (m, start, base, page) =>
+          fs.existsSync(path.join(ROOT, `${page}.html`)) ? `${start}${base}${page}.html` : m
+      );
+    if (out === html) continue;
+    fs.writeFileSync(filePath, out, "utf-8");
+    changed++;
+  }
+  console.log(`Ujednolicono linki wewnętrzne w ${changed} plikach (SEO).`);
+}
+
 function main() {
   const articles = collectArticles();
   const guideUrls = collectGuideUrls();
@@ -331,6 +362,7 @@ function main() {
   fixCanonicals();
   injectOgTags();
   prerenderLists(articles);
+  normalizeInternalLinks();
 }
 
 main();
