@@ -1883,5 +1883,39 @@
       "powod": "news o cenach, brak wyjątkowego tematu"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2027-01-02",
+    "slug": "dubaj-lotnisko-emirates-wznawia-odprawy-23-loty-odwolane-2-stycznia-2027",
+    "temat": "Dubaj: Emirates wznawia odprawy po kilkugodzinnej przerwie, 23 rejsy odwołane, opóźnienia do Warszawy i Krakowa",
+    "tag": "Bezpieczeństwo",
+    "kategoria": "newsy",
+    "forma": "",
+    "otwarcie": "Lotnisko w Dubaju znów odprawia pasażerów Emirates.",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://turystyka.wp.pl/paraliz-lotniska-w-dubaju-odprawy-i-wyloty-wstrzymane-7368189464742368a",
+      "https://gulfnews.com/business/aviation/emirates-suspends-dubai-check-in-cancels-23-flights-as-iran-war-escalates-full-list-1.500803107",
+      "https://www.emirates247.com/uae/emirates-update-airline-resumes-passenger-check-in-at-dubai-international-airport/9504",
+      "https://www.pasazer.com/news/471521/emirates,zawiesza,odprawe,w,dubaju,odwolano,co,najmniej,23,loty,opoznienia,takze,do,polski.html",
+      "https://gulfbusiness.com/en/2027/aviation/dubai-flight-disruptions-emirates-suspends-check-ins-flydubai-cancels-multiple-flights-amid-missile-threat/",
+      "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/",
+      "https://www.polsatnews.pl/wiadomosc/2027-01-02/eksplozje-na-bliskim-wschodzie-czesc-lotow-zawieszona-ostrzezenie-msz/",
+      "https://www.khaleejtimes.com/business/aviation/dubai-airports-see-over-72-million-travellers-january-2027",
+      "https://cytaty.pl/aktualnosci/ostrzezenie-msz-dla-emiratow",
+      "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/faq/index_en.htm"
+    ],
+    "zdjecie": {
+      "glowne": {
+        "id": 20594766,
+        "fotograf": "Walid Ahmad"
+      },
+      "w_tresci": {
+        "id": 19171456,
+        "fotograf": "Wzm Pictures"
+      }
+    },
+    "afiliacja": null,
+    "tryb": "PR"
   }
 ]
