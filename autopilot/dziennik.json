@@ -1850,5 +1850,38 @@
       "powod": "nie udało się potwierdzić aktualnego stanu ostrzeżeń MSZ dla Sri Lanki (w marcu 2026 MSZ odradzało podróże niekonieczne); gov.pl niedostępne dla narzędzia, więc bramka nie przeszła"
     },
     "tryb": "AUTO"
+  },
+  {
+    "data": "2027-01-02",
+    "slug": "meksyk-inah-ceny-wstepu-2027-teotihuacan-215-pesos-chichen-itza-110",
+    "temat": "Meksyk od 1.01.2027: nowe stawki INAH, Teotihuacán 215 pesos (turysta) / 110 (Meksykanie i rezydenci), Chichén Itzá 110 pesos federalnej opłaty plus osobna opłata stanowa, 760 pesos poza godzinami",
+    "tag": "Kierunki",
+    "kategoria": "newsy",
+    "wariant": "4 Kluczowe liczby",
+    "forma": "",
+    "otwarcie": "",
+    "ciekawostka": "",
+    "zrodla": [
+      "https://www.excelsior.com.mx/cultura/museos-y-zonas-arqueologicas-inah-nuevos-precios-2027",
+      "https://www.infobae.com/mexico/2027/01/01/suben-los-precios-de-museos-y-zonas-arqueologicas-en-mexico-para-2027-inah-anuncia-costo-de-boletos/",
+      "https://larevista.com.mx/nota/nuevo-esquema-de-cuotas-del-inah-para-zonas-arqueologicas-entra-en-vigor-este-1--1798846533394",
+      "https://www.poresto.com/yucatan/2026/12/30/chichen-itza-tendra-nuevas-tarifas-entrada-cuanto-costara-visitar-zona-arqueologica.html",
+      "https://rivieramayanews.mx/quintana-roo-archaeological-sites-museums-new-fees-2027"
+    ],
+    "zdjecie": {
+      "glowne": {
+        "id": 34107469,
+        "fotograf": "Gonzalo 8a"
+      },
+      "w_tresci": {
+        "id": 13718270,
+        "fotograf": "Luis Aguilar"
+      }
+    },
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "news o cenach, brak wyjątkowego tematu"
+    },
+    "tryb": "AUTO"
   }
 ]
