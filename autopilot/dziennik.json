@@ -1917,5 +1917,37 @@
     },
     "afiliacja": null,
     "tryb": "PR"
+  },
+  {
+    "data": "2027-01-02",
+    "slug": "up-helly-aa-lerwick-2027-26-stycznia-tysiac-pochodni-galera-od-1889-roku",
+    "temat": "Up Helly Aa w Lerwick (26 stycznia 2027): wikińska tradycja młodsza niż się wydaje, od beczek ze smołą do galery z 1889 roku",
+    "tag": "Trendy",
+    "kategoria": "ciekawostki",
+    "forma": "mit kontra fakt",
+    "otwarcie": "Na zdjęciach wygląda jak rytuał sprzed tysiąca lat: niemal tysiąc ludzi z pochodniami, wikińskie hełmy i wielki okręt, który na końcu płonie.",
+    "ciekawostka": "Pierwszą galerę spalono w 1889 roku, Guizer Jarla wyznaczono w 1906, a kobiety weszły do lerwickiego pochodu dopiero w 2023 (Shetland Museum and Archives; Shetland Islands Council; shetland.org).",
+    "zrodla": [
+      "https://www.shetland.org/visit/events/lerwick-uha",
+      "https://www.shetlandmuseumandarchives.org.uk/blog/up-helly-aa-has-a-most-interesting-history",
+      "https://www.shetland.gov.uk/downloads/file/2591/a-brief-history-of-up-helly-aa",
+      "https://en.wikipedia.org/wiki/Up_Helly_Aa",
+      "https://news.stv.tv/highlands-islands/up-hella-aa-women-join-shetland-fire-festival-procession-for-the-first-time"
+    ],
+    "afiliacja": {
+      "partner": "brak",
+      "powod": "brak pasującej oferty dla festiwalu"
+    },
+    "zdjecie": {
+      "glowne": {
+        "id": 30821123,
+        "fotograf": "龜龜俠 楊"
+      },
+      "w_tresci": {
+        "id": 33397028,
+        "fotograf": "Anastazja Starnowska"
+      }
+    },
+    "tryb": "AUTO"
   }
 ]
